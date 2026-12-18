@@ -214,7 +214,7 @@ export default function Finance() {
     if (!user?.phone) return null;
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-backend.vercel.app';
       const response = await fetch(`${apiUrl}/api/auth/profile/${encodeURIComponent(user.phone)}`);
       const data = await response.json();
 
@@ -267,7 +267,7 @@ export default function Finance() {
     setPaymentStatus("initiating");
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-backend.vercel.app';
       if (!user?.id) {
         throw new Error("Unable to identify the current user. Please refresh and try again.");
       }
@@ -449,7 +449,7 @@ export default function Finance() {
         }
 
         setStatusMessage("🔄 Sending STK push via M-Pesa...");
-        const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
+        const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-backend.vercel.app';
         const response = await fetch(`${apiUrl}/api/payments/daraja/initiate`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -584,7 +584,7 @@ export default function Finance() {
 
       const withdrawalKey = `WTH-${Date.now()}-${user.id}`;
       try {
-        const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
+        const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-backend.vercel.app';
         const response = await fetch(`${apiUrl}/api/admin/transactions/withdrawal`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },

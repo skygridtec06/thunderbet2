@@ -350,7 +350,7 @@ export function OddsProvider({ children }: { children: ReactNode }) {
       
       if (liveGames.length === 0) return; // No live games, skip fetch
 
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-backend.vercel.app';
       const now = Date.now();
 
       // Separate games into local-calc and backend-fetch groups
@@ -451,7 +451,7 @@ export function OddsProvider({ children }: { children: ReactNode }) {
   //   const syncApiGames = async () => {
   //     if (!hasApiGamesNeedingSync()) return;
   //
-  //     const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
+  //     const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-backend.vercel.app';
   //
   //     try {
   //       // 1. Trigger a server-side sync of scores + odds from API-Football
@@ -484,7 +484,7 @@ export function OddsProvider({ children }: { children: ReactNode }) {
   // ⛔ Daily schedule maintenance DISABLED — automatic bootstrap-schedule fetch removed
   // useEffect(() => {
   //   const ensureSchedule = async () => {
-  //     const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
+  //     const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-backend.vercel.app';
   //     try {
   //       const resp = await fetch(`${apiUrl}/api/live/bootstrap-schedule`, {
   //         signal: AbortSignal.timeout(45000),
@@ -508,7 +508,7 @@ export function OddsProvider({ children }: { children: ReactNode }) {
     refreshInProgressRef.current = true;
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-backend.vercel.app';
       
       const controller = new AbortController();
       // Pagination can require several round trips once the database has more

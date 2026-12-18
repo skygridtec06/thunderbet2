@@ -4,8 +4,8 @@
 
 ```
 Frontend:  https://thunderbet.vercel.app
-Backend:   https://thunderbet-globalback.vercel.app
-Health:    https://thunderbet-globalback.vercel.app/api/health
+Backend:   https://thunderbet-backend.vercel.app
+Health:    https://thunderbet-backend.vercel.app/api/health
 ```
 
 ---

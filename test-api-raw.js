@@ -5,7 +5,7 @@
  * Tests the admin games API and shows raw responses
  */
 
-const API_URL = 'https://thunderbet-globalback.vercel.app/';
+const API_URL = 'https://thunderbet-backend.vercel.app/';
 
 async function testAPI() {
   console.log('\n🔍 Testing Admin Games API');

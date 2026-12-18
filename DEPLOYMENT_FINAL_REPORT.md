@@ -16,7 +16,7 @@
 
 ### Live URLs
 - **Frontend:** https://thunderbet.vercel.app
-- **Backend API:** https://thunderbet-globalback.vercel.app
+- **Backend API:** https://thunderbet-backend.vercel.app
 - **Status:** ✅ Both deployed and live
 
 ---
@@ -94,10 +94,10 @@ Backend:
 ### Option 3: Direct API Testing
 ```bash
 # Check API health
-curl https://thunderbet-globalback.vercel.app/api/health
+curl https://thunderbet-backend.vercel.app/api/health
 
 # Fetch games
-curl https://thunderbet-globalback.vercel.app/api/admin/games
+curl https://thunderbet-backend.vercel.app/api/admin/games
 ```
 
 ---
@@ -128,7 +128,7 @@ For full functionality, ensure these env vars are set in Vercel:
 **Frontend:**
 - `VITE_SUPABASE_URL` - Supabase project URL
 - `VITE_SUPABASE_ANON_KEY` - Supabase public key
-- `VITE_API_URL` - Backend API URL (defaults to thunderbet-globalback.vercel.app)
+- `VITE_API_URL` - Backend API URL (defaults to https://thunderbet-backend.vercel.app)
 
 ---
 

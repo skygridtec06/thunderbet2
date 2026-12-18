@@ -5,7 +5,7 @@
  * Run after environment variables are configured
  */
 
-const backendUrl = 'https://thunderbet-globalback.vercel.app/';
+const backendUrl = 'https://thunderbet-backend.vercel.app/';
 const colors = {
   reset: '\x1b[0m',
   green: '\x1b[32m',

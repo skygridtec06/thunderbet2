@@ -41,7 +41,7 @@ The admin portal was adding games, updating scores, and modifying user data, but
 
 **Infrastructure:**
 - Frontend: https://thunderbet.vercel.app
-- Backend: https://thunderbet-globalback.vercel.app
+- Backend: https://thunderbet-backend.vercel.app
 
 **Changes Deployed:**
 - All code committed to GitHub
@@ -347,5 +347,5 @@ The system is ready for production use.
 **Implementation Date:** January 2024
 **Status:** ✅ Live on Production
 **Frontend:** https://thunderbet.vercel.app
-**Backend:** https://thunderbet-globalback.vercel.app
+**Backend:** https://thunderbet-backend.vercel.app
 **Admin Portal:** https://thunderbet.vercel.app/muleiadmin (0714945142 / 4306)

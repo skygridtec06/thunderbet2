@@ -5,7 +5,7 @@
  * This uses the backend Supabase connection which has proper credentials
  */
 
-const BACKEND_URL = 'https://thunderbet-globalback.vercel.app';
+const BACKEND_URL = 'https://thunderbet-backend.vercel.app';
 
 async function setupAdmin() {
   try {

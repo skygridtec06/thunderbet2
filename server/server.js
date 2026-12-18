@@ -29,16 +29,14 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 const defaultAllowedOrigins = [
-  'https://thunderbet.co.ke',
-  'https://www.thunderbet.co.ke',
+  'https://thunderbet.vercel.app',
   'https://thunderbet-globalfront.vercel.app',
   'https://thunderbet-globalfront-phi.vercel.app',
   'https://thunderbet-globalfront-q7uslqqs9-thunderbet-august.vercel.app',
   'https://thunderbet-globalfront-py1w8i4ic-thunderbet-august.vercel.app',
   'https://thunderbetnew.vercel.app',
   'https://thunderbetnew2.vercel.app',
-  'https://thunderbet-globalback.vercel.app',
-  'https://thunderbet-globalback.vercel.app',
+  'https://thunderbet-backend.vercel.app',
   'http://localhost:8080',
   'http://localhost:3000',
 ];

@@ -8,7 +8,7 @@
 - **Last Commit:** a0bef3d - Add dual admin support
 
 ### Backend API
-- **URL:** https://thunderbet-globalback.vercel.app
+- **URL:** https://thunderbet-backend.vercel.app
 - **Status:** ✅ Deployed and Live
 - **Key Endpoint:** `GET /api/admin/users` - Fetch all admin users
 

@@ -228,8 +228,8 @@ app.use(cors({
 **Whitelisted origins:**
 - https://thunderbet.vercel.app
 - https://thunderbet-server.vercel.app
-- https://thunderbet.co.ke
-- https://www.thunderbet.co.ke
+- https://thunderbet.vercel.app
+- https://thunderbet.vercel.app
 - http://localhost:8080
 - http://localhost:3000
 - All *.vercel.app subdomains

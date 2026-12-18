@@ -7,7 +7,7 @@ echo "==========================================="
 echo ""
 
 echo "✓ Frontend URL: https://thunderbet.vercel.app"
-echo "✓ Backend URL: https://thunderbet-globalback.vercel.app"
+echo "✓ Backend URL: https://thunderbet-backend.vercel.app"
 echo ""
 
 echo "Step 1: Link Frontend Project"
@@ -40,7 +40,7 @@ echo "FRONTEND (https://vercel.com/dashboard/thunderbet/settings/environment-var
 echo "Add or update these variables:"
 echo "  VITE_SUPABASE_URL=https://tbwizuylvjsckudxcfwd.supabase.co"
 echo "  VITE_SUPABASE_ANON_KEY=<your-supabase-anon-key>"
-echo "  VITE_API_URL=https://thunderbet-globalback.vercel.app"
+echo "  VITE_API_URL=https://thunderbet-backend.vercel.app"
 echo ""
 echo "BACKEND (https://vercel.com/dashboard/server-chi-orcin/settings/environment-variables)"
 echo "Add or update these variables:"
@@ -62,4 +62,4 @@ echo ""
 
 echo "✅ Once environment variables are set and redeployed:"
 echo "   - Frontend: https://thunderbet.vercel.app"
-echo "   - Backend: https://thunderbet-globalback.vercel.app/api/health"
+echo "   - Backend: https://thunderbet-backend.vercel.app/api/health"

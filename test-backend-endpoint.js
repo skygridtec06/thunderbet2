@@ -1,5 +1,5 @@
 // Test backend endpoint connectivity
-const backendUrl = 'https://thunderbet-globalback.vercel.app/';
+const backendUrl = 'https://thunderbet-backend.vercel.app/';
 
 console.log('🧪 Testing Backend Endpoints\n');
 console.log(`Backend URL: ${backendUrl}\n`);

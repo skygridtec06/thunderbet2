@@ -1,6 +1,6 @@
 const fetch = (url, options) => import('node-fetch').then(({default: fetch}) => fetch(url, options));
 
-const API_URL = 'https://thunderbet-globalback.vercel.app/';
+const API_URL = 'https://thunderbet-backend.vercel.app/';
 const ADMIN_PHONE = '0714945142';
 
 async function testAdminAPIs() {

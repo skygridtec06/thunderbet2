@@ -165,7 +165,7 @@ Result: ✅ SUCCESS
 ✅ **GitHub Push**: Successfully pushed to master
 ✅ **Vercel Deploy**: 
    - Production: https://thunderbet-h96oym4mz-nel-developers.vercel.app
-   - Alias: https://thunderbet.co.ke ✨ **LIVE**
+   - Alias: https://thunderbet.vercel.app ✨ **LIVE**
 
 ---
 

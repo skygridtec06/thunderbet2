@@ -219,7 +219,7 @@
 | **Status** | ✅ Live in Production |
 | **Admin URL** | https://thunderbet.vercel.app/muleiadmin |
 | **Admin Credentials** | 0714945142 / 4306 |
-| **Backend** | https://thunderbet-globalback.vercel.app |
+| **Backend** | https://thunderbet-backend.vercel.app |
 | **Frontend** | https://thunderbet.vercel.app |
 | **Database** | Supabase PostgreSQL |
 | **API Endpoints** | 10 new endpoints |
@@ -327,7 +327,7 @@ All documents use:
 
 ### Deployment
 - **Frontend:** https://thunderbet.vercel.app
-- **Backend:** https://thunderbet-globalback.vercel.app
+- **Backend:** https://thunderbet-backend.vercel.app
 - **Admin Portal:** https://thunderbet.vercel.app/muleiadmin
 - **GitHub:** https://github.com/betnex01-netizen/thunderbet2
 - **Supabase:** https://supabase.com

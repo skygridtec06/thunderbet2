@@ -211,7 +211,7 @@ async function sendBetDetailsSms({
   const balanceText = updatedBalance !== null
     ? (Number.isInteger(Number(updatedBalance)) ? String(Number(updatedBalance)) : Number(updatedBalance).toFixed(2))
     : '0';
-  const smsMessage = `Congratulations ${username}! You WON KSH${payoutText} on THUNDERBET from your bet ID:${betRef}. Your new balance is KSH${balanceText}, Login at https://thunderbet.co.ke to view your account`;
+  const smsMessage = `Congratulations ${username}! You WON KSH${payoutText} on THUNDERBET from your bet ID:${betRef}. Your new balance is KSH${balanceText}, Login at https://thunderbet.vercel.app to view your account`;
 
   const sent = phoneNumber ? await sendSmsFn(phoneNumber, smsMessage) : false;
 

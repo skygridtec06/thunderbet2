@@ -2,7 +2,7 @@
 
 ## 🔗 Your Deployment URLs
 - **Frontend:** https://thunderbet.vercel.app
-- **Backend:** https://thunderbet-globalback.vercel.app
+- **Backend:** https://thunderbet-backend.vercel.app
 - **Admin:** https://thunderbet.vercel.app/muleiadmin
 
 ---
@@ -21,7 +21,7 @@ Click "Add" and enter these 3 variables:
 |----------|-------|
 | `VITE_SUPABASE_URL` | `https://tbwizuylvjsckudxcfwd.supabase.co` |
 | `VITE_SUPABASE_ANON_KEY` | `<your-anon-key>` |
-| `VITE_API_URL` | `https://thunderbet-globalback.vercel.app` |
+| `VITE_API_URL` | `https://thunderbet-backend.vercel.app` |
 
 **[ ] Backend Environment Variables**
 

@@ -154,7 +154,7 @@ Admin changes sync through database
 ```
 VITE_SUPABASE_URL = https://tbwizuylvjsckudxcfwd.supabase.co
 VITE_SUPABASE_ANON_KEY = sb_publishable_0fZX79f60ICu49RsHlNFUw_QMa1M_r4
-VITE_API_URL = https://thunderbet-globalback.vercel.app
+VITE_API_URL = https://thunderbet-backend.vercel.app
 ```
 
 ### Vercel Backend (server)
@@ -165,7 +165,7 @@ PAYHERO_API_KEY = [your-payhero-key]
 PAYHERO_API_SECRET = [your-payhero-secret]
 PAYHERO_ACCOUNT_ID = 3398
 NODE_ENV = production
-CALLBACK_URL = https://thunderbet-globalback.vercel.app/api/callbacks
+CALLBACK_URL = https://thunderbet-backend.vercel.app/api/callbacks
 ```
 
 ---

@@ -4,7 +4,7 @@ import path from "path";
 import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
-const BACKEND_TARGET = "https://www.thunderbetbackend.co.ke";
+const BACKEND_TARGET = "https://thunderbet-backend.vercel.app";
 
 export default defineConfig(({ mode }) => ({
   server: {

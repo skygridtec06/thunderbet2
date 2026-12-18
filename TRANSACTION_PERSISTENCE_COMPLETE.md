@@ -115,7 +115,7 @@ Fixed transaction storage, retrieval, and admin search functionality. Users can 
 - **Changes**: AdminPortal with search tab deployed
 
 ### Backend Server (Vercel)
-- **URL**: https://thunderbet-globalback.vercel.app
+- **URL**: https://thunderbet-backend.vercel.app
 - **Status**: ✅ Live
 - **New Endpoints**:
   - GET `/api/admin/transactions/user/:userId`

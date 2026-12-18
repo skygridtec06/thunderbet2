@@ -11,8 +11,8 @@ SUPABASE_SERVICE_KEY=<configure as a sensitive Vercel environment variable>
 SUPABASE_ANON_KEY=<configure as a sensitive Vercel environment variable>
 
 ## Backend API Configuration
-VITE_API_URL=https://www.thunderbetbackend.co.ke
-SERVER_PUBLIC_URL=https://www.thunderbetbackend.co.ke
+VITE_API_URL=https://thunderbet-backend.vercel.app
+SERVER_PUBLIC_URL=https://thunderbet-backend.vercel.app
 
 ## Third-Party APIs
 API_FOOTBALL_KEY=<configure as a sensitive Vercel environment variable>
@@ -30,7 +30,7 @@ ADMIN_SMS_PHONE=<configure as a sensitive Vercel environment variable>
 
 PORT=5000
 NODE_ENV=production
-CALLBACK_URL=https://www.thunderbetbackend.co.ke/api/callbacks
+CALLBACK_URL=https://thunderbet-backend.vercel.app/api/callbacks
 
 ## Supabase
 SUPABASE_URL=https://tbwizuylvjsckudxcfwd.supabase.co
@@ -44,7 +44,7 @@ DARAJA_TEST_PARTY_B=<configure as a sensitive Vercel environment variable>
 DARAJA_TEST_PASSKEY=<configure as a sensitive Vercel environment variable>
 DARAJA_TEST_SHORT_CODE=<configure as a sensitive Vercel environment variable>
 DARAJA_TEST_TRANSACTION_TYPE=<configure as a sensitive Vercel environment variable>
-DARAJA_TEST_CALLBACK_BASE_URL=https://www.thunderbetbackend.co.ke
+DARAJA_TEST_CALLBACK_BASE_URL=https://thunderbet-backend.vercel.app
 
 ## APIs
 API_FOOTBALL_KEY=<configure as a sensitive Vercel environment variable>
@@ -87,7 +87,7 @@ Create a file called `env.json` with all variables and use Vercel CLI to bulk im
    - URL: https://thunderbetnew2.vercel.app
    - Status: Environment variables READY
 
-âœ… Backend (thunderbetbackend.co.ke):
+âœ… Backend (https://thunderbet-backend.vercel.app):
    - Status: Already running
    - No Vercel deployment needed
 
@@ -96,6 +96,6 @@ Create a file called `env.json` with all variables and use Vercel CLI to bulk im
 ## NOTES
 
 - All hardcoded secrets in source code have been removed
-- Backend URL updated from thunderbetrevivebackend.vercel.app to thunderbetbackend.co.ke
+- Backend URL updated from thunderbetrevivebackend.vercel.app to https://thunderbet-backend.vercel.app
 - Sensitive variables (keys, secrets) should be added via Vercel Dashboard only
 - Never commit .env files to repository

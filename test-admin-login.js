@@ -5,7 +5,7 @@
  * Directly test if backend can authenticate admin
  */
 
-const BACKEND_URL = 'https://thunderbet-globalback.vercel.app/';
+const BACKEND_URL = 'https://thunderbet-backend.vercel.app/';
 
 async function testAdminLogin() {
   try {

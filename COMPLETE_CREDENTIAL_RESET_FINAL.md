@@ -29,13 +29,13 @@ Removed all 7 DARAJA environment variables from Vercel Production:
 | DARAJA_TEST_SHORT_CODE | `4046271` (SKYGRID Paybill) | ✅ Encrypted (39s ago) |
 | DARAJA_TEST_PARTY_B | `4046271` | ✅ Encrypted (35s ago) |
 | DARAJA_TEST_TRANSACTION_TYPE | `CustomerPayBillOnline` | ✅ Encrypted (17s ago) |
-| DARAJA_TEST_CALLBACK_BASE_URL | `https://thunderbet.co.ke` | ✅ Encrypted (12s ago) |
+| DARAJA_TEST_CALLBACK_BASE_URL | `https://thunderbet.vercel.app` | ✅ Encrypted (12s ago) |
 
 ### Step 3: Force Redeployed Production ✅
 
 ```
-✅ Production: https://thunderbet.co.ke [18 seconds]
-✅ Aliased: https://thunderbet.co.ke
+✅ Production: https://thunderbet.vercel.app [18 seconds]
+✅ Aliased: https://thunderbet.vercel.app
 ✅ Deployment: Complete and LIVE
 ```
 
@@ -51,7 +51,7 @@ DARAJA_TEST_SHORT_CODE=4046271                                               ✅
 DARAJA_TEST_PARTY_B=4046271                                                  ✅
 DARAJA_TEST_PASSKEY=111395f54f1d024f27aae4b9312f6badd3774738f3ef76d7d35df32fe04575a6 ✅
 DARAJA_TEST_TRANSACTION_TYPE=CustomerPayBillOnline                            ✅
-DARAJA_TEST_CALLBACK_BASE_URL=https://thunderbet.co.ke                           ✅
+DARAJA_TEST_CALLBACK_BASE_URL=https://thunderbet.vercel.app                           ✅
 ```
 
 ### Layer 2: Vercel Production Environment ✅
@@ -125,7 +125,7 @@ transactionType: 'CustomerPayBillOnline'                                     ✅
 ## DEPLOYMENT CONFIRMATION
 
 **Vercel Production Status:**
-- 🔗 URL: https://thunderbet.co.ke
+- 🔗 URL: https://thunderbet.vercel.app
 - ⏱️ Deployment: [18 seconds ago]
 - 🟢 Status: LIVE
 - ✅ Environment Variables: All 7 DARAJA encrypted and deployed
@@ -160,7 +160,7 @@ This should NOT happen anymore, but if it does:
 - ✅ Code fallbacks: CORRECT SKYGRID values
 - ✅ No old environment files in source
 - ✅ No old credentials in .env files
-- ✅ Production live at https://thunderbet.co.ke
+- ✅ Production live at https://thunderbet.vercel.app
 
 ---
 

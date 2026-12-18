@@ -23,7 +23,7 @@ async function registerC2BUrls() {
   const config = getDarajaTestConfig();
   const accessToken = await getAccessToken();
 
-  const callbackBase = config.callbackBaseUrl || 'https://thunderbet-globalback.vercel.app';
+  const callbackBase = config.callbackBaseUrl || 'https://thunderbet-backend.vercel.app';
 
   const payload = {
     ShortCode: config.shortCode,

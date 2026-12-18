@@ -4,7 +4,7 @@
 
 import fetch from 'node-fetch';
 
-const API_URL = process.env.API_URL || 'https://thunderbet-globalback.vercel.app/';
+const API_URL = process.env.API_URL || 'https://thunderbet-backend.vercel.app/';
 
 async function testWithLogging() {
   try {

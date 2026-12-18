@@ -190,7 +190,7 @@ The admin portal has 5 main tabs:
 5. Contact development team with error message
 
 **Emergency Contacts:**
-- Backend: thunderbet-globalback.vercel.app
+- Backend: https://thunderbet-backend.vercel.app
 - Database: Supabase dashboard
 - Frontend: thunderbet.vercel.app
 

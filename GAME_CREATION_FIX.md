@@ -122,7 +122,7 @@ const gameData = {
 
 ### Test via API:
 ```bash
-curl -X POST "https://thunderbet-globalback.vercel.app/api/admin/games" \
+curl -X POST "https://thunderbet-backend.vercel.app/api/admin/games" \
   -H "Content-Type: application/json" \
   -d '{
     "phone": "0714945142",
@@ -176,7 +176,7 @@ curl -X POST "https://thunderbet-globalback.vercel.app/api/admin/games" \
 
 ✅ **Deployed to Vercel:**
 - Frontend: https://thunderbet.vercel.app
-- Backend: https://thunderbet-globalback.vercel.app
+- Backend: https://thunderbet-backend.vercel.app
 
 **Note:** Vercel typically takes 1-2 minutes to fully deploy after git push. If you still see errors, wait 2 minutes and refresh the page.
 

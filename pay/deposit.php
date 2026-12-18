@@ -54,7 +54,7 @@ try {
         'channel_id' => $account_id,
         'provider' => 'm-pesa',
         'external_reference' => $external_reference,
-        'callback_url' => 'https://thunderbet.co.ke/pay/callback.php'
+        'callback_url' => 'https://thunderbet.vercel.app/pay/callback.php'
     ]);
 
     // Call PayHero API via cURL

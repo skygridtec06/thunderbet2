@@ -34,7 +34,7 @@ Created in your workspace:
 ```
 VITE_SUPABASE_URL = https://tbwizuylvjsckudxcfwd.supabase.co
 VITE_SUPABASE_ANON_KEY = sb_publishable_0fZX79f60ICu49RsHlNFUw_QMa1M_r4
-VITE_API_URL = https://thunderbet-globalback.vercel.app
+VITE_API_URL = https://thunderbet-backend.vercel.app
 ```
 
 #### Backend (https://vercel.com/dashboard/server-chi-orcin/settings/environment-variables)
@@ -78,10 +78,10 @@ CALLBACK_URL = https://server-chi-orcin.vercel.app/api/callbacks
 - **Repository**: https://github.com/betnex01-netizen/thunderbet2
 
 ### Backend (Server)
-- **Deployment**: https://thunderbet-globalback.vercel.app/
-- **Health Check**: https://thunderbet-globalback.vercel.app/api/health
+- **Deployment**: https://thunderbet-backend.vercel.app/
+- **Health Check**: https://thunderbet-backend.vercel.app/api/health
 - **Dashboard**: https://vercel.com/dashboard/server-tau-puce
-- **API Base**: https://thunderbet-globalback.vercel.app/api
+- **API Base**: https://thunderbet-backend.vercel.app/api
 
 ### Supabase
 - **Project URL**: https://tbwizuylvjsckudxcfwd.supabase.co

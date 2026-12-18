@@ -174,8 +174,8 @@ const revertGame = async (gameId: string) => {
 
 ## Deployment Status
 
-✅ **Backend**: Deployed to https://thunderbet-globalback.vercel.app
-✅ **Frontend**: Deployed to https://thunderbet.co.ke
+✅ **Backend**: Deployed to https://thunderbet-backend.vercel.app
+✅ **Frontend**: Deployed to https://thunderbet.vercel.app
 
 ### Commit Hash
 `90efdf7` - Feature: Add game revert functionality
