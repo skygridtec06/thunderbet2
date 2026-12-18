@@ -5,7 +5,7 @@
 
 import fetch from 'node-fetch';
 
-const API_URL = process.env.API_URL || 'https://betnexa-globalback.vercel.app';
+const API_URL = process.env.API_URL || 'https://thunderbet-globalback.vercel.app';
 
 async function testMarketSave() {
   try {

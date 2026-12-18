@@ -110,12 +110,12 @@ Fixed transaction storage, retrieval, and admin search functionality. Users can 
 ## 🌐 Deployment Status
 
 ### Frontend (Vercel)
-- **URL**: https://betnexa.vercel.app
+- **URL**: https://thunderbet.vercel.app
 - **Status**: ✅ Live
 - **Changes**: AdminPortal with search tab deployed
 
 ### Backend Server (Vercel)
-- **URL**: https://betnexa-globalback.vercel.app
+- **URL**: https://thunderbet-globalback.vercel.app
 - **Status**: ✅ Live
 - **New Endpoints**:
   - GET `/api/admin/transactions/user/:userId`

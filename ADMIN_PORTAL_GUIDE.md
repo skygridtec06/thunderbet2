@@ -15,7 +15,7 @@ You have two options to make a user an admin:
 ### Option A: Via Supabase Dashboard (Easiest)
 
 1. Open Supabase Dashboard: https://app.supabase.com
-2. Click your project: `eaqogmybihiqzivuwyav`
+2. Click your project: `tbwizuylvjsckudxcfwd`
 3. Navigate to **Table Editor**
 4. Open **users** table
 5. Find your test user

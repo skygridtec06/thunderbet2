@@ -1,7 +1,7 @@
 {
-  "name": "betnexa-payment-server",
+  "name": "thunderbet-payment-server",
   "version": "1.0.0",
-  "description": "M-Pesa Daraja STK Push Payment Server for BETNEXA",
+  "description": "M-Pesa Daraja STK Push Payment Server for THUNDERBET",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

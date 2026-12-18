@@ -7,7 +7,7 @@
 
 const https = require('https');
 
-const API_URL = process.env.API_URL || 'https://betnexa-78ztits6o-nel-developers.vercel.app';
+const API_URL = process.env.API_URL || 'https://thunderbet-78ztits6o-nel-developers.vercel.app';
 
 // Test deposit parameters
 const testDeposit = {

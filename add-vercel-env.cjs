@@ -2,8 +2,8 @@
 
 /**
  * Script to add environment variables to both Vercel projects
- * Backend: betnexanew2 (at https://betnexanewbackend.vercel.app)
- * Frontend: betnexanew (at https://betnexanew.vercel.app)
+ * Backend: thunderbetnew2 (at https://thunderbetnewbackend.vercel.app)
+ * Frontend: thunderbetnew (at https://thunderbetnew.vercel.app)
  */
 
 const fs = require('fs');
@@ -13,16 +13,16 @@ const path = require('path');
 console.log('\n');
 console.log('â•”' + 'â•'.repeat(78) + 'â•—');
 console.log('â•‘  ðŸ” VERCEL ENVIRONMENT VARIABLES CONFIGURATION                             â•‘');
-console.log('â•‘  Backend: betnexanew2 | Frontend: betnexanew                               â•‘');
+console.log('â•‘  Backend: thunderbetnew2 | Frontend: thunderbetnew                               â•‘');
 console.log('â•š' + 'â•'.repeat(78) + 'â•');
 
-// BACKEND VARIABLES (for server/.env - deployed to betnexanew2)
+// BACKEND VARIABLES (for server/.env - deployed to thunderbetnew2)
 // NOTE: secret values must be supplied via environment variables at runtime, not hardcoded here.
 const backendVars = {
   'PORT': '5000',
   'NODE_ENV': 'production',
-  'CALLBACK_URL': 'https://betnexanewbackend.vercel.app/api/callbacks',
-  'SUPABASE_URL': 'https://eaqogmybihiqzivuwyav.supabase.co',
+  'CALLBACK_URL': 'https://thunderbetnewbackend.vercel.app/api/callbacks',
+  'SUPABASE_URL': 'https://tbwizuylvjsckudxcfwd.supabase.co',
   'SUPABASE_ANON_KEY': process.env.SUPABASE_ANON_KEY || '',
   'SUPABASE_SERVICE_KEY': process.env.SUPABASE_SERVICE_KEY || '',
   'DARAJA_TEST_CONSUMER_KEY': process.env.DARAJA_TEST_CONSUMER_KEY || '',
@@ -31,7 +31,7 @@ const backendVars = {
   'DARAJA_TEST_PASSKEY': process.env.DARAJA_TEST_PASSKEY || '',
   'DARAJA_TEST_SHORT_CODE': '4320291',
   'DARAJA_TEST_TRANSACTION_TYPE': 'CustomerPayBillOnline',
-  'DARAJA_TEST_CALLBACK_BASE_URL': 'https://betnexanewbackend.vercel.app',
+  'DARAJA_TEST_CALLBACK_BASE_URL': 'https://thunderbetnewbackend.vercel.app',
   'TEXTSMS_API_KEY': process.env.TEXTSMS_API_KEY || '',
   'TEXTSMS_PARTNER_ID': '15957',
   'TEXTSMS_SHORTCODE': 'TextSMS',
@@ -41,13 +41,13 @@ if (process.env.API_FOOTBALL_KEY) {
   backendVars.API_FOOTBALL_KEY = process.env.API_FOOTBALL_KEY;
 }
 
-// FRONTEND VARIABLES (for root .env - deployed to betnexanew)
+// FRONTEND VARIABLES (for root .env - deployed to thunderbetnew)
 const frontendVars = {
-  'SUPABASE_URL': 'https://eaqogmybihiqzivuwyav.supabase.co',
+  'SUPABASE_URL': 'https://tbwizuylvjsckudxcfwd.supabase.co',
   'SUPABASE_SERVICE_KEY': process.env.SUPABASE_SERVICE_KEY || '',
   'SUPABASE_ANON_KEY': process.env.SUPABASE_ANON_KEY || '',
-  'VITE_API_URL': 'https://betnexanewbackend.vercel.app',
-  'SERVER_PUBLIC_URL': 'https://betnexanewbackend.vercel.app',
+  'VITE_API_URL': 'https://thunderbetnewbackend.vercel.app',
+  'SERVER_PUBLIC_URL': 'https://thunderbetnewbackend.vercel.app',
   'TEXTSMS_API_KEY': process.env.TEXTSMS_API_KEY || '',
   'TEXTSMS_PARTNER_ID': '15957',
   'TEXTSMS_SHORTCODE': 'TextSMS',
@@ -69,13 +69,13 @@ function addEnvVar(key, value, project) {
     
     // For backend, we need to explicitly specify the project or change directory
     if (project === 'backend') {
-      execSync(`vercel env add ${key} production --value "${escapedValue}" --scope=betnexa-august --yes 2>&1`, {
+      execSync(`vercel env add ${key} production --value "${escapedValue}" --scope=thunderbet-august --yes 2>&1`, {
         stdio: 'pipe',
         cwd: path.join(__dirname, 'server')
       });
     } else {
       // For frontend, use current directory
-      execSync(`vercel env add ${key} production --value "${escapedValue}" --scope=betnexa-august --yes 2>&1`, {
+      execSync(`vercel env add ${key} production --value "${escapedValue}" --scope=thunderbet-august --yes 2>&1`, {
         stdio: 'pipe'
       });
     }
@@ -86,8 +86,8 @@ function addEnvVar(key, value, project) {
 }
 
 // Add backend variables
-console.log('\nðŸ“‹ BACKEND PROJECT: betnexanew2');
-console.log('   URL: https://betnexanewbackend.vercel.app');
+console.log('\nðŸ“‹ BACKEND PROJECT: thunderbetnew2');
+console.log('   URL: https://thunderbetnewbackend.vercel.app');
 console.log('   Directory: server/');
 console.log('   Variables: ' + Object.keys(backendVars).length);
 console.log('â”€'.repeat(80));
@@ -104,8 +104,8 @@ Object.entries(backendVars).forEach(([key, value]) => {
 });
 
 // Add frontend variables
-console.log('\nðŸ“‹ FRONTEND PROJECT: betnexanew');
-console.log('   URL: https://betnexanew.vercel.app');
+console.log('\nðŸ“‹ FRONTEND PROJECT: thunderbetnew');
+console.log('   URL: https://thunderbetnew.vercel.app');
 console.log('   Directory: ./');
 console.log('   Variables: ' + Object.keys(frontendVars).length);
 console.log('â”€'.repeat(80));
@@ -125,12 +125,12 @@ Object.entries(frontendVars).forEach(([key, value]) => {
 console.log('\n' + 'â•”' + 'â•'.repeat(78) + 'â•—');
 console.log('â•‘  ðŸ“Š SUMMARY                                                               â•‘');
 console.log('â•š' + 'â•'.repeat(78) + 'â•');
-console.log(`\nâœ… Backend (betnexanew2):  ${backendCount}/${Object.keys(backendVars).length} variables added`);
+console.log(`\nâœ… Backend (thunderbetnew2):  ${backendCount}/${Object.keys(backendVars).length} variables added`);
 if (backendFailed.length > 0) {
   console.log(`   Failed: ${backendFailed.join(', ')}`);
 }
 
-console.log(`âœ… Frontend (betnexanew):  ${frontendCount}/${Object.keys(frontendVars).length} variables added`);
+console.log(`âœ… Frontend (thunderbetnew):  ${frontendCount}/${Object.keys(frontendVars).length} variables added`);
 if (frontendFailed.length > 0) {
   console.log(`   Failed: ${frontendFailed.join(', ')}`);
 }
@@ -141,8 +141,8 @@ console.log('   2. Redeploy both projects after all variables are added');
 console.log('   3. Monitor deployment logs for errors');
 
 console.log('\nðŸ”— VERCEL DASHBOARD LINKS:');
-console.log('   Backend:  https://vercel.com/betnexa-august/betnexanew2/settings/environment-variables');
-console.log('   Frontend: https://vercel.com/betnexa-august/betnexanew/settings/environment-variables');
+console.log('   Backend:  https://vercel.com/thunderbet-august/thunderbetnew2/settings/environment-variables');
+console.log('   Frontend: https://vercel.com/thunderbet-august/thunderbetnew/settings/environment-variables');
 
 console.log('\n');
 

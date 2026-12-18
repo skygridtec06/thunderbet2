@@ -3,7 +3,7 @@
 
 🟢 GREEN (Healthy)
 ─────────────────
-Health: https://betnexa.co.ke/api/health
+Health: https://thunderbet.co.ke/api/health
 {
   "status": "Server is running",
   "supabase": {
@@ -81,7 +81,7 @@ IMMEDIATE ACTIONS (Do these now):
    WHERE state = 'idle'
    AND pid <> pg_backend_pid();
 
-4. Check if fixed: https://betnexa.co.ke/api/health
+4. Check if fixed: https://thunderbet.co.ke/api/health
 
 If STILL red after 2 minutes:
 1. Go to Database > Settings
@@ -103,12 +103,12 @@ If users report:
 "Games not loading" / "Can't login" / "Bets not working"
 
 Check immediately:
-1. Open https://betnexa.co.ke on phone
+1. Open https://thunderbet.co.ke on phone
 2. Does homepage load? → DB might be down
 3. Try login → Can't login? → Auth service down
 
 Verify database status:
-  curl https://betnexa.co.ke/api/health/database | jq .healthy
+  curl https://thunderbet.co.ke/api/health/database | jq .healthy
 
 If false → Database is unhealthy → Run RED remediation above
 
@@ -176,7 +176,7 @@ Supabase Support:
 
 Include in support ticket:
 - Project ID: skygridtec06
-- URL: https://eaqogmybihiqzivuwyav.supabase.co
+- URL: https://tbwizuylvjsckudxcfwd.supabase.co
 - Error details from /api/health/database
 - Screenshot of dashboard
 - When issue started
@@ -188,8 +188,8 @@ Include in support ticket:
 ──────────────────
 
 Each morning:
-□ Check https://betnexa.co.ke/api/health → should show "healthy"
-□ Monitor: https://betnexa.co.ke/api/health/database → no recent alerts
+□ Check https://thunderbet.co.ke/api/health → should show "healthy"
+□ Monitor: https://thunderbet.co.ke/api/health/database → no recent alerts
 □ Test: Can login and place test bet?
 □ Review: Server logs from previous 24 hours
   - Any 🔴 RED or 🚨 CRITICAL alerts?

@@ -1,9 +1,9 @@
 $deployments = @(
-    'https://betnexa-9gpqeev0i-nel-developers.vercel.app',
-    'https://betnexa-6kixgfut5-nel-developers.vercel.app',
-    'https://betnexa-mt6zo9ppa-nel-developers.vercel.app',
-    'https://betnexa-oay6shrcq-nel-developers.vercel.app',
-    'https://betnexa-rmfn1joym-nel-developers.vercel.app'
+    'https://thunderbet-9gpqeev0i-nel-developers.vercel.app',
+    'https://thunderbet-6kixgfut5-nel-developers.vercel.app',
+    'https://thunderbet-mt6zo9ppa-nel-developers.vercel.app',
+    'https://thunderbet-oay6shrcq-nel-developers.vercel.app',
+    'https://thunderbet-rmfn1joym-nel-developers.vercel.app'
 )
 
 Write-Host "Deleting frontend deployments from last 12 hours..." -ForegroundColor Cyan

@@ -1,4 +1,4 @@
-﻿const DEFAULT_BACKEND_URL = 'https://www.betnexabackend.co.ke';
+const DEFAULT_BACKEND_URL = 'https://thunderbet-globalback.vercel.app';
 
 export function getApiBaseUrl(): string {
   if (typeof window !== 'undefined' && window.location?.origin) {
@@ -7,7 +7,7 @@ export function getApiBaseUrl(): string {
       origin.includes('localhost') ||
       origin.includes('127.0.0.1') ||
       origin.includes('vercel.app') ||
-      origin.includes('betnexa.co.ke')
+      origin.includes('thunderbet.co.ke')
     ) {
       return origin;
     }

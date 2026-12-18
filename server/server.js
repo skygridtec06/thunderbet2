@@ -29,16 +29,16 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 const defaultAllowedOrigins = [
-  'https://betnexa.co.ke',
-  'https://www.betnexa.co.ke',
-  'https://betnexa-globalfront.vercel.app',
-  'https://betnexa-globalfront-phi.vercel.app',
-  'https://betnexa-globalfront-q7uslqqs9-betnexa-august.vercel.app',
-  'https://betnexa-globalfront-py1w8i4ic-betnexa-august.vercel.app',
-  'https://betnexanew.vercel.app',
-  'https://betnexanew2.vercel.app',
-  'https://www.betnexabackend.co.ke',
-  'https://betnexabackend.co.ke',
+  'https://thunderbet.co.ke',
+  'https://www.thunderbet.co.ke',
+  'https://thunderbet-globalfront.vercel.app',
+  'https://thunderbet-globalfront-phi.vercel.app',
+  'https://thunderbet-globalfront-q7uslqqs9-thunderbet-august.vercel.app',
+  'https://thunderbet-globalfront-py1w8i4ic-thunderbet-august.vercel.app',
+  'https://thunderbetnew.vercel.app',
+  'https://thunderbetnew2.vercel.app',
+  'https://thunderbet-globalback.vercel.app',
+  'https://thunderbet-globalback.vercel.app',
   'http://localhost:8080',
   'http://localhost:3000',
 ];
@@ -78,14 +78,14 @@ app.use(cors({
       return callback(null, origin);
     }
 
-    // Allow Betnexa Vercel previews without allowing unrelated Vercel projects.
+    // Allow Thunderbet Vercel previews without allowing unrelated Vercel projects.
     let hostname = '';
     try {
       hostname = new URL(origin).hostname.toLowerCase();
     } catch {
       hostname = '';
     }
-    if (hostname.startsWith('betnexa') && hostname.endsWith('.vercel.app')) {
+    if (hostname.startsWith('thunderbet') && hostname.endsWith('.vercel.app')) {
       return callback(null, origin);
     }
 

@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Card } from "@/components/ui/card";
 import { AlertCircle, Lock, Phone } from "lucide-react";
-import Logo from "@/assets/betnexa official logo .jpeg";
+import Logo from "@/assets/thunderbet-logo.svg";
 import { useUserManagement } from "@/context/UserManagementContext";
 import { useUser } from "@/context/UserContext";
 import { useBets } from "@/context/BetContext";
@@ -74,7 +74,7 @@ export default function Login() {
             level: "Administrator",
             isAdmin: true,
           };
-          localStorage.setItem('betnexa_user', JSON.stringify(adminUser));
+          localStorage.setItem('thunderbet_user', JSON.stringify(adminUser));
           setIsSubmitting(false);
           navigate("/muleiadmin");
           return;
@@ -104,7 +104,7 @@ export default function Login() {
         const adminUser = {
           id: `admin_${formData.phone}`,
           name: "Mulei Admin",
-          email: "muleiadmin@betnexa.com",
+          email: "muleiadmin@thunderbet.com",
           phone: formData.phone,
           password: formData.password,
           username: "muleiadmin",
@@ -119,7 +119,7 @@ export default function Login() {
           isAdmin: true,
         };
 
-        localStorage.setItem('betnexa_user', JSON.stringify(adminUser));
+        localStorage.setItem('thunderbet_user', JSON.stringify(adminUser));
         setIsSubmitting(false);
         navigate("/muleiadmin");
         return;
@@ -192,9 +192,9 @@ export default function Login() {
       <header className="border-b border-border/50 bg-background/95 backdrop-blur-md">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center gap-2 w-fit cursor-pointer">
-            <img src={Logo} alt="BETNEXA Logo" className="h-10 w-10 rounded-lg app-logo" />
+            <img src={Logo} alt="THUNDERBET Logo" className="h-10 w-10 rounded-lg app-logo" />
             <span className="font-display text-lg font-bold tracking-wider text-foreground">
-              BET<span className="text-primary">NEXA</span>
+              THUNDER<span className="text-primary">BET</span>
             </span>
           </div>
         </div>
@@ -206,7 +206,7 @@ export default function Login() {
           <div className="mb-8 text-center">
             <h1 className="font-display text-2xl font-bold text-foreground">Login</h1>
             <p className="mt-2 text-sm text-muted-foreground">
-              Welcome back to BETNEXA
+              Welcome back to THUNDERBET
             </p>
           </div>
 
@@ -218,7 +218,7 @@ export default function Login() {
                 Your account has been banned. Please contact support for assistance.
               </p>
               <a
-                href="https://t.me/betnexasupport"
+                href="https://t.me/thunderbetsupport"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 rounded-lg bg-sky-600 px-5 py-2.5 text-sm font-bold text-white hover:bg-sky-700 transition-colors"

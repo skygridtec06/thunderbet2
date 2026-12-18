@@ -4,7 +4,7 @@
  * Required environment variables:
  *   TEXTSMS_API_KEY    — API key from your TextSMS dashboard
  *   TEXTSMS_PARTNER_ID — Partner ID from your TextSMS dashboard
- *   TEXTSMS_SHORTCODE  — Sender name / shortcode (e.g. "BETNEXA")
+ *   TEXTSMS_SHORTCODE  — Sender name / shortcode (e.g. "THUNDERBET")
  */
 
 const https = require('https');
@@ -244,7 +244,7 @@ async function updateSmsHistoryEntry(id, updates) {
  */
 async function sendWelcomeSms(phone, username) {
   const msg =
-    `Welcome to BETNEXA, Cheers${username} ! ` +
+    `Welcome to THUNDERBET, Cheers${username} ! ` +
     `You have successfully signed up. Deposit via M-Pesa to start betting. Good luck and welcome to the site of winners!`;
   return sendSms(phone, msg);
 }
@@ -257,7 +257,7 @@ async function sendBetPlacedSms(phone, betId, stake, potentialWin, newBalance) {
     `Confirmed Bet ${betId} successfully placed. ` +
     `Stake: KSH ${Number(stake).toFixed(0)}. ` +
     `Potential win: KSH ${Number(potentialWin).toFixed(0)}. ` +
-    `Your BETNEXA balance: KSH ${Number(newBalance).toFixed(0)}.`;
+    `Your THUNDERBET balance: KSH ${Number(newBalance).toFixed(0)}.`;
   return sendSms(phone, msg);
 }
 
@@ -266,7 +266,7 @@ async function sendBetPlacedSms(phone, betId, stake, potentialWin, newBalance) {
  */
 async function sendBetWonSms(phone, betId, amountWon) {
   const msg =
-    `Congratulations! Your BETNEXA Bet ${betId} has WON! ` +
+    `Congratulations! Your THUNDERBET Bet ${betId} has WON! ` +
     `KSH ${Number(amountWon).toFixed(0)} added to your winnings balance. ` +
     `Withdraw anytime from your account.`;
   return sendSms(phone, msg);
@@ -277,9 +277,9 @@ async function sendBetWonSms(phone, betId, amountWon) {
  */
 async function sendDepositSms(phone, amount, newBalance) {
   const msg =
-    `Received a deposit of KSH ${Number(amount).toFixed(0)} on your Betnexa wallet. ` +
+    `Received a deposit of KSH ${Number(amount).toFixed(0)} on your THUNDERBET wallet. ` +
     `New balance: KSH ${Number(newBalance).toFixed(0)}. ` +
-    `Place your bets now! on https://Betnexa.co.ke`;
+    `Place your bets now! on https://thunderbet.co.ke`;
   return sendSms(phone, msg);
 }
 
@@ -291,8 +291,8 @@ async function sendWithdrawalSms(phone, amount, newBalance) {
     ? ` Your new account balance is KSH ${Number(newBalance).toFixed(0)}.`
     : '';
   const msg =
-    `Hooray!!! Your Withdrawal of KSH ${Number(amount).toFixed(0)} at BETNEXA is being processed. ` +
-    `Funds will arrive on your M-Pesa as soon as our team reviews it.${balancePart} Thanks for choosing Betnexa.`;
+    `Hooray!!! Your Withdrawal of KSH ${Number(amount).toFixed(0)} at THUNDERBET is being processed. ` +
+    `Funds will arrive on your M-Pesa as soon as our team reviews it.${balancePart} Thanks for choosing THUNDERBET.`;
   return sendSms(phone, msg);
 }
 
@@ -311,9 +311,9 @@ async function sendActivationSms(phone, username, amount, newBalance) {
     : '';
 
   const msg =
-    `Hey ${username}, your BETNEXA account has been activated successfully!` +
+    `Hey ${username}, your THUNDERBET account has been activated successfully!` +
     `${depositPart}${balancePart} Withdrawal is now enabled on your account. ` +
-    `You can now withdraw your winnings directly to M-Pesa. Login now: https://Betnexa.co.ke`;
+    `You can now withdraw your winnings directly to M-Pesa. Login now: https://thunderbet.co.ke`;
   return sendSms(phone, msg);
 }
 
@@ -327,7 +327,7 @@ async function sendUserBalanceUpdateSms(phone, newBalance, updatedAt = new Date(
     timeStyle: 'short',
   });
   const msg =
-    `Your BETNEXA account balance was updated on ${timestamp} EAT. ` +
+    `Your THUNDERBET account balance was updated on ${timestamp} EAT. ` +
     `Your new balance is KSH ${Number(newBalance).toLocaleString('en-KE', { maximumFractionDigits: 2 })}.`;
   return sendSms(phone, msg);
 }
@@ -337,8 +337,8 @@ async function sendUserBalanceUpdateSms(phone, newBalance, updatedAt = new Date(
  */
 async function sendInactivityReminderSms(phone, username) {
   const msg =
-    `Hi ${username}, we miss you at BETNEXA! ` +
-    `Log in now to check today's matches and amazing odds. Big wins await! https://Betnexa.co.ke`;
+    `Hi ${username}, we miss you at THUNDERBET! ` +
+    `Log in now to check today's matches and amazing odds. Big wins await! https://thunderbet.co.ke`;
   return sendSms(phone, msg);
 }
 
@@ -347,8 +347,8 @@ async function sendInactivityReminderSms(phone, username) {
  */
 async function sendBanSms(phone, username) {
   const msg =
-    `Hi ${username}, your BETNEXA account has been suspended due to a violation of our terms and conditions. ` +
-    `If you believe this is a mistake, please login your account on https://Betnexa.co.ke and reach out to support.`;
+    `Hi ${username}, your THUNDERBET account has been suspended due to a violation of our terms and conditions. ` +
+    `If you believe this is a mistake, please login your account on https://thunderbet.co.ke and reach out to support.`;
   return sendSms(phone, msg);
 }
 

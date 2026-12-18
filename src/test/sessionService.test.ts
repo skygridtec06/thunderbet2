@@ -25,7 +25,7 @@ describe("session creation", () => {
 
     expect(session).not.toBeNull();
     expect(session?.userId).toBe("new-user-id");
-    expect(localStorage.getItem("betnexa_session")).not.toBeNull();
+    expect(localStorage.getItem("thunderbet_session")).not.toBeNull();
     expect(insertMock).toHaveBeenCalledOnce();
   });
 });

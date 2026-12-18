@@ -139,18 +139,18 @@ See: [TESTING_ADMIN_PERSISTENCE.md](TESTING_ADMIN_PERSISTENCE.md)
 3dd4ba0 - Docs: Add Admin API quick reference guide
 ```
 
-✅ Pushed to GitHub: https://github.com/betnex01-netizen/betnexa2
+✅ Pushed to GitHub: https://github.com/betnex01-netizen/thunderbet2
 
 ✅ Auto-deployed to Vercel:
-- Frontend: https://betnexa.vercel.app
-- Backend: https://betnexa-globalback.vercel.app
+- Frontend: https://thunderbet.vercel.app
+- Backend: https://thunderbet-globalback.vercel.app
 
 ## Admin Credentials
 
 ```
 Phone: 0714945142
 Password: 4306
-Portal: https://betnexa.vercel.app/muleiadmin
+Portal: https://thunderbet.vercel.app/muleiadmin
 ```
 
 ## API Documentation
@@ -272,5 +272,5 @@ The system is ready for production use.
 
 **Last Updated:** January 2024
 **Status:** ✅ Complete and Deployed
-**Backend:** https://betnexa-globalback.vercel.app
-**Frontend:** https://betnexa.vercel.app
+**Backend:** https://thunderbet-globalback.vercel.app
+**Frontend:** https://thunderbet.vercel.app

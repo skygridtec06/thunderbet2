@@ -122,7 +122,7 @@ export const FetchGamesFetchModal = ({ isOpen, onClose, onExecute, adminPhone }:
             Fetch Games from API Football
           </DialogTitle>
           <DialogDescription>
-            Fetch prematch games and accurate odds from API Football for all BETNEXA markets.
+            Fetch prematch games and accurate odds from API Football for all THUNDERBET markets.
           </DialogDescription>
         </DialogHeader>
 
@@ -131,7 +131,7 @@ export const FetchGamesFetchModal = ({ isOpen, onClose, onExecute, adminPhone }:
             <div className="space-y-4">
               <p className="text-sm text-muted-foreground">
                 Select a date range to fetch prematch games from API Football with accurate odds
-                for all BETNEXA markets (1X2, BTTS, Over/Under, Double Chance, HT/FT, Correct Score).
+                for all THUNDERBET markets (1X2, BTTS, Over/Under, Double Chance, HT/FT, Correct Score).
               </p>
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                 <div className="space-y-2">

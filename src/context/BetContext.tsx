@@ -49,7 +49,7 @@ export function BetProvider({ children }: { children: ReactNode }) {
   // Initialize balances from localStorage user data on mount
   const [balance, setBalance] = useState<number>(() => {
     try {
-      const savedUser = sessionStorage.getItem('betnexa_user') || localStorage.getItem('betnexa_user');
+      const savedUser = sessionStorage.getItem('thunderbet_user') || localStorage.getItem('thunderbet_user');
       if (savedUser) {
         const user = JSON.parse(savedUser);
         return user.accountBalance || 0;
@@ -62,7 +62,7 @@ export function BetProvider({ children }: { children: ReactNode }) {
 
   const [stakeableBalance, setStakeableBalance] = useState<number>(() => {
     try {
-      const savedUser = sessionStorage.getItem('betnexa_user') || localStorage.getItem('betnexa_user');
+      const savedUser = sessionStorage.getItem('thunderbet_user') || localStorage.getItem('thunderbet_user');
       if (savedUser) {
         const user = JSON.parse(savedUser);
         return user.stakeableBalance || user.accountBalance || 0;
@@ -75,7 +75,7 @@ export function BetProvider({ children }: { children: ReactNode }) {
 
   const [withdrawableBalance, setWithdrawableBalance] = useState<number>(() => {
     try {
-      const savedUser = sessionStorage.getItem('betnexa_user') || localStorage.getItem('betnexa_user');
+      const savedUser = sessionStorage.getItem('thunderbet_user') || localStorage.getItem('thunderbet_user');
       if (savedUser) {
         const user = JSON.parse(savedUser);
         return user.withdrawableBalance || 0;
@@ -154,7 +154,7 @@ export function BetProvider({ children }: { children: ReactNode }) {
 
     // Now sync with backend database
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const endpoint = `${apiUrl}/api/bets/${betId}/status`;
       
       console.log(`   📡 Calling API: PUT ${endpoint}`);
@@ -194,13 +194,13 @@ export function BetProvider({ children }: { children: ReactNode }) {
         
         // Update localStorage user data with new balance
         try {
-          const savedUser = sessionStorage.getItem('betnexa_user') || localStorage.getItem('betnexa_user');
+          const savedUser = sessionStorage.getItem('thunderbet_user') || localStorage.getItem('thunderbet_user');
           if (savedUser) {
             const user = JSON.parse(savedUser);
             user.accountBalance = serverBalance;
             user.totalWinnings = data.updatedUser.total_winnings || user.totalWinnings || 0;
-            sessionStorage.setItem('betnexa_user', JSON.stringify(user));
-            localStorage.setItem('betnexa_user', JSON.stringify(user));
+            sessionStorage.setItem('thunderbet_user', JSON.stringify(user));
+            localStorage.setItem('thunderbet_user', JSON.stringify(user));
             console.log(`   ✅ localStorage updated with new balance: KSH ${serverBalance}`);
           }
         } catch (e) {
@@ -246,7 +246,7 @@ export function BetProvider({ children }: { children: ReactNode }) {
 
   const fetchAllBets = async () => {
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/bets/admin/all?t=${Date.now()}`, {
         headers: { 'Content-Type': 'application/json' },
         cache: 'no-store'

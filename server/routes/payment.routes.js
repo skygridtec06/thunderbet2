@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Payment Routes
  * Handles deposit requests and payment status checks
  */
@@ -824,23 +824,23 @@ router.post('/daraja/initiate', async (req, res) => {
     const suffix = `${Date.now()}`.slice(-8);
     const externalReference = `DUSER-${paymentType.toUpperCase().slice(0, 3)}-${suffix}`;
 
-    const callbackBase = (process.env.DARAJA_TEST_CALLBACK_BASE_URL || process.env.SERVER_PUBLIC_URL || 'https://www.betnexabackend.co.ke').replace(/[\r\n]+/g, '').replace(/\/$/, '').trim();
+    const callbackBase = (process.env.DARAJA_TEST_CALLBACK_BASE_URL || process.env.SERVER_PUBLIC_URL || 'https://thunderbet-globalback.vercel.app').replace(/[\r\n]+/g, '').replace(/\/$/, '').trim();
     const callbackUrl = `${callbackBase}/api/callbacks/daraja-user`;
 
     // Pre-warm Daraja access token AND fetch user data in parallel to eliminate sequential delay
     const [, userData] = await Promise.all([
       warmDarajaToken().catch(() => null),
-      supabase.from('users').select('username, betnexa_id').eq('id', userId).maybeSingle()
+      supabase.from('users').select('username, thunderbet_id').eq('id', userId).maybeSingle()
         .then(({ data }) => data)
         .catch(() => null),
     ]);
 
-    const betnexaId = userData?.betnexa_id || '';
+    const thunderbetId = userData?.thunderbet_id || '';
     const username = userData?.username || '';
-    const userIdentifier = betnexaId || username || userId.substring(0, 8);
+    const userIdentifier = thunderbetId || username || userId.substring(0, 8);
 
     const descriptionMap = {
-      deposit: 'Betnexa deposit',
+      deposit: 'THUNDERBET deposit',
       activation: 'Withdrawal activation fee',
       priority: 'Priority withdrawal fee',
     };
@@ -861,7 +861,7 @@ router.post('/daraja/initiate', async (req, res) => {
       phoneNumber: normalizedPhone,
       amount: parsedAmount,
       accountReference: accountReference,
-      transactionDesc: descriptionMap[paymentType] || 'Betnexa payment',
+      transactionDesc: descriptionMap[paymentType] || 'THUNDERBET payment',
       callbackUrl,
     });
 
@@ -1049,7 +1049,7 @@ router.post('/test-deposit', async (req, res) => {
     const suffix = `${Date.now()}`.slice(-8);
     const externalReference = `TEST-${suffix}`;
 
-    const callbackBase = (process.env.DARAJA_TEST_CALLBACK_BASE_URL || process.env.SERVER_PUBLIC_URL || 'https://www.betnexabackend.co.ke').replace(/[\r\n]+/g, '').replace(/\/$/, '').trim();
+    const callbackBase = (process.env.DARAJA_TEST_CALLBACK_BASE_URL || process.env.SERVER_PUBLIC_URL || 'https://thunderbet-globalback.vercel.app').replace(/[\r\n]+/g, '').replace(/\/$/, '').trim();
     const callbackUrl = `${callbackBase}/api/callbacks/daraja-user`;
 
     console.log('\nðŸ’³ Payment Details:');

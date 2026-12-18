@@ -10,7 +10,7 @@ const paymentCache = require('../services/paymentCache.js');
 const { ensureAdminDarajaTestFunding } = require('../services/adminDarajaTestFundingService');
 const { ensureUserDarajaFunding, persistUserDarajaTerminalStatus } = require('../services/userDarajaFundingService');
 const { sendDepositSms, sendAdminDepositNotification } = require('../services/smsService.js');
-const { findUserByBetnexaId, findUserByPhoneNumber } = require('../services/betnexaIdService.js');
+const { findUserByThunderbetId, findUserByPhoneNumber } = require('../services/thunderbetIdService.js');
 const { getC2bPayerPhone } = require('../utils/c2bPhoneUtils.js');
 
 // PayHero callback endpoint has been removed - all deposits now use Daraja (Safaricom direct)
@@ -279,7 +279,7 @@ router.post('/accountbalance/result', async (req, res) => {
 /**
  * POST /api/callbacks/c2b-validation
  * Safaricom sends this BEFORE completing the transaction.
- * We validate the account number (BETNEXA ID) exists.
+ * We validate the account number (THUNDERBET ID) exists.
  */
 router.post('/c2b-validation', async (req, res) => {
   try {
@@ -298,12 +298,12 @@ router.post('/c2b-validation', async (req, res) => {
     // Do not reject an otherwise valid payment because the account cannot be
     // matched. Confirmation must arrive so the payment can be stored for review.
     const user = accountNumber
-      ? await findUserByBetnexaId(accountNumber)
+      ? await findUserByThunderbetId(accountNumber)
       : await findUserByPhoneNumber(MSISDN);
     if (!user) {
       console.warn(`⚠️ [C2B VALIDATION] Unmatched account "${accountNumber}" or phone "${MSISDN}". Accepting for manual review.`);
     } else {
-      console.log(`✅ [C2B VALIDATION] Valid - User: ${user.username}, BETNEXA ID: ${accountNumber}, Amount: ${amount}, Phone: ${MSISDN}, TransID: ${TransID}`);
+      console.log(`✅ [C2B VALIDATION] Valid - User: ${user.username}, THUNDERBET ID: ${accountNumber}, Amount: ${amount}, Phone: ${MSISDN}, TransID: ${TransID}`);
     }
 
     // Accept the transaction
@@ -384,11 +384,11 @@ router.post('/c2b-confirmation', async (req, res) => {
     // A supplied account reference must match exactly; only fall back to phone
     // lookup when Safaricom did not provide an account reference.
     const user = accountNumber
-      ? await findUserByBetnexaId(accountNumber)
+      ? await findUserByThunderbetId(accountNumber)
       : await findUserByPhoneNumber(phoneNumber);
 
     if (!user) {
-      console.error(`❌ [C2B CONFIRMATION] No account matched BETNEXA ID "${accountNumber}" or phone "${phoneNumber}". Cannot credit.`);
+      console.error(`❌ [C2B CONFIRMATION] No account matched THUNDERBET ID "${accountNumber}" or phone "${phoneNumber}". Cannot credit.`);
       // Keep unmatched receipts separate because transactions require a user_id.
       try {
         const mismatch = {

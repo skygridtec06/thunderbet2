@@ -1,7 +1,7 @@
 const { createClient } = require("@supabase/supabase-js");
 
 // Use environment variables or defaults
-const supabaseUrl = process.env.SUPABASE_URL || "https://eaqogmybihiqzivuwyav.supabase.co";
+const supabaseUrl = process.env.SUPABASE_URL || "https://tbwizuylvjsckudxcfwd.supabase.co";
 const supabaseKey = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.SUPABASE_KEY;
 
 if (!supabaseKey) {
@@ -59,7 +59,7 @@ CREATE POLICY "Allow public access to betslip shares" ON public.betslip_shares
   FOR SELECT
   USING (true);
 
-📍 Location: https://supabase.com/dashboard/project/eaqogmybihiqzivuwyav/sql/new
+📍 Location: https://supabase.com/dashboard/project/tbwizuylvjsckudxcfwd/sql/new
     `);
 
     console.log("✅ Setup instructions provided");

@@ -195,7 +195,7 @@ const AdminPortal = () => {
     }
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/transactions/manual`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -386,7 +386,7 @@ const AdminPortal = () => {
     const fetchServerBetFlags = async () => {
       const requestStartedAt = performance.now();
       try {
-        const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+        const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
         const adminPhone = loggedInUser?.phone || localStorage.getItem("adminPhone") || localStorage.getItem("userPhone") || "0712345678";
         const smsResp = await fetch(`${apiUrl}/api/admin/bets/sms-triggered?phone=${adminPhone}`);
         if (!smsResp.ok) throw new Error(`SMS schedule request failed (${smsResp.status})`);
@@ -566,7 +566,7 @@ const AdminPortal = () => {
   const fetchUserTransactions = async (userId: string, user?: any) => {
     try {
       setUserTransactionsLoading(true);
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/transactions/user/${userId}`, {
         headers: { 'Content-Type': 'application/json' }
       });
@@ -628,7 +628,7 @@ const AdminPortal = () => {
       user.username?.toLowerCase().includes(query) ||
       user.phone?.toLowerCase().includes(query) ||
       user.email?.toLowerCase().includes(query) ||
-      user.betnexaId?.toLowerCase().includes(query)
+      user.thunderbetId?.toLowerCase().includes(query)
     );
   });
   const usersPageSize = 50;
@@ -667,7 +667,7 @@ const AdminPortal = () => {
     if (!window.confirm(`Ban ${selectedUsers.length} selected account${selectedUsers.length === 1 ? '' : 's'}? The standard ban SMS will be attempted for each account.`)) return;
 
     setBulkBanInProgress(true);
-    const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+    const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
     const outcomes: Array<{ userId: string; success: boolean; notificationSent: boolean; sessionsCleared: boolean }> = [];
     try {
       for (let i = 0; i < selectedUsers.length; i += 10) {
@@ -758,7 +758,7 @@ const AdminPortal = () => {
     setBroadcastResult(null);
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/sms-broadcast`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -812,7 +812,7 @@ const AdminPortal = () => {
 
     setDeletingMarkedBets(true);
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const betIdsArray = Array.from(markedBets);
       
       const response = await fetch(`${apiUrl}/api/admin/bets/bulk-delete`, {
@@ -867,7 +867,7 @@ const AdminPortal = () => {
 
     setDeletingMarkedGames(true);
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const gameIdsArray = Array.from(markedGames);
       
       const response = await fetch(`${apiUrl}/api/admin/games/bulk-delete`, {
@@ -904,7 +904,7 @@ const AdminPortal = () => {
     try {
       console.log(`🔓 Admin activating withdrawal for user: ${userId} (${userName})`);
       
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/users/${userId}/activate-withdrawal`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
@@ -947,7 +947,7 @@ const AdminPortal = () => {
     try {
       console.log(`🔒 Admin deactivating withdrawal for user: ${userId} (${userName})`);
       
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/users/${userId}/deactivate-withdrawal`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
@@ -995,7 +995,7 @@ const AdminPortal = () => {
       }
 
       // Call backend to delete user
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/payments/admin/users/${userId}`, {
         method: 'DELETE',
         headers: { 'Content-Type': 'application/json' }
@@ -1660,7 +1660,7 @@ const AdminPortal = () => {
         return;
       }
       
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/games/${id}/markets`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
@@ -1689,7 +1689,7 @@ const AdminPortal = () => {
     if (!game) return;
     const newHot = !game.isHot;
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/games/${id}/hot`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
@@ -1711,7 +1711,7 @@ const AdminPortal = () => {
   const removeGameHandler = async (id: string) => {
     if (!confirm('Are you sure you want to delete this game?')) return;
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/games/${id}`, {
         method: 'DELETE',
         headers: { 'Content-Type': 'application/json' },
@@ -1741,7 +1741,7 @@ const AdminPortal = () => {
     try {
       const now = new Date().toISOString();
       
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/games/${gameId}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
@@ -1793,7 +1793,7 @@ const AdminPortal = () => {
 
     try {
       const now = new Date().toISOString();
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/games/${gameId}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
@@ -1842,7 +1842,7 @@ const AdminPortal = () => {
       const newKickoffStartTimeMs = kickoffStartMs + pauseDuration;
       const newKickoffStartTime = new Date(newKickoffStartTimeMs).toISOString();
 
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/games/${gameId}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
@@ -1922,7 +1922,7 @@ const AdminPortal = () => {
       // Preserve existing DB markets, only update 1X2 odds
       const existingMarkets = game.markets || {};
 
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/games/${gameId}/score`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
@@ -1979,7 +1979,7 @@ const AdminPortal = () => {
     }
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/games/${gameId}/score`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
@@ -2016,7 +2016,7 @@ const AdminPortal = () => {
     if (!game) return;
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/games/${gameId}/end`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
@@ -2052,7 +2052,7 @@ const AdminPortal = () => {
     }
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/games/${gameId}/revert`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
@@ -2084,7 +2084,7 @@ const AdminPortal = () => {
     if (!game) return;
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       console.log(`⏱️  Marking halftime for game: ${gameId}`);
       
       const response = await fetch(`${apiUrl}/api/admin/games/${gameId}/halftime`, {
@@ -2117,7 +2117,7 @@ const AdminPortal = () => {
     if (!game) return;
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       console.log(`▶️  Resuming second half for game: ${gameId}`);
       
       const response = await fetch(`${apiUrl}/api/admin/games/${gameId}/resume-second-half`, {
@@ -2158,7 +2158,7 @@ const AdminPortal = () => {
   const markGameLive = async (gameId: string) => {
     if (!ensureManualGame(gameId)) return;
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       console.log(`🔴 Marking game as live: ${gameId}`);
       
       const response = await fetch(`${apiUrl}/api/admin/games/${gameId}`, {
@@ -2197,7 +2197,7 @@ const AdminPortal = () => {
     let marketsSaved = false;
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       console.log(`✏️  Updating game details: ${gameId}`);
       
       // Update game details (league, teams, kickoff, 1X2 odds)
@@ -2312,7 +2312,7 @@ const AdminPortal = () => {
     if (!game) return;
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       console.log(`⏱️  Setting custom time for game: ${gameId} to ${minute}:${seconds}`);
       
       const response = await fetch(`${apiUrl}/api/admin/games/${gameId}/set-time`, {
@@ -2394,7 +2394,7 @@ const AdminPortal = () => {
     if (!bet?.id || sendingBetSmsId === bet.id || smsTriggeredBets[bet.id] || scheduledBetSms[bet.id]) return;
     setSendingBetSmsId(bet.id);
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const adminPhone = localStorage.getItem("adminPhone") || localStorage.getItem("userPhone") || loggedInUser?.phone || "0712345678";
       const response = await fetch(`${apiUrl}/api/admin/bets/${bet.id}/send-sms`, {
         method: 'POST',
@@ -2460,7 +2460,7 @@ const AdminPortal = () => {
 
     setSavingScheduledSms(true);
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const adminPhone = localStorage.getItem("adminPhone") || localStorage.getItem("userPhone") || loggedInUser?.phone || "0712345678";
       const response = await fetch(`${apiUrl}/api/admin/bets/${scheduleSmsDialogBet.id}/schedule-sms`, {
         method: "POST",
@@ -2488,7 +2488,7 @@ const AdminPortal = () => {
     if (cancellingScheduledSmsBetId === betId) return;
     setCancellingScheduledSmsBetId(betId);
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const adminPhone = localStorage.getItem("adminPhone") || localStorage.getItem("userPhone") || loggedInUser?.phone || "0712345678";
       const response = await fetch(`${apiUrl}/api/admin/bets/${betId}/schedule-sms/cancel`, {
         method: "POST",
@@ -2515,7 +2515,7 @@ const AdminPortal = () => {
   const fetchFailedPayments = async () => {
     setLoadingPayments(true);
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/payments/admin/failed`);
       const data = await response.json();
       if (data.success) {
@@ -2533,7 +2533,7 @@ const AdminPortal = () => {
     setLoadingTransactions(true);
     setTransactionLoadError('');
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const phone = loggedInUser?.phone || '';
       const response = await fetch(`${apiUrl}/api/admin/transactions?phone=${encodeURIComponent(phone)}`, {
         method: 'GET',
@@ -2560,7 +2560,7 @@ const AdminPortal = () => {
         : status === 'failed'
           ? 'mark-rejected'
           : 'mark-pending';
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/activation-fees/${transaction.fee_record_id}/${action}`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
@@ -2591,7 +2591,7 @@ const AdminPortal = () => {
 
     setCancelingPendingTransactions(true);
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/transactions/cancel-all-pending`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -2683,7 +2683,7 @@ const AdminPortal = () => {
   const fetchAllPayments = async () => {
     setLoadingPayments(true);
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const phone = loggedInUser?.phone || '';
       const response = await fetch(`${apiUrl}/api/admin/payments?phone=${encodeURIComponent(phone)}`, {
         method: 'GET',
@@ -2704,7 +2704,7 @@ const AdminPortal = () => {
     setLoadingC2bMismatches(true);
     setC2bMismatchesError("");
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const phone = loggedInUser?.phone || '';
       const response = await fetch(`${apiUrl}/api/admin/c2b-mismatches?phone=${encodeURIComponent(phone)}`);
       const data = await response.json();
@@ -2730,7 +2730,7 @@ const AdminPortal = () => {
     setC2bSearchingMismatchId(mismatchId);
     setC2bResolutionMessages((previous) => ({ ...previous, [mismatchId]: "" }));
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const phone = loggedInUser?.phone || '';
       const response = await fetch(
         `${apiUrl}/api/admin/c2b-mismatches/search-users?q=${encodeURIComponent(query)}&phone=${encodeURIComponent(phone)}`
@@ -2767,7 +2767,7 @@ const AdminPortal = () => {
     setC2bResolvingMismatchId(mismatchId);
     setC2bResolutionMessages((previous) => ({ ...previous, [mismatchId]: "" }));
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/c2b-mismatches/${encodeURIComponent(mismatchId)}/resolve`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -2837,7 +2837,7 @@ const AdminPortal = () => {
     setLoadingSmsHistory(true);
     setSmsHistoryError('');
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const params = new URLSearchParams({
         phone: loggedInUser.phone,
         limit: String(smsHistoryPageSize),
@@ -2914,7 +2914,7 @@ const AdminPortal = () => {
       setResolvingPayment(externalReference);
       const data = resolutionData[externalReference] || {};
 
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(
         `${apiUrl}/api/payments/admin/resolve/${externalReference}`,
         {
@@ -3001,7 +3001,7 @@ const AdminPortal = () => {
       attempts += 1;
 
       try {
-        const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+        const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
         const response = await fetch(`${apiUrl}/api/admin/daraja-test/status?phone=${encodeURIComponent(loggedInUser?.phone || '')}&checkoutRequestId=${encodeURIComponent(checkoutRequestId)}`);
         const data = await response.json();
 
@@ -3085,7 +3085,7 @@ const AdminPortal = () => {
     setDarajaTestMessage('Sending STK push request to Daraja...');
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/admin/daraja-test/deposit`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -4929,7 +4929,7 @@ const AdminPortal = () => {
                               onClick={async () => {
                                 let balanceNotificationSent: boolean | null = null;
                                 try {
-                                  const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+                                  const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
 
                                   // If user details are being edited, call the backend API
                                   if (
@@ -5032,7 +5032,7 @@ const AdminPortal = () => {
                             <Badge variant="outline" className="text-[10px]">{user.username}</Badge>
                           </div>
                           <div className="grid gap-2 text-xs text-muted-foreground">
-                            <p><strong>User ID:</strong> <span className="font-mono font-bold text-primary">{user.betnexaId || 'N/A'}</span></p>
+                            <p><strong>User ID:</strong> <span className="font-mono font-bold text-primary">{user.thunderbetId || 'N/A'}</span></p>
                             <p><strong>Email:</strong> {user.email}</p>
                             <p><strong>Phone:</strong> {user.phone}</p>
                             <p><strong>Member Since:</strong> {user.createdAt ? formatDateInEAT(user.createdAt) : user.joinDate || 'N/A'}</p>
@@ -5128,7 +5128,7 @@ const AdminPortal = () => {
                                 const action = user.isBanned ? 'unban' : 'ban';
                                 if (!window.confirm(`Are you sure you want to ${action} ${user.name}?`)) return;
                                 try {
-                                  const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+                                  const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
                                   const res = await fetch(`${apiUrl}/api/admin/users/${user.id}/ban`, {
                                     method: 'PUT',
                                     headers: { 'Content-Type': 'application/json' },
@@ -5794,7 +5794,7 @@ const AdminPortal = () => {
                                   }`}
                                 >
                                   <span className="block font-medium text-foreground">
-                                    {recipient.name || recipient.username || "BETNEXA user"}
+                                    {recipient.name || recipient.username || "THUNDERBET user"}
                                   </span>
                                   {recipient.username && recipient.name && (
                                     <span className="block text-xs text-muted-foreground">@{recipient.username}</span>

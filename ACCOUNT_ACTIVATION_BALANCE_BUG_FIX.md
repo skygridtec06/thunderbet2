@@ -173,7 +173,7 @@ WHERE stakeable_balance IS NULL
 ## Verification Steps (After Deployment)
 
 1. **Check Deployment**:
-   - Visit https://betnexaclone-clone-masters.vercel.app/api/health
+   - Visit https://thunderbetclone-clone-masters.vercel.app/api/health
    - Should return healthy status
 
 2. **Test Activation**:

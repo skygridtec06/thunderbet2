@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 /**
- * Import API-Football fixtures + odds into BETNEXA DB.
+ * Import API-Football fixtures + odds into THUNDERBET DB.
  * - Adds 20 upcoming games per day from tomorrow to day 20 (inclusive)
  * - Adds 5 live games
  * - Major leagues only

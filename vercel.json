@@ -1,5 +1,5 @@
 {
-  "name": "betnexa-globalfront",
+  "name": "thunderbet-globalfront",
   "buildCommand": "npm run build",
   "installCommand": "npm ci",
   "devCommand": "npm run dev",
@@ -8,7 +8,7 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://www.betnexabackend.co.ke/api/$1"
+      "destination": "https://thunderbet-globalback.vercel.app/api/$1"
     },
     {
       "source": "/(.*)",

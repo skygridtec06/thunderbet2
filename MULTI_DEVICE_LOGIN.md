@@ -2,7 +2,7 @@
 
 ## Overview
 
-Your BETNEXA platform now supports **unlimited concurrent logins** from different devices. Users can:
+Your THUNDERBET platform now supports **unlimited concurrent logins** from different devices. Users can:
 - Login on phone, tablet, and desktop simultaneously
 - Manage all active devices
 - Logout from specific devices

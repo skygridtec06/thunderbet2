@@ -21,8 +21,8 @@
 ✅ Diagnostics Endpoint                   PASSED (200 OK)
 ✅ Admin Payments Endpoint                PASSED (200 OK)
 ✅ Fetch-API-Football Test Endpoint       PASSED (200 OK)
-✅ CORS Configuration (betnexa.co.ke)     PASSED
-✅ CORS Configuration (www.betnexa.co.ke) PASSED
+✅ CORS Configuration (thunderbet.co.ke)     PASSED
+✅ CORS Configuration (www.thunderbet.co.ke) PASSED
 ✅ Admin Authentication Middleware        PASSED
 ✅ Route Mounting Verification            PASSED
 ✅ Database Connection                    PASSED
@@ -145,10 +145,10 @@ Database Query:           < 500ms
 
 ### Allowed Origins
 ```
-✅ https://betnexa.vercel.app
-✅ https://betnexa-server.vercel.app
-✅ https://betnexa.co.ke
-✅ https://www.betnexa.co.ke
+✅ https://thunderbet.vercel.app
+✅ https://thunderbet-server.vercel.app
+✅ https://thunderbet.co.ke
+✅ https://www.thunderbet.co.ke
 ✅ http://localhost:3000
 ✅ http://localhost:8080
 ✅ All *.vercel.app subdomains (wildcard)
@@ -236,7 +236,7 @@ Database Query:           < 500ms
 
 **Testing Environment:**
 - Local: Windows 10/11, Node.js v20.14.0
-- Production: Vercel (betnexa-globalback.vercel.app)
+- Production: Vercel (thunderbet-globalback.vercel.app)
 
 **Documentation:**
 - See TEST_RESULTS.md for detailed test cases

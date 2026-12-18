@@ -4,100 +4,56 @@
 
 @layer base {
   :root {
-    --background: 220 20% 7%;
-    --foreground: 0 0% 95%;
+    --background: 226 54% 15%;
+    --foreground: 0 0% 100%;
 
-    --card: 220 18% 10%;
-    --card-foreground: 0 0% 95%;
+    --card: 223 56% 22%;
+    --card-foreground: 0 0% 100%;
 
-    --popover: 220 18% 10%;
-    --popover-foreground: 0 0% 95%;
+    --popover: 223 56% 22%;
+    --popover-foreground: 0 0% 100%;
 
-    --primary: 142 72% 45%;
-    --primary-foreground: 220 20% 7%;
+    --primary: 9 81% 54%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 220 16% 16%;
-    --secondary-foreground: 0 0% 90%;
+    --secondary: 225 52% 12%;
+    --secondary-foreground: 0 0% 100%;
 
-    --muted: 220 14% 14%;
-    --muted-foreground: 220 10% 55%;
+    --muted: 223 56% 22%;
+    --muted-foreground: 221 50% 80%;
 
-    --accent: 142 72% 45%;
-    --accent-foreground: 220 20% 7%;
+    --accent: 9 81% 54%;
+    --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 72% 51%;
-    --destructive-foreground: 0 0% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 220 14% 18%;
-    --input: 220 14% 18%;
-    --ring: 142 72% 45%;
+    --border: 223 45% 32%;
+    --input: 223 45% 32%;
+    --ring: 9 81% 54%;
 
     --radius: 0.75rem;
 
-    --neon-glow: 142 72% 55%;
-    --gold: 45 93% 58%;
-    --gold-foreground: 220 20% 7%;
-    --live: 0 85% 55%;
-    --warning: 38 92% 50%;
+    --neon-glow: 9 81% 54%;
+    --gold: 9 81% 54%;
+    --gold-foreground: 0 0% 100%;
+    --live: 0 84% 60%;
+    --warning: 9 81% 54%;
 
-    --sidebar-background: 220 18% 10%;
-    --sidebar-foreground: 0 0% 90%;
-    --sidebar-primary: 142 72% 45%;
-    --sidebar-primary-foreground: 220 20% 7%;
-    --sidebar-accent: 220 14% 14%;
-    --sidebar-accent-foreground: 0 0% 90%;
-    --sidebar-border: 220 14% 18%;
-    --sidebar-ring: 142 72% 45%;
+    --sidebar-background: 223 56% 22%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 9 81% 54%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 225 52% 12%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 223 45% 32%;
+    --sidebar-ring: 9 81% 54%;
 
     --font-display: "Segoe UI", "Tahoma", "Arial", sans-serif;
     --font-body: "Segoe UI", "Tahoma", "Arial", sans-serif;
     --font-emoji: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", "Twemoji Mozilla", "Segoe UI Symbol", "Android Emoji", sans-serif;
   }
 
-  :root.light {
-    --background: 270 30% 98%;
-    --foreground: 260 20% 12%;
-
-    --card: 0 0% 100%;
-    --card-foreground: 260 20% 12%;
-
-    --popover: 0 0% 100%;
-    --popover-foreground: 260 20% 12%;
-
-    --primary: 280 85% 55%;
-    --primary-foreground: 0 0% 100%;
-
-    --secondary: 190 70% 92%;
-    --secondary-foreground: 260 20% 15%;
-
-    --muted: 270 20% 93%;
-    --muted-foreground: 260 10% 40%;
-
-    --accent: 320 80% 55%;
-    --accent-foreground: 0 0% 100%;
-
-    --destructive: 0 80% 55%;
-    --destructive-foreground: 0 0% 100%;
-
-    --border: 270 20% 88%;
-    --input: 270 20% 88%;
-    --ring: 280 85% 55%;
-
-    --neon-glow: 280 85% 60%;
-    --gold: 45 100% 50%;
-    --gold-foreground: 260 20% 12%;
-    --live: 350 90% 55%;
-    --warning: 38 100% 50%;
-
-    --sidebar-background: 0 0% 100%;
-    --sidebar-foreground: 260 20% 15%;
-    --sidebar-primary: 280 85% 55%;
-    --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 190 70% 92%;
-    --sidebar-accent-foreground: 260 20% 15%;
-    --sidebar-border: 270 20% 88%;
-    --sidebar-ring: 280 85% 55%;
-  }
 }
 
 @layer base {
@@ -130,27 +86,27 @@
 
 @layer utilities {
   .text-glow {
-    text-shadow: 0 0 10px hsl(142 72% 45% / 0.5), 0 0 30px hsl(142 72% 45% / 0.2);
+    text-shadow: 0 0 10px hsl(9 81% 54% / 0.5), 0 0 30px hsl(9 81% 54% / 0.2);
   }
 
   .neon-border {
-    box-shadow: 0 0 5px hsl(142 72% 45% / 0.3), inset 0 0 5px hsl(142 72% 45% / 0.1);
+    box-shadow: 0 0 5px hsl(9 81% 54% / 0.3), inset 0 0 5px hsl(9 81% 54% / 0.1);
   }
 
   .card-glow {
-    box-shadow: 0 4px 20px hsl(220 20% 0% / 0.5), 0 0 15px hsl(142 72% 45% / 0.05);
+    box-shadow: 0 4px 20px hsl(226 54% 8% / 0.5), 0 0 15px hsl(9 81% 54% / 0.05);
   }
 
   .gradient-primary {
-    background: linear-gradient(135deg, hsl(142 72% 45%), hsl(160 72% 40%));
+    background: linear-gradient(135deg, hsl(9 81% 54%), hsl(16 80% 48%));
   }
 
   .gradient-dark {
-    background: linear-gradient(180deg, hsl(220 20% 9%), hsl(220 20% 5%));
+    background: linear-gradient(180deg, hsl(223 56% 22%), hsl(226 54% 15%));
   }
 
   .gradient-card {
-    background: linear-gradient(145deg, hsl(220 18% 12%), hsl(220 18% 8%));
+    background: linear-gradient(145deg, hsl(223 56% 22%), hsl(226 54% 15%));
   }
 
   .pulse-live {
@@ -164,66 +120,20 @@
 
   .odds-btn {
     @apply px-3 py-2 rounded-md text-sm font-semibold transition-all duration-200 cursor-pointer;
-    background: hsl(220 14% 16%);
-    color: hsl(0 0% 90%);
-    border: 1px solid hsl(220 14% 22%);
+    background: hsl(225 52% 12%);
+    color: hsl(0 0% 100%);
+    border: 1px solid hsl(223 45% 32%);
   }
 
   .odds-btn:hover {
-    background: hsl(142 72% 45% / 0.15);
-    border-color: hsl(142 72% 45% / 0.5);
-    color: hsl(142 72% 55%);
+    background: hsl(9 81% 54% / 0.15);
+    border-color: hsl(9 81% 54% / 0.5);
+    color: hsl(9 81% 54%);
   }
 
   .odds-btn.selected {
-    background: hsl(142 72% 45% / 0.2);
-    border-color: hsl(142 72% 45%);
-    color: hsl(142 72% 55%);
-  }
-
-  :root.light .text-glow {
-    text-shadow: 0 0 10px hsl(280 85% 55% / 0.5), 0 0 30px hsl(320 80% 55% / 0.3);
-  }
-
-  :root.light .neon-border {
-    box-shadow: 0 0 5px hsl(280 85% 55% / 0.3), inset 0 0 5px hsl(280 85% 55% / 0.1);
-  }
-
-  :root.light .card-glow {
-    box-shadow: 0 4px 20px hsl(270 30% 70% / 0.2), 0 0 15px hsl(280 85% 55% / 0.08);
-  }
-
-  :root.light .gradient-primary {
-    background: linear-gradient(135deg, hsl(280 85% 55%), hsl(320 80% 55%));
-  }
-
-  :root.light .gradient-dark {
-    background: linear-gradient(180deg, hsl(270 30% 97%), hsl(270 30% 94%));
-  }
-
-  :root.light .gradient-card {
-    background: linear-gradient(145deg, hsl(0 0% 100%), hsl(270 20% 97%));
-  }
-
-  :root.light .odds-btn {
-    background: hsl(270 20% 96%);
-    color: hsl(260 20% 20%);
-    border: 1px solid hsl(270 20% 88%);
-  }
-
-  :root.light .odds-btn:hover {
-    background: hsl(280 85% 55% / 0.1);
-    border-color: hsl(280 85% 55% / 0.5);
-    color: hsl(280 85% 55%);
-  }
-
-  :root.light .odds-btn.selected {
-    background: hsl(280 85% 55% / 0.15);
-    border-color: hsl(280 85% 55%);
-    color: hsl(280 85% 55%);
-  }
-
-  :root.light .app-logo {
-    mix-blend-mode: screen;
+    background: hsl(9 81% 54% / 0.2);
+    border-color: hsl(9 81% 54%);
+    color: hsl(9 81% 54%);
   }
 }

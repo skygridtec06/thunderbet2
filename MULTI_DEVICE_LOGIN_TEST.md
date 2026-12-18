@@ -53,7 +53,7 @@ Action Needed: Device 2 needs to navigate away and back, or refresh to see new b
 
 **Device 1 (Laptop):**
 ```
-1. Open https://betnexa.vercel.app
+1. Open https://thunderbet.vercel.app
 2. Click "Login"
 3. Enter phone: 0714945142 (admin) or registered user phone
 4. Enter password: 4306 (admin) or user password
@@ -61,13 +61,13 @@ Action Needed: Device 2 needs to navigate away and back, or refresh to see new b
 6. ✓ See the dashboard
 7. Open browser DevTools (F12)
 8. Go to Application → Local Storage
-9. Look for "betnexa_session" and "betnexa_user"
+9. Look for "thunderbet_session" and "thunderbet_user"
 10. Note the sessionId
 ```
 
 **Device 2 (Phone/Tablet):**
 ```
-1. Open https://betnexa.vercel.app (mobile browser)
+1. Open https://thunderbet.vercel.app (mobile browser)
 2. Repeat the same login steps
 3. ✓ Both devices now show "Logged In"
 4. Check browser DevTools → Local Storage

@@ -1,9 +1,9 @@
-# SUPABASE SETUP GUIDE FOR BETNEXA
+# SUPABASE SETUP GUIDE FOR THUNDERBET
 
 ## Step 1: Get Your Supabase Service Key
 
 1. Go to https://app.supabase.com/
-2. Click your project: **eaqogmybihiqzivuwyav**
+2. Click your project: **tbwizuylvjsckudxcfwd**
 3. Go to **Settings** → **API**
 4. Copy the **service_role** secret key (NOT the anon key)
    - This will be your `SUPABASE_SERVICE_KEY`
@@ -20,7 +20,7 @@
 
 In `server/.env`:
 ```
-SUPABASE_URL=https://eaqogmybihiqzivuwyav.supabase.co
+SUPABASE_URL=https://tbwizuylvjsckudxcfwd.supabase.co
 SUPABASE_SERVICE_KEY=<your-service-key-here>
 SUPABASE_ANON_KEY=<your-anon-key-here>
 ```
@@ -29,11 +29,11 @@ SUPABASE_ANON_KEY=<your-anon-key-here>
 
 ## Step 4: Update Frontend Environment
 
-On Vercel Dashboard (betnexa project):
+On Vercel Dashboard (thunderbet project):
 - Settings → Environment Variables
 - Add:
   ```
-  VITE_SUPABASE_URL=https://eaqogmybihiqzivuwyav.supabase.co
+  VITE_SUPABASE_URL=https://tbwizuylvjsckudxcfwd.supabase.co
   VITE_SUPABASE_ANON_KEY=<your-anon-key-here>
   VITE_API_URL=https://server-tau-puce.vercel.app
   ```
@@ -45,7 +45,7 @@ On Vercel Dashboard (betnexa project):
 3. Go to **URL Configuration**
 4. Add Redirect URLs:
    - `http://localhost:3000/**`
-   - `https://betnexa-****.vercel.app/**` (your frontend URL)
+   - `https://thunderbet-****.vercel.app/**` (your frontend URL)
    - `https://server-tau-puce.vercel.app/**`
 
 ## Step 6: Test Connection

@@ -47,7 +47,7 @@
 ### Step 1: Deploy Database Schema (Manual)
 
 1. Go to [Supabase Dashboard](https://app.supabase.com)
-2. Click Project: **eaqogmybihiqzivuwyav**
+2. Click Project: **tbwizuylvjsckudxcfwd**
 3. Left sidebar → **SQL Editor**
 4. Click **New Query**
 5. Copy the entire content of `supabase-schema-fresh.sql`
@@ -73,7 +73,7 @@ Should show these set:
 
 **If missing:**
 ```bash
-npx vercel env add SUPABASE_URL https://eaqogmybihiqzivuwyav.supabase.co --yes
+npx vercel env add SUPABASE_URL https://tbwizuylvjsckudxcfwd.supabase.co --yes
 npx vercel env add SUPABASE_SERVICE_KEY <your-service-key> --yes
 ```
 
@@ -89,13 +89,13 @@ interface ImportMetaEnv {
 
 Backend `server/.env`:
 ```
-SUPABASE_URL=https://eaqogmybihiqzivuwyav.supabase.co
+SUPABASE_URL=https://tbwizuylvjsckudxcfwd.supabase.co
 SUPABASE_SERVICE_KEY=<your-service-key>
 ```
 
 ### Step 4: Test the Flow
 
-1. Go to https://betnexa.vercel.app/signup
+1. Go to https://thunderbet.vercel.app/signup
 2. Sign up with new user (e.g., phone: 254711111111)
 3. Check console - should see "Signup successful"
 4. Go to [Supabase Dashboard](https://app.supabase.com)
@@ -150,22 +150,22 @@ Admin changes sync through database
 
 ## Environment Variables Checklist
 
-### Vercel Frontend (betnexa)
+### Vercel Frontend (thunderbet)
 ```
-VITE_SUPABASE_URL = https://eaqogmybihiqzivuwyav.supabase.co
-VITE_SUPABASE_ANON_KEY = sb_publishable_Lc8dQIzND4_qyIbN2EuQrQ_0Ma0OINQ  
-VITE_API_URL = https://betnexa-globalback.vercel.app
+VITE_SUPABASE_URL = https://tbwizuylvjsckudxcfwd.supabase.co
+VITE_SUPABASE_ANON_KEY = sb_publishable_0fZX79f60ICu49RsHlNFUw_QMa1M_r4
+VITE_API_URL = https://thunderbet-globalback.vercel.app
 ```
 
 ### Vercel Backend (server)
 ```
-SUPABASE_URL = https://eaqogmybihiqzivuwyav.supabase.co
+SUPABASE_URL = https://tbwizuylvjsckudxcfwd.supabase.co
 SUPABASE_SERVICE_KEY = [your-service-key]
 PAYHERO_API_KEY = [your-payhero-key]
 PAYHERO_API_SECRET = [your-payhero-secret]
 PAYHERO_ACCOUNT_ID = 3398
 NODE_ENV = production
-CALLBACK_URL = https://betnexa-globalback.vercel.app/api/callbacks
+CALLBACK_URL = https://thunderbet-globalback.vercel.app/api/callbacks
 ```
 
 ---

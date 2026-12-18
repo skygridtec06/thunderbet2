@@ -1,5 +1,5 @@
 /**
- * BETNEXA ID Generator
+ * THUNDERBET ID Generator
  * Generates unique user IDs in format XNNN
  * X = consonant letter (B,C,D,F,G,H,J,K,L,M,N,P,Q,R,S,T,V,W,X,Y,Z)
  * N = digit from 2-9 (excludes 0 and 1)
@@ -14,9 +14,9 @@ const CONSONANTS = 'BCDFGHJKLMNPQRSTVWXYZ';
 const DIGITS = '23456789';
 
 /**
- * Generate a random BETNEXA ID in format XNNN
+ * Generate a random THUNDERBET ID in format XNNN
  */
-function generateRandomBetnexaId() {
+function generateRandomThunderbetId() {
   const letter = CONSONANTS[Math.floor(Math.random() * CONSONANTS.length)];
   const d1 = DIGITS[Math.floor(Math.random() * DIGITS.length)];
   const d2 = DIGITS[Math.floor(Math.random() * DIGITS.length)];
@@ -25,22 +25,22 @@ function generateRandomBetnexaId() {
 }
 
 /**
- * Generate a unique BETNEXA ID that doesn't already exist in the database.
+ * Generate a unique THUNDERBET ID that doesn't already exist in the database.
  * Retries up to maxAttempts times to find a unique one.
  */
-async function generateUniqueBetnexaId(maxAttempts = 20) {
+async function generateUniqueThunderbetId(maxAttempts = 20) {
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
-    const candidate = generateRandomBetnexaId();
+    const candidate = generateRandomThunderbetId();
 
     // Check if this ID already exists (case-insensitive)
     const { data, error } = await supabase
       .from('users')
       .select('id')
-      .ilike('betnexa_id', candidate)
+      .ilike('thunderbet_id', candidate)
       .limit(1);
 
     if (error) {
-      console.warn(`⚠️ Error checking betnexa_id uniqueness (attempt ${attempt + 1}):`, error.message);
+      console.warn(`⚠️ Error checking thunderbet_id uniqueness (attempt ${attempt + 1}):`, error.message);
       throw error;
     }
 
@@ -48,7 +48,7 @@ async function generateUniqueBetnexaId(maxAttempts = 20) {
       return candidate; // Unique!
     }
 
-    console.log(`⚠️ BETNEXA ID ${candidate} already taken, retrying...`);
+    console.log(`⚠️ THUNDERBET ID ${candidate} already taken, retrying...`);
   }
 
   // Fallback: extend to 5 chars (XNNNN) if all 4-char combos seem busy
@@ -58,23 +58,23 @@ async function generateUniqueBetnexaId(maxAttempts = 20) {
 }
 
 /**
- * Find a user by their BETNEXA ID (case-insensitive).
+ * Find a user by their THUNDERBET ID (case-insensitive).
  * Returns the user row or null.
  */
-async function findUserByBetnexaId(betnexaId) {
-  if (!betnexaId || typeof betnexaId !== 'string') return null;
+async function findUserByThunderbetId(thunderbetId) {
+  if (!thunderbetId || typeof thunderbetId !== 'string') return null;
 
-  const normalized = betnexaId.trim().toUpperCase();
+  const normalized = thunderbetId.trim().toUpperCase();
   if (!/^[A-Z]\d{3,5}$/.test(normalized)) return null;
 
   const { data, error } = await supabase
     .from('users')
     .select('*')
-    .ilike('betnexa_id', normalized)
+    .ilike('thunderbet_id', normalized)
     .limit(1);
 
   if (error) {
-    console.error('Error finding user by betnexa_id:', error.message);
+    console.error('Error finding user by thunderbet_id:', error.message);
     return null;
   }
 
@@ -109,52 +109,52 @@ async function findUserByPhoneNumber(phoneNumber) {
 }
 
 /**
- * Assign BETNEXA IDs to all existing users who don't have one.
+ * Assign THUNDERBET IDs to all existing users who don't have one.
  * Call this once after adding the column.
  */
-async function backfillBetnexaIds() {
+async function backfillThunderbetIds() {
   const { data: users, error } = await supabase
     .from('users')
     .select('id')
-    .or('betnexa_id.is.null');
+    .or('thunderbet_id.is.null');
 
   if (error) {
-    console.error('Error fetching users without betnexa_id:', error.message);
+    console.error('Error fetching users without thunderbet_id:', error.message);
     return { success: false, error: error.message };
   }
 
   if (!users || users.length === 0) {
-    console.log('✅ All users already have BETNEXA IDs');
+    console.log('✅ All users already have THUNDERBET IDs');
     return { success: true, updated: 0 };
   }
 
   let updated = 0;
   for (const user of users) {
     try {
-      const newId = await generateUniqueBetnexaId();
+      const newId = await generateUniqueThunderbetId();
       const { error: updateError } = await supabase
         .from('users')
-        .update({ betnexa_id: newId })
+        .update({ thunderbet_id: newId })
         .eq('id', user.id);
 
       if (updateError) {
-        console.warn(`⚠️ Failed to assign betnexa_id to user ${user.id}:`, updateError.message);
+        console.warn(`⚠️ Failed to assign thunderbet_id to user ${user.id}:`, updateError.message);
       } else {
         updated++;
       }
     } catch (err) {
-      console.warn(`⚠️ Error assigning betnexa_id to user ${user.id}:`, err.message);
+      console.warn(`⚠️ Error assigning thunderbet_id to user ${user.id}:`, err.message);
     }
   }
 
-  console.log(`✅ Backfilled ${updated} BETNEXA IDs out of ${users.length} users`);
+  console.log(`✅ Backfilled ${updated} THUNDERBET IDs out of ${users.length} users`);
   return { success: true, updated, total: users.length };
 }
 
 module.exports = {
-  generateRandomBetnexaId,
-  generateUniqueBetnexaId,
-  findUserByBetnexaId,
+  generateRandomThunderbetId,
+  generateUniqueThunderbetId,
+  findUserByThunderbetId,
   findUserByPhoneNumber,
-  backfillBetnexaIds,
+  backfillThunderbetIds,
 };

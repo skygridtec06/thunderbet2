@@ -24,7 +24,7 @@ INSERT INTO users (
   'admin',
   '0714945142',
   '4306',
-  'admin@betnexa.com',
+  'admin@thunderbet.com',
   0.00,
   0,
   0.00,
@@ -40,7 +40,7 @@ ON CONFLICT (phone_number) DO UPDATE SET
   role = 'admin',
   password = '4306',
   username = 'admin',
-  email = 'admin@betnexa.com',
+  email = 'admin@thunderbet.com',
   is_verified = true,
   status = 'active',
   updated_at = NOW()

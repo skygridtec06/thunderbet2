@@ -36,14 +36,14 @@ export const decodeSelections = (encoded: string): BetSlipItem[] => {
 
 /**
  * Generates a shareable link with short code format
- * https://betnexa.co.ke/{code}
+ * https://thunderbet.co.ke/{code}
  * where code is 6 random alphanumeric characters
  */
 export const generateShareableLink = async (items: BetSlipItem[], baseUrl: string = window.location.origin): Promise<string> => {
   if (!items || items.length === 0) return "";
   
   try {
-    const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+    const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
     
     const response = await fetch(`${apiUrl}/api/bets/share-betslip`, {
       method: 'POST',
@@ -95,7 +95,7 @@ export const getPicksFromUrl = async (): Promise<BetSlipItem[]> => {
     if (!code) return [];
 
     // Fetch betslip from backend
-    const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+    const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
     const response = await fetch(`${apiUrl}/api/bets/betslip/${code}`);
     const data = await response.json();
 

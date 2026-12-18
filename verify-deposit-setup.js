@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 
 /**
- * BETNEXA Deposit System Verification
+ * THUNDERBET Deposit System Verification
  * Run after environment variables are configured
  */
 
-const backendUrl = 'https://betnexa-globalback.vercel.app/';
+const backendUrl = 'https://thunderbet-globalback.vercel.app/';
 const colors = {
   reset: '\x1b[0m',
   green: '\x1b[32m',
@@ -22,7 +22,7 @@ async function log(status, message) {
 }
 
 async function verifySetup() {
-  console.log(`\n${colors.bold}${colors.cyan}🧪 BETNEXA DEPOSIT SYSTEM VERIFICATION${colors.reset}`);
+  console.log(`\n${colors.bold}${colors.cyan}🧪 THUNDERBET DEPOSIT SYSTEM VERIFICATION${colors.reset}`);
   console.log(`${colors.cyan}════════════════════════════════════════════════════════${colors.reset}\n`);
 
   let allPassed = true;
@@ -126,7 +126,7 @@ async function verifySetup() {
   if (allPassed) {
     console.log(`${colors.bold}${colors.green}✅ ALL TESTS PASSED - DEPOSITS ARE WORKING!${colors.reset}\n`);
     console.log(`${colors.green}Next Steps:${colors.reset}`);
-    console.log(`  1. Visit: https://betnexa.vercel.app`);
+    console.log(`  1. Visit: https://thunderbet.vercel.app`);
     console.log(`  2. Go to Finance → Deposit`);
     console.log(`  3. Enter amount and M-Pesa number`);
     console.log(`  4. Click "Deposit"`);

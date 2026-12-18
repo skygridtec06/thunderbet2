@@ -63,7 +63,7 @@ export const StatisticsDashboard = ({ adminPhone }: StatisticsDashboardProps) =>
     if (!data) return;
     const { clients, betting, failureRates, financials, games, health, webPerformance } = data;
     const lines: string[] = [];
-    lines.push('BETNEXA STATISTICS REPORT');
+    lines.push('THUNDERBET STATISTICS REPORT');
     lines.push(`Generated At,${data.generatedAt}`);
     lines.push(`Selected Date,${data.selectedDate}`);
     lines.push('');

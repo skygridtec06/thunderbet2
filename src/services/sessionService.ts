@@ -17,7 +17,7 @@ export interface SessionData {
 }
 
 class SessionService {
-  private readonly SESSION_KEY = 'betnexa_session';
+  private readonly SESSION_KEY = 'thunderbet_session';
   private readonly SESSION_DURATION = 30 * 24 * 60 * 60 * 1000; // 30 days
 
   /**
@@ -31,7 +31,7 @@ class SessionService {
       const userAgent = navigator.userAgent;
 
       // Get device name from localStorage or generate one
-      const storedDeviceName = localStorage.getItem(`betnexa_device_name_${userId}`);
+      const storedDeviceName = localStorage.getItem(`thunderbet_device_name_${userId}`);
       const finalDeviceName = deviceName || storedDeviceName || this.generateDeviceName();
 
       const sessionData: SessionData = {
@@ -44,7 +44,7 @@ class SessionService {
       };
 
       localStorage.setItem(this.SESSION_KEY, JSON.stringify(sessionData));
-      localStorage.setItem(`betnexa_device_name_${userId}`, finalDeviceName);
+      localStorage.setItem(`thunderbet_device_name_${userId}`, finalDeviceName);
 
       void supabase
         .from('sessions')

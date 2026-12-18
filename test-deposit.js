@@ -3,7 +3,7 @@
  * Run: node test-deposit.js
  */
 
-const backendUrl = 'https://betnexa-globalback.vercel.app/';
+const backendUrl = 'https://thunderbet-globalback.vercel.app/';
 
 async function testDeposit() {
   console.log('\n🧪 Testing Deposit API\n');

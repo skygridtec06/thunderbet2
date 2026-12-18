@@ -27,7 +27,7 @@ async function testAdminSms() {
 
   // Step 2: Test direct SMS to admin
   console.log('\n[STEP 2] Testing direct SMS to admin phone (0740176944)...');
-  const testMessage = `🧪 BETNEXA Admin SMS Test - ${new Date().toISOString()}`;
+  const testMessage = `🧪 THUNDERBET Admin SMS Test - ${new Date().toISOString()}`;
   const testResult1 = await sendSms('0740176944', testMessage);
   console.log(`Result: ${testResult1 ? '✅ SMS sent' : '❌ SMS failed'}`);
 

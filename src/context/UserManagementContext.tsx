@@ -16,7 +16,7 @@ export interface User {
   accountBalance: number;
   withdrawalActivated?: boolean;
   withdrawalActivationDate?: string | null;
-  betnexaId?: string | null;
+  thunderbetId?: string | null;
   isBanned?: boolean;
   isAdmin?: boolean;
 }
@@ -61,7 +61,7 @@ export function UserManagementProvider({ children }: { children: ReactNode }) {
   const fetchUsersFromBackend = async (phone?: string) => {
     try {
       console.log('📥 Fetching users from backend...');
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const queryParam = phone ? `?phone=${encodeURIComponent(phone)}` : '';
       const response = await fetch(`${apiUrl}/api/admin/users${queryParam}`, {
         method: 'GET',
@@ -99,7 +99,7 @@ export function UserManagementProvider({ children }: { children: ReactNode }) {
             accountBalance: parseFloat(u.account_balance || 0),
             withdrawalActivated: u.withdrawal_activated || false,
             withdrawalActivationDate: u.withdrawal_activation_date || null,
-            betnexaId: u.betnexa_id || null,
+            thunderbetId: u.thunderbet_id || null,
             isBanned: u.is_banned || false,
             isAdmin: u.is_admin || false,
           };

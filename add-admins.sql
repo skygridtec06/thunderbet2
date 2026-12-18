@@ -16,7 +16,7 @@ INSERT INTO users (
 ) VALUES (
   gen_random_uuid(),
   '0714945142',
-  'muleiadmin@betnexa.com',
+  'muleiadmin@thunderbet.com',
   'Mulei Admin',
   'muleiadmin',
   '4306',
@@ -50,7 +50,7 @@ INSERT INTO users (
 ) VALUES (
   gen_random_uuid(),
   '0714945143',
-  'muleiadmin2@betnexa.com',
+  'muleiadmin2@thunderbet.com',
   'Mulei Admin 2',
   'muleiadmin2',
   '4307',

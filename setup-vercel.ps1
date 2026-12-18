@@ -1,17 +1,17 @@
 # Vercel Environment Setup Script (PowerShell)
 # This script configures Vercel environment variables for both frontend and backend
 
-Write-Host "🔗 BETNEXA Vercel Deployment Configuration" -ForegroundColor Green
+Write-Host "🔗 THUNDERBET Vercel Deployment Configuration" -ForegroundColor Green
 Write-Host "==========================================" -ForegroundColor Green
 Write-Host ""
 
-Write-Host "✓ Frontend URL: https://betnexa.vercel.app" -ForegroundColor Cyan
-Write-Host "✓ Backend URL: https://betnexa-globalback.vercel.app" -ForegroundColor Cyan
+Write-Host "✓ Frontend URL: https://thunderbet.vercel.app" -ForegroundColor Cyan
+Write-Host "✓ Backend URL: https://thunderbet-globalback.vercel.app" -ForegroundColor Cyan
 Write-Host ""
 
 Write-Host "STEP 1: Link Frontend Project" -ForegroundColor Yellow
 Write-Host "----------------------------" -ForegroundColor Yellow
-Write-Host "Command: npx vercel link --project betnexa" -ForegroundColor White
+Write-Host "Command: npx vercel link --project thunderbet" -ForegroundColor White
 Write-Host ""
 
 Write-Host "STEP 2: Link Backend Project" -ForegroundColor Yellow
@@ -37,14 +37,14 @@ Write-Host "-----------------------------------------------------" -ForegroundCo
 Write-Host ""
 
 Write-Host "🌐 FRONTEND SETTINGS" -ForegroundColor Cyan
-Write-Host "URL: https://vercel.com/dashboard/betnexa/settings/environment-variables" -ForegroundColor White
+Write-Host "URL: https://vercel.com/dashboard/thunderbet/settings/environment-variables" -ForegroundColor White
 Write-Host ""
 Write-Host "Add these variables:" -ForegroundColor White
 Write-Host "  VITE_SUPABASE_URL" -ForegroundColor Gray
-Write-Host "    Value: https://eaqogmybihiqzivuwyav.supabase.co" -ForegroundColor White
+Write-Host "    Value: https://tbwizuylvjsckudxcfwd.supabase.co" -ForegroundColor White
 Write-Host ""
 Write-Host "  VITE_SUPABASE_ANON_KEY" -ForegroundColor Gray
-Write-Host "    Value: sb_publishable_Lc8dQIzND4_qyIbN2EuQrQ_0Ma0OINQ" -ForegroundColor White
+Write-Host "    Value: sb_publishable_0fZX79f60ICu49RsHlNFUw_QMa1M_r4" -ForegroundColor White
 Write-Host ""
 Write-Host "  VITE_API_URL" -ForegroundColor Gray
 Write-Host "    Value: https://server-tau-puce.vercel.app" -ForegroundColor White
@@ -55,7 +55,7 @@ Write-Host "URL: https://vercel.com/dashboard/server-chi-orcin/settings/environm
 Write-Host ""
 Write-Host "Add these variables:" -ForegroundColor White
 Write-Host "  SUPABASE_URL" -ForegroundColor Gray
-Write-Host "    Value: https://eaqogmybihiqzivuwyav.supabase.co" -ForegroundColor White
+Write-Host "    Value: https://tbwizuylvjsckudxcfwd.supabase.co" -ForegroundColor White
 Write-Host ""
 Write-Host "  SUPABASE_SERVICE_KEY" -ForegroundColor Gray
 Write-Host "    Value: <your-supabase-service-key>" -ForegroundColor White
@@ -80,7 +80,7 @@ Write-Host "STEP 5: Redeploy Both Projects" -ForegroundColor Yellow
 Write-Host "-----------------------------" -ForegroundColor Yellow
 Write-Host ""
 Write-Host "After adding environment variables, redeploy:" -ForegroundColor White
-Write-Host "1. Open Frontend project: https://vercel.com/dashboard/betnexa/deployments" -ForegroundColor White
+Write-Host "1. Open Frontend project: https://vercel.com/dashboard/thunderbet/deployments" -ForegroundColor White
 Write-Host "   → Click latest deployment → Redeploy" -ForegroundColor White
 Write-Host ""
 Write-Host "2. Go to Backend project: https://vercel.com/dashboard/server-tau-puce/deployments" -ForegroundColor White
@@ -89,5 +89,5 @@ Write-Host ""
 
 Write-Host "✅ Testing Your Deployment" -ForegroundColor Green
 Write-Host "------------------------" -ForegroundColor Green
-Write-Host "Frontend: https://betnexa.vercel.app" -ForegroundColor Cyan
-Write-Host "Backend Health: https://betnexa-globalback.vercel.app/api/health" -ForegroundColor Cyan
+Write-Host "Frontend: https://thunderbet.vercel.app" -ForegroundColor Cyan
+Write-Host "Backend Health: https://thunderbet-globalback.vercel.app/api/health" -ForegroundColor Cyan

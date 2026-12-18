@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 /**
- * BETNEXA Supabase Connection Verification Script
+ * THUNDERBET Supabase Connection Verification Script
  * Tests all components of the Supabase integration
  */
 
@@ -51,14 +51,14 @@ function testUrl(url, label) {
 
 async function verify() {
   console.log('\n' + '='.repeat(60));
-  console.log('🔍 BETNEXA Supabase Connection Verification');
+  console.log('🔍 THUNDERBET Supabase Connection Verification');
   console.log('='.repeat(60));
   
   const tests = [
     ['http://localhost:5000/api/health', 'Local: Health Check'],
     ['http://localhost:5000/api/diagnostics', 'Local: Diagnostics'],
-    ['https://betnexa-globalback.vercel.app/api/health', 'Production: Health Check'],
-    ['https://betnexa-globalback.vercel.app/api/admin/games', 'Production: Games Endpoint'],
+    ['https://thunderbet-globalback.vercel.app/api/health', 'Production: Health Check'],
+    ['https://thunderbet-globalback.vercel.app/api/admin/games', 'Production: Games Endpoint'],
   ];
   
   const results = [];

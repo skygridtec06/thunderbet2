@@ -14,7 +14,7 @@ Due to database schema constraints, please use the manual SQL approach:
 
 📋 STEP 1: Go to Supabase Dashboard
    1. Visit: https://app.supabase.com
-   2. Select your project (betnexa)
+   2. Select your project (thunderbet)
    3. Go to SQL Editor
 
 📋 STEP 2: Run the cleanup SQL

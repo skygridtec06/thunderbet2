@@ -12,7 +12,7 @@ export function Footer() {
                 <span className="font-display text-sm font-bold text-primary-foreground">BN</span>
               </div>
               <span className="font-display text-lg font-bold tracking-wider text-foreground">
-                BET<span className="text-primary">NEXA</span>
+                THUNDER<span className="text-primary">BET</span>
               </span>
             </div>
             <p className="text-sm text-muted-foreground">

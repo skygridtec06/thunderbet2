@@ -1,4 +1,4 @@
-﻿const https = require('https');
+const https = require('https');
 
 const darajaHttpsAgent = new https.Agent({ keepAlive: true });
 let cachedAccessToken = null;
@@ -17,7 +17,7 @@ function getDarajaTestConfig() {
     shortCode: clean(process.env.DARAJA_TEST_SHORT_CODE) || '4320291',
     partyB: clean(process.env.DARAJA_TEST_PARTY_B) || '4320291',
     transactionType: clean(process.env.DARAJA_TEST_TRANSACTION_TYPE) || 'CustomerPayBillOnline',
-    callbackBaseUrl: cleanUrl(process.env.DARAJA_TEST_CALLBACK_BASE_URL || process.env.SERVER_PUBLIC_URL || 'https://www.betnexabackend.co.ke').replace(/\/$/, ''),
+    callbackBaseUrl: cleanUrl(process.env.DARAJA_TEST_CALLBACK_BASE_URL || process.env.SERVER_PUBLIC_URL || 'https://thunderbet-globalback.vercel.app').replace(/\/$/, ''),
   };
 
   const missing = Object.entries(config)
@@ -197,7 +197,7 @@ async function initiateAdminTestStkPush({ phoneNumber, amount, accountReference,
   const partyB = config.partyB || config.shortCode;
 
   // Daraja limits: AccountReference max 12 chars, TransactionDesc max 13 chars
-  const safeAccountRef = (accountReference || 'BETNEXA').substring(0, 12);
+  const safeAccountRef = (accountReference || 'THUNDERBET').substring(0, 12);
   const safeTransDesc = (transactionDesc || 'Payment').substring(0, 13);
 
   const stkPayload = {

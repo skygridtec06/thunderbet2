@@ -6,7 +6,7 @@
 
 ### Step 1: Go to Supabase Dashboard
 1. Open https://app.supabase.com
-2. Select your BETNEXA project
+2. Select your THUNDERBET project
 3. Click on **SQL Editor** (left sidebar)
 
 ### Step 2: Create New Query
@@ -53,7 +53,7 @@ CREATE INDEX IF NOT EXISTS idx_match_events_is_active_pending ON match_events(is
 4. Verify it has columns: `id`, `game_id`, `event_type`, `scheduled_at`, `executed_at`, `event_data`, `is_active`, `created_at`, `updated_at`
 
 ### Step 6: Test the API Again
-1. Open Admin Portal at https://betnexa.vercel.app
+1. Open Admin Portal at https://thunderbet.vercel.app
 2. Go to Games tab
 3. Click **Automate** button (⚡ icon) on any match
 4. Go to Events tab - should now show event list (or "No events configured yet")

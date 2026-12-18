@@ -1,6 +1,6 @@
 const https = require('https');
 
-const supabaseUrl = 'https://eaqogmybihiqzivuwyav.supabase.co';
+const supabaseUrl = 'https://tbwizuylvjsckudxcfwd.supabase.co';
 
 console.log('\n🔍 SUPABASE CONNECTIVITY DIAGNOSTIC');
 console.log('═'.repeat(50));

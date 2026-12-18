@@ -1,11 +1,14 @@
 // server/services/supabaseService.js
-// Comprehensive Supabase integration service for BETNEXA
+// Comprehensive Supabase integration service for THUNDERBET
 
 import { createClient } from '@supabase/supabase-js';
 import axios from 'axios';
 
-const supabaseUrl = process.env.SUPABASE_URL || 'https://your-project.supabase.co';
-const supabaseKey = process.env.SUPABASE_SERVICE_KEY;
+const supabaseUrl = process.env.SUPABASE_URL || 'https://tbwizuylvjsckudxcfwd.supabase.co';
+const supabaseKey =
+  process.env.SUPABASE_SERVICE_KEY ||
+  process.env.SUPABASE_ANON_KEY ||
+  'sb_publishable_0fZX79f60ICu49RsHlNFUw_QMa1M_r4';
 
 const supabase = createClient(supabaseUrl, supabaseKey);
 

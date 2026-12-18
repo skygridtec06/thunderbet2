@@ -23,7 +23,7 @@ Replaced all Daraja environment variables in Vercel Production with CORRECT SKYG
 - ✅ All 6 DARAJA environment variables removed from old configuration
 - ✅ All 6 DARAJA environment variables recreated with SKYGRID credentials
 - ✅ Vercel environment variables confirmed as Encrypted in Production
-- ✅ Production redeployed: https://betnexa.co.ke
+- ✅ Production redeployed: https://thunderbet.co.ke
 - ✅ Alias active and deployed [29s]
 
 ### Expected STK Push Behavior (AFTER THIS DEPLOYMENT)
@@ -86,4 +86,4 @@ vercel deploy --prod
 **Status**: 🟢 DEPLOYED AND LIVE  
 **Deployment Time**: 29 seconds  
 **Environment**: Production  
-**URL**: https://betnexa.co.ke
+**URL**: https://thunderbet.co.ke

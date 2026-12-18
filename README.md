@@ -1,4 +1,4 @@
-# Betnexa Global
+# THUNDERBET Global
 
 A global betting platform built with modern web technologies.
 

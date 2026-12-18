@@ -1,21 +1,21 @@
-﻿$deployments = @(
-    'https://betnexa-ctplj4tzv-nel-developers.vercel.app',
-    'https://betnexa-rmfn1joym-nel-developers.vercel.app',
-    'https://betnexa-kq6qqvqo0-nel-developers.vercel.app',
-    'https://betnexa-m7uxaha1c-nel-developers.vercel.app',
-    'https://betnexa-um34r914o-nel-developers.vercel.app',
-    'https://betnexa-qy0he3gbr-nel-developers.vercel.app',
-    'https://betnexa-6gu6wcyl2-nel-developers.vercel.app',
-    'https://betnexa-ld7wc3kct-nel-developers.vercel.app',
-    'https://betnexa-rex1bd4qg-nel-developers.vercel.app',
-    'https://betnexa-8s52fkcj5-nel-developers.vercel.app',
-    'https://betnexa-84v4a5kyx-nel-developers.vercel.app',
-    'https://betnexa-5kc1ego59-nel-developers.vercel.app',
-    'https://betnexa-ey1t2q6p8-nel-developers.vercel.app',
-    'https://betnexa-r2kej1c0w-nel-developers.vercel.app',
-    'https://betnexa-j4ts5k0uu-nel-developers.vercel.app',
-    'https://betnexa-on008dxwp-nel-developers.vercel.app',
-    'https://betnexa-oj64glcwo-nel-developers.vercel.app'
+$deployments = @(
+    'https://thunderbet-ctplj4tzv-nel-developers.vercel.app',
+    'https://thunderbet-rmfn1joym-nel-developers.vercel.app',
+    'https://thunderbet-kq6qqvqo0-nel-developers.vercel.app',
+    'https://thunderbet-m7uxaha1c-nel-developers.vercel.app',
+    'https://thunderbet-um34r914o-nel-developers.vercel.app',
+    'https://thunderbet-qy0he3gbr-nel-developers.vercel.app',
+    'https://thunderbet-6gu6wcyl2-nel-developers.vercel.app',
+    'https://thunderbet-ld7wc3kct-nel-developers.vercel.app',
+    'https://thunderbet-rex1bd4qg-nel-developers.vercel.app',
+    'https://thunderbet-8s52fkcj5-nel-developers.vercel.app',
+    'https://thunderbet-84v4a5kyx-nel-developers.vercel.app',
+    'https://thunderbet-5kc1ego59-nel-developers.vercel.app',
+    'https://thunderbet-ey1t2q6p8-nel-developers.vercel.app',
+    'https://thunderbet-r2kej1c0w-nel-developers.vercel.app',
+    'https://thunderbet-j4ts5k0uu-nel-developers.vercel.app',
+    'https://thunderbet-on008dxwp-nel-developers.vercel.app',
+    'https://thunderbet-oj64glcwo-nel-developers.vercel.app'
 )
 
 $success = 0

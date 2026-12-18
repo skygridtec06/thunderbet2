@@ -1,7 +1,7 @@
 # Betslip Short Code Sharing Implementation
 
 ## Overview
-This implementation changes the betslip sharing format from `https://betnexa.co.ke/?picks=base64_encoded` to `https://betnexa.co.ke/nnnnn` where `nnnnn` is a 6-character random alphanumeric code (mix of uppercase, lowercase, and numbers).
+This implementation changes the betslip sharing format from `https://thunderbet.co.ke/?picks=base64_encoded` to `https://thunderbet.co.ke/nnnnn` where `nnnnn` is a 6-character random alphanumeric code (mix of uppercase, lowercase, and numbers).
 
 ## Changes Made
 
@@ -10,7 +10,7 @@ This implementation changes the betslip sharing format from `https://betnexa.co.
    - Accepts: `{ selections: BetSlipItem[] }`
    - Generates: Random 6-character alphanumeric code
    - Stores: Betslip data in `betslip_shares` table
-   - Returns: `{ success: true, code: "abc123", link: "https://betnexa.co.ke/abc123" }`
+   - Returns: `{ success: true, code: "abc123", link: "https://thunderbet.co.ke/abc123" }`
    - Location: `server/routes/bets.routes.js` and `server/server/routes/bets.routes.js`
 
 2. **New Endpoint: GET `/api/bets/betslip/:code`**
@@ -82,25 +82,25 @@ CREATE POLICY "Allow public access to betslip shares" ON public.betslip_shares
   USING (true);
 ```
 
-Location: https://supabase.com/dashboard/project/eaqogmybihiqzivuwyav/sql/new
+Location: https://supabase.com/dashboard/project/tbwizuylvjsckudxcfwd/sql/new
 
 ### 2. Deploy Backend
-Deploy the backend changes to `betnexaclone` Vercel project:
+Deploy the backend changes to `thunderbetclone` Vercel project:
 ```bash
 git push origin master
 ```
 
 Verify deployment: Check that the endpoints are accessible at:
-- `https://betnexaclone-clone-masters.vercel.app/api/bets/share-betslip`
-- `https://betnexaclone-clone-masters.vercel.app/api/bets/betslip/{code}`
+- `https://thunderbetclone-clone-masters.vercel.app/api/bets/share-betslip`
+- `https://thunderbetclone-clone-masters.vercel.app/api/bets/betslip/{code}`
 
 ### 3. Deploy Frontend
-After backend is deployed, deploy frontend to `betnexaclonefinal` project:
+After backend is deployed, deploy frontend to `thunderbetclonefinal` project:
 ```bash
 # Frontend will automatically pull updated code from GitHub
 ```
 
-Verify: Visit `https://www.betnexa.co.ke` and test admin betslip sharing
+Verify: Visit `https://www.thunderbet.co.ke` and test admin betslip sharing
 
 ## Testing
 
@@ -108,11 +108,11 @@ Verify: Visit `https://www.betnexa.co.ke` and test admin betslip sharing
 1. **Admin shares betslip:**
    - Select bets in betting slip
    - Click "Share" button
-   - Toast shows generated link (e.g., `https://betnexa.co.ke/aB3xYz`)
+   - Toast shows generated link (e.g., `https://thunderbet.co.ke/aB3xYz`)
    - Link is copied to clipboard
 
 2. **User opens shared link:**
-   - Visit `https://betnexa.co.ke/aB3xYz`
+   - Visit `https://thunderbet.co.ke/aB3xYz`
    - Betting slip auto-populates with shared selections
    - Can place bet or share again
 
@@ -126,7 +126,7 @@ Verify: Visit `https://www.betnexa.co.ke` and test admin betslip sharing
 Ensure the following are set in frontend `.env`:
 
 ```env
-VITE_API_URL=https://betnexaclone-clone-masters.vercel.app
+VITE_API_URL=https://thunderbetclone-clone-masters.vercel.app
 ```
 
 This is used by `generateShareableLink()` and `getPicksFromUrl()` to call the backend API.

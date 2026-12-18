@@ -8,7 +8,7 @@ const https = require('https');
 
 function makeRequest(method, path, options = {}) {
   return new Promise((resolve, reject) => {
-    const url = new URL(path, 'https://betnexa.co.ke');
+    const url = new URL(path, 'https://thunderbet.co.ke');
     
     const requestOptions = {
       method,
@@ -48,7 +48,7 @@ function makeRequest(method, path, options = {}) {
 }
 
 async function diagnose() {
-  console.log('\n🔍 BETNEXA Frontend Load Diagnostic');
+  console.log('\n🔍 THUNDERBET Frontend Load Diagnostic');
   console.log('═'.repeat(60));
 
   const endpoints = [

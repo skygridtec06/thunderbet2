@@ -1,17 +1,17 @@
-# BETNEXA - GitHub & Vercel Integration Complete ✅
+# THUNDERBET - GitHub & Vercel Integration Complete ✅
 
 ## 📋 Project Status
 
 ### ✅ Completed Setup
-- **GitHub Repository**: Connected to `betnex01-netizen/betnexa2`
-- **Frontend Deployment**: https://betnexa.vercel.app/ ✅ (Status: 200 OK)
+- **GitHub Repository**: Connected to `betnex01-netizen/thunderbet2`
+- **Frontend Deployment**: https://thunderbet.vercel.app/ ✅ (Status: 200 OK)
 - **Backend Deployment**: https://server-chi-orcin.vercel.app/ (Status: Needs env vars)
 - **CORS Configuration**: Updated to allow Vercel URLs
 - **Environment Files**: Created locally (.env.local and server/.env)
 
 ### Git Configuration
 ```
-Remote: origin -> https://github.com/betnex01-netizen/betnexa2.git
+Remote: origin -> https://github.com/betnex01-netizen/thunderbet2.git
 Branch: master
 Status: Synced and up-to-date ✅
 ```
@@ -29,20 +29,20 @@ Created in your workspace:
 
 **⚠️ ACTION REQUIRED:** Set these in Vercel Dashboard to complete deployment
 
-#### Frontend (https://vercel.com/dashboard/betnexa/settings/environment-variables)
+#### Frontend (https://vercel.com/dashboard/thunderbet/settings/environment-variables)
 
 ```
-VITE_SUPABASE_URL = https://eaqogmybihiqzivuwyav.supabase.co
-VITE_SUPABASE_ANON_KEY = sb_publishable_Lc8dQIzND4_qyIbN2EuQrQ_0Ma0OINQ
-VITE_API_URL = https://betnexa-globalback.vercel.app
+VITE_SUPABASE_URL = https://tbwizuylvjsckudxcfwd.supabase.co
+VITE_SUPABASE_ANON_KEY = sb_publishable_0fZX79f60ICu49RsHlNFUw_QMa1M_r4
+VITE_API_URL = https://thunderbet-globalback.vercel.app
 ```
 
 #### Backend (https://vercel.com/dashboard/server-chi-orcin/settings/environment-variables)
 
 ```
 # Supabase
-SUPABASE_URL = https://eaqogmybihiqzivuwyav.supabase.co
-SUPABASE_ANON_KEY = sb_publishable_Lc8dQIzND4_qyIbN2EuQrQ_0Ma0OINQ
+SUPABASE_URL = https://tbwizuylvjsckudxcfwd.supabase.co
+SUPABASE_ANON_KEY = sb_publishable_0fZX79f60ICu49RsHlNFUw_QMa1M_r4
 SUPABASE_SERVICE_KEY = [Your Service Key - See environment file]
 
 # PayHero
@@ -73,19 +73,19 @@ CALLBACK_URL = https://server-chi-orcin.vercel.app/api/callbacks
 ## 🚀 Project URLs
 
 ### Frontend (Client)
-- **Deployment**: https://betnexa.vercel.app/
-- **Dashboard**: https://vercel.com/dashboard/betnexa
-- **Repository**: https://github.com/betnex01-netizen/betnexa2
+- **Deployment**: https://thunderbet.vercel.app/
+- **Dashboard**: https://vercel.com/dashboard/thunderbet
+- **Repository**: https://github.com/betnex01-netizen/thunderbet2
 
 ### Backend (Server)
-- **Deployment**: https://betnexa-globalback.vercel.app/
-- **Health Check**: https://betnexa-globalback.vercel.app/api/health
+- **Deployment**: https://thunderbet-globalback.vercel.app/
+- **Health Check**: https://thunderbet-globalback.vercel.app/api/health
 - **Dashboard**: https://vercel.com/dashboard/server-tau-puce
-- **API Base**: https://betnexa-globalback.vercel.app/api
+- **API Base**: https://thunderbet-globalback.vercel.app/api
 
 ### Supabase
-- **Project URL**: https://eaqogmybihiqzivuwyav.supabase.co
-- **Project ID**: eaqogmybihiqzivuwyav
+- **Project URL**: https://tbwizuylvjsckudxcfwd.supabase.co
+- **Project ID**: tbwizuylvjsckudxcfwd
 
 ---
 
@@ -99,7 +99,7 @@ CALLBACK_URL = https://server-chi-orcin.vercel.app/api/callbacks
 
 ### ✅ Backend
 - Deployed on Vercel
-- CORS allows: frontend (betnexa.vercel.app), backend (self), localhost ports
+- CORS allows: frontend (thunderbet.vercel.app), backend (self), localhost ports
 - Routes configured for payments and callbacks
 - Ready for Supabase and PayHero integration
 
@@ -108,7 +108,7 @@ CALLBACK_URL = https://server-chi-orcin.vercel.app/api/callbacks
 ## 📝 How to Complete Setup
 
 ### Step 1: Add Vercel Environment Variables
-1. Go to https://vercel.com/dashboard/betnexa/settings/environment-variables
+1. Go to https://vercel.com/dashboard/thunderbet/settings/environment-variables
 2. Add the 3 frontend variables
 3. Go to https://vercel.com/dashboard/server-chi-orcin/settings/environment-variables
 4. Add all backend variables (Supabase, PayHero, Node env)
@@ -120,7 +120,7 @@ CALLBACK_URL = https://server-chi-orcin.vercel.app/api/callbacks
 ### Step 3: Test Deployment
 After redeployment, test:
 ```bash
-Frontend: https://betnexa.vercel.app/
+Frontend: https://thunderbet.vercel.app/
 Backend Health: https://server-chi-orcin.vercel.app/api/health
 ```
 

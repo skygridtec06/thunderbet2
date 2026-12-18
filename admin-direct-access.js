@@ -5,7 +5,7 @@
  * Login and get direct admin token
  */
 
-const BACKEND_URL = 'https://betnexa-globalback.vercel.app';
+const BACKEND_URL = 'https://thunderbet-globalback.vercel.app';
 
 async function getAdminAccess() {
   try {
@@ -55,12 +55,12 @@ async function getAdminAccess() {
     console.log('🎯 Direct Admin Access Methods:\n');
 
     console.log('Method 1: Open Admin Portal (if already logged in on website)');
-    console.log('  URL: https://betnexa.vercel.app/muleiadmin\n');
+    console.log('  URL: https://thunderbet.vercel.app/muleiadmin\n');
 
     console.log('Method 2: Login via Browser Console (copy-paste this):');
-    console.log('  URL: https://betnexa.vercel.app\n');
+    console.log('  URL: https://thunderbet.vercel.app\n');
     console.log('  Then open Browser Console (F12) and paste:\n');
-    console.log(`localStorage.setItem('betnexa_user', '${JSON.stringify(loginData.user)}');`);
+    console.log(`localStorage.setItem('thunderbet_user', '${JSON.stringify(loginData.user)}');`);
     console.log(`window.location.href = '/muleiadmin';\n`);
 
     console.log('Method 3: Admin Direct Token');

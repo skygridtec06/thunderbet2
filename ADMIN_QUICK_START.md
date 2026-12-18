@@ -2,7 +2,7 @@
 
 ## Login
 
-1. Go to: **https://betnexa.vercel.app**
+1. Go to: **https://thunderbet.vercel.app**
 2. Click **Login**
 3. Enter credentials:
    - Phone: **0714945142**
@@ -190,9 +190,9 @@ The admin portal has 5 main tabs:
 5. Contact development team with error message
 
 **Emergency Contacts:**
-- Backend: betnexa-globalback.vercel.app
+- Backend: thunderbet-globalback.vercel.app
 - Database: Supabase dashboard
-- Frontend: betnexa.vercel.app
+- Frontend: thunderbet.vercel.app
 
 ## Important Notes
 
@@ -279,7 +279,7 @@ Ready to go! 🚀
 
 ---
 
-**Portal:** https://betnexa.vercel.app/muleiadmin
+**Portal:** https://thunderbet.vercel.app/muleiadmin
 **Admin Phone:** 0714945142
 **Admin Password:** 4306
 **Support:** Check console errors or Vercel logs

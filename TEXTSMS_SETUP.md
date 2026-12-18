@@ -2,7 +2,7 @@
 
 ## Credentials to Add to Vercel
 
-Add these environment variables to your Vercel project at: https://vercel.com/nel-developers/betnexa/settings/environment-variables
+Add these environment variables to your Vercel project at: https://vercel.com/nel-developers/thunderbet/settings/environment-variables
 
 ```
 TEXTSMS_API_KEY = <redacted — see Vercel dashboard, not committed>
@@ -13,7 +13,7 @@ ADMIN_SMS_PHONE = 0740176944
 
 ## Steps to Add:
 
-1. Go to: https://vercel.com/nel-developers/betnexa/settings/environment-variables
+1. Go to: https://vercel.com/nel-developers/thunderbet/settings/environment-variables
 2. Click "Add New" for each variable
 3. Enter the variable name and value
 4. Select Environment: "Production" 

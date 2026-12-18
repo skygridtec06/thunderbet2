@@ -26,7 +26,7 @@ The **Add Event** button was failing because `adminPhone` was not being retrieve
 ## Verification Steps
 
 ### Step 1: Refresh Frontend
-1. Go to https://betnexa.vercel.app
+1. Go to https://thunderbet.vercel.app
 2. Force refresh (Ctrl+Shift+R on Windows, Cmd+Shift+R on Mac)
 3. Wait 30 seconds for Vercel to deploy the new code
 
@@ -97,14 +97,14 @@ In DevTools:
 ### Issue: Getting Network Error in console
 **Solution:**
 1. Check if backend server is running
-2. Go to https://betnexa-globalback.vercel.app/api/health
+2. Go to https://thunderbet-globalback.vercel.app/api/health
 3. Should see: `{"status":"ok"}`
 4. If not, backend needs to be redeployed
 
 ### Issue: Phone number shows but button still doesn't work
 **Solution:**
 1. Open DevTools Console
-2. Type: `localStorage.getItem('betnexa_user')`
+2. Type: `localStorage.getItem('thunderbet_user')`
 3. Should show your user data with `phone` field
 4. If not: You're not logged in as admin
 5. Log out and log back in

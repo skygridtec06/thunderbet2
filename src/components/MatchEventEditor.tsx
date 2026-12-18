@@ -102,7 +102,7 @@ export function MatchEventEditor({ gameId, gameName, kickoffTime, onClose, admin
   }, []);
 
   // Admin phone is passed as prop from AdminPortal
-  const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+  const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
 
   const executePendingEvents = async () => {
     if (!adminPhone) return;

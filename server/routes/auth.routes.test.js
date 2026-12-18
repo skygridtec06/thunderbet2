@@ -4,7 +4,7 @@ const Module = require('node:module');
 
 const databasePath = require.resolve('../services/database.js');
 const smsServicePath = require.resolve('../services/smsService.js');
-const betnexaIdServicePath = require.resolve('../services/betnexaIdService.js');
+const thunderbetIdServicePath = require.resolve('../services/thunderbetIdService.js');
 const authRoutesPath = require.resolve('./auth.routes.js');
 
 function installModuleMock(path, exports) {
@@ -83,13 +83,13 @@ function createSupabaseMock({ users = [], onInsert } = {}) {
 
 function loadSignupHandler(supabase) {
   const originalModules = new Map(
-    [databasePath, smsServicePath, betnexaIdServicePath, authRoutesPath]
+    [databasePath, smsServicePath, thunderbetIdServicePath, authRoutesPath]
       .map((path) => [path, require.cache[path]])
   );
 
   installModuleMock(databasePath, supabase);
   installModuleMock(smsServicePath, { sendWelcomeSms: async () => ({ success: true }) });
-  installModuleMock(betnexaIdServicePath, { generateUniqueBetnexaId: async () => 'B222' });
+  installModuleMock(thunderbetIdServicePath, { generateUniqueThunderbetId: async () => 'B222' });
   delete require.cache[authRoutesPath];
 
   const router = require(authRoutesPath);

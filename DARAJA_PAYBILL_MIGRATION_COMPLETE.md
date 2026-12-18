@@ -1,7 +1,7 @@
 # ✅ Daraja Paybill Migration - COMPLETE
 
 ## Summary
-Successfully migrated from Till Number (5388069) to Paybill (4046271) for all STK push payments in BetNEXA.
+Successfully migrated from Till Number (5388069) to Paybill (4046271) for all STK push payments in THUNDERBET.
 
 ## Changes Deployed
 
@@ -13,12 +13,12 @@ Successfully migrated from Till Number (5388069) to Paybill (4046271) for all ST
 - **File**: `server/routes/payment.routes.js`
   - Updated `/api/payments/daraja/initiate` endpoint
   - Now fetches username from database
-  - Account reference format: `BETNEXA {username}` (e.g., `BETNEXA john_doe`)
+  - Account reference format: `THUNDERBET {username}` (e.g., `THUNDERBET john_doe`)
   - Applies to: Deposits, Activation Fees, Priority Fees
 
 - **File**: `server/routes/admin.routes.js`
   - Updated `/api/daraja-test/deposit` endpoint
-  - Account reference format: `BETNEXA admin`
+  - Account reference format: `THUNDERBET admin`
   - Used for admin test deposits
 
 ### 2. Environment Variables Updated on Vercel ✅
@@ -37,7 +37,7 @@ DARAJA_TEST_TRANSACTION_TYPE    = CustomerPayBillOnline
 
 ### 4. Vercel Deployment ✅
 - All changes deployed to production
-- URL: https://betnexa.co.ke
+- URL: https://thunderbet.co.ke
 - Automatic redeploy after environment variable updates
 
 ## Payment Flow Changes
@@ -49,22 +49,22 @@ User → M-Pesa STK → Till 5388069 → Account: BX{timestamp}
 
 ### After (Paybill 4046271)
 ```
-User → M-Pesa STK → Paybill 4046271 → Account: BETNEXA {username}
+User → M-Pesa STK → Paybill 4046271 → Account: THUNDERBET {username}
 ```
 
 ## Features Implemented
 
 ### ✅ Account Reference Formatting
-- **User Deposits**: `BETNEXA {account_name}` or `BETNEXA {username}`
-  - Example: `BETNEXA olivia`
+- **User Deposits**: `THUNDERBET {account_name}` or `THUNDERBET {username}`
+  - Example: `THUNDERBET olivia`
   
-- **Activation Fees**: `BETNEXA {account_name}`
-  - Example: `BETNEXA olivia`
+- **Activation Fees**: `THUNDERBET {account_name}`
+  - Example: `THUNDERBET olivia`
   
-- **Priority Fees**: `BETNEXA {account_name}`
-  - Example: `BETNEXA olivia`
+- **Priority Fees**: `THUNDERBET {account_name}`
+  - Example: `THUNDERBET olivia`
   
-- **Admin Tests**: `BETNEXA admin`
+- **Admin Tests**: `THUNDERBET admin`
 
 ### ✅ Callback Handling
 - Callback URLs: `/api/callbacks/daraja-user` and `/api/callbacks/daraja-admin-test`
@@ -86,10 +86,10 @@ User → M-Pesa STK → Paybill 4046271 → Account: BETNEXA {username}
 - [✅] Environment list verified
 
 ### Phase 2: STK Push Flow
-- [ ] **User Deposit**: Phone receives STK with `BETNEXA {username}`
+- [ ] **User Deposit**: Phone receives STK with `THUNDERBET {username}`
 - [ ] **Activation Fee**: STK shows correct account reference
 - [ ] **Priority Fee**: STK shows correct account reference
-- [ ] **Admin Test**: STK shows `BETNEXA admin`
+- [ ] **Admin Test**: STK shows `THUNDERBET admin`
 
 ### Phase 3: Callback & Funding
 - [ ] Callback received within 30 seconds

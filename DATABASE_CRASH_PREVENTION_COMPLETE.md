@@ -157,7 +157,7 @@ After (PREVENTED):
 
 Step 1: Commit Changes
 ─────────────────────
-$ cd "c:\Users\user\Downloads\BETNEXA PROFESSIONAL"
+$ cd "c:\Users\user\Downloads\THUNDERBET PROFESSIONAL"
 $ git add .
 $ git commit -m "Feature: Add comprehensive database crash prevention system
 
@@ -178,13 +178,13 @@ $ vercel --prod
 
 Expected output:
   - Deployment will take 30-60 seconds
-  - New version deployed to https://betnexa.co.ke
+  - New version deployed to https://thunderbet.co.ke
   - Health monitoring starts automatically
 
 
 Step 3: Verify Deployment
 ──────────────────────────
-$ curl https://betnexa.co.ke/api/health
+$ curl https://thunderbet.co.ke/api/health
 
 Should see:
 {
@@ -266,7 +266,7 @@ In any service, use:
 
 Viewing Real-Time Health:
   - Development: http://localhost:5000/api/health/database
-  - Production: https://betnexa.co.ke/api/health/database
+  - Production: https://thunderbet.co.ke/api/health/database
   - Shows current metrics and recent alerts
 
 

@@ -32,7 +32,7 @@ async function testAdminSMS() {
 
   // Step 2: Test raw SMS send
   console.log('\n📱 Step 2: Testing raw SMS to admin...');
-  const testMessage = `🧪 BETNEXA SMS TEST - ${new Date().toLocaleString()}`;
+  const testMessage = `🧪 THUNDERBET SMS TEST - ${new Date().toLocaleString()}`;
   const smsSent = await sendSms(adminPhone, testMessage);
   
   if (smsSent) {

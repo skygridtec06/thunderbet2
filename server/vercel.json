@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "name": "betnexa-globalback",
+  "name": "thunderbet-globalback",
   "builds": [
     {
       "src": "server.js",

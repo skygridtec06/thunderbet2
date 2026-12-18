@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Card } from "@/components/ui/card";
 import { AlertCircle, CheckCircle, Lock, Mail, Phone, User } from "lucide-react";
-import Logo from "@/assets/betnexa official logo .jpeg";
+import Logo from "@/assets/thunderbet-logo.svg";
 import { useUserManagement } from "@/context/UserManagementContext";
 import { useUser } from "@/context/UserContext";
 import { useBets } from "@/context/BetContext";
@@ -126,9 +126,9 @@ export default function Signup() {
       <header className="border-b border-border/50 bg-background/95 backdrop-blur-md">
         <div className="container mx-auto px-4 py-4">
           <div className="flex items-center gap-2 w-fit cursor-pointer">
-            <img src={Logo} alt="BETNEXA Logo" className="h-10 w-10 rounded-lg app-logo" />
+            <img src={Logo} alt="THUNDERBET Logo" className="h-10 w-10 rounded-lg app-logo" />
             <span className="font-display text-lg font-bold tracking-wider text-foreground">
-              BET<span className="text-primary">NEXA</span>
+              THUNDER<span className="text-primary">BET</span>
             </span>
           </div>
         </div>
@@ -139,7 +139,7 @@ export default function Signup() {
         <Card className="w-full max-w-md border-primary/30 bg-card p-8 neon-border">
           <div className="mb-8 text-center">
             <h1 className="font-display text-2xl font-bold text-foreground">Create Account</h1>
-            <p className="mt-2 text-sm text-muted-foreground">Join BETNEXA and start betting today</p>
+            <p className="mt-2 text-sm text-muted-foreground">Join THUNDERBET and start betting today</p>
           </div>
 
           {success ? (

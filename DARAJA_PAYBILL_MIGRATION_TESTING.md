@@ -12,8 +12,8 @@
 
 ### 2. **Code Changes**
 - ✅ Updated `darajaTestService.js` with new credentials as fallback
-- ✅ Updated `payment.routes.js` to fetch username and use `BETNEXA {username}` format
-- ✅ Updated `admin.routes.js` to use `BETNEXA admin` format for admin tests
+- ✅ Updated `payment.routes.js` to fetch username and use `THUNDERBET {username}` format
+- ✅ Updated `admin.routes.js` to use `THUNDERBET admin` format for admin tests
 - ✅ All environment variables deployed to Vercel production
 - ✅ Committed & pushed to GitHub (commit: 112d08f)
 - ✅ Deployed to Vercel production
@@ -26,7 +26,7 @@
 vercel env ls
 
 # Confirm new values are deployed by running:
-# curl https://betnexa.co.ke/api/health
+# curl https://thunderbet.co.ke/api/health
 # or check the admin panel
 ```
 
@@ -36,9 +36,9 @@ vercel env ls
 1. Navigate to Finance → Deposit tab
 2. Enter M-Pesa phone number and amount (min KSH 500)
 3. Click "Deposit Now"
-4. **Expected**: STK push received with account name `BETNEXA {username}`
+4. **Expected**: STK push received with account name `THUNDERBET {username}`
 5. **Verify**: 
-   - Account reference shows in M-Pesa: `BETNEXA john_doe` (or user's account name)
+   - Account reference shows in M-Pesa: `THUNDERBET john_doe` (or user's account name)
    - After paying, balance updates within 1-2 minutes
    - Admin receives SMS notification of deposit completion
 
@@ -47,7 +47,7 @@ vercel env ls
 2. Enter amount and click "Withdraw Now"  
 3. Should prompt for activation if not activated
 4. Click "Activate Account"
-5. **Expected**: STK push for KSH 1000 with account name `BETNEXA {username}`
+5. **Expected**: STK push for KSH 1000 with account name `THUNDERBET {username}`
 6. **Verify**: 
    - Account reference shows correctly
    - After payment, withdrawal is activated
@@ -56,7 +56,7 @@ vercel env ls
 #### Test Case 3: Priority Withdrawal Fee
 1. Go to pending withdrawal
 2. Click "Prioritize" button
-3. **Expected**: STK push for KSH 399 with account name `BETNEXA {username}`
+3. **Expected**: STK push for KSH 399 with account name `THUNDERBET {username}`
 4. **Verify**: 
    - Account reference format is correct
    - Balance deducted after payment
@@ -66,9 +66,9 @@ vercel env ls
 1. Navigate to Admin Panel → Transactions → Test Deposit
 2. Enter phone number and amount
 3. Click "Send STK Push"
-4. **Expected**: STK push received with account name `BETNEXA admin`
+4. **Expected**: STK push received with account name `THUNDERBET admin`
 5. **Verify**: 
-   - Account reference shows as `BETNEXA admin`
+   - Account reference shows as `THUNDERBET admin`
    - Payment processes correctly
    - Admin balance updates
 
@@ -154,6 +154,6 @@ GET  /api/admin/daraja-test/status        - Admin test status
 
 ## Notes
 - All payments now go to Paybill 4046271
-- Account reference format: `BETNEXA {username}` or `BETNEXA admin`
+- Account reference format: `THUNDERBET {username}` or `THUNDERBET admin`
 - Transaction type: CustomerPayBillOnline
 - Callbacks should arrive within 30 seconds of payment completion

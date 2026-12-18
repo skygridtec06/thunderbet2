@@ -40,8 +40,8 @@ The admin portal was adding games, updating scores, and modifying user data, but
 ### 3. Deployment ✅
 
 **Infrastructure:**
-- Frontend: https://betnexa.vercel.app
-- Backend: https://betnexa-globalback.vercel.app
+- Frontend: https://thunderbet.vercel.app
+- Backend: https://thunderbet-globalback.vercel.app
 
 **Changes Deployed:**
 - All code committed to GitHub
@@ -218,7 +218,7 @@ Functions Updated: 15+
 ```
 Phone: 0714945142
 Password: 4306
-Portal: https://betnexa.vercel.app/muleiadmin
+Portal: https://thunderbet.vercel.app/muleiadmin
 ```
 
 ## Performance
@@ -346,6 +346,6 @@ The system is ready for production use.
 
 **Implementation Date:** January 2024
 **Status:** ✅ Live on Production
-**Frontend:** https://betnexa.vercel.app
-**Backend:** https://betnexa-globalback.vercel.app
-**Admin Portal:** https://betnexa.vercel.app/muleiadmin (0714945142 / 4306)
+**Frontend:** https://thunderbet.vercel.app
+**Backend:** https://thunderbet-globalback.vercel.app
+**Admin Portal:** https://thunderbet.vercel.app/muleiadmin (0714945142 / 4306)

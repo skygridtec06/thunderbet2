@@ -239,9 +239,9 @@ cb433bf - Fix: Integrate admin functions with backend API for data persistence
 ```
 
 ### Deployment Targets
-- **Frontend:** https://betnexa.vercel.app
-- **Backend:** https://betnexa-globalback.vercel.app
-- **Repository:** https://github.com/betnex01-netizen/betnexa2
+- **Frontend:** https://thunderbet.vercel.app
+- **Backend:** https://thunderbet-globalback.vercel.app
+- **Repository:** https://github.com/betnex01-netizen/thunderbet2
 
 ### Status
 - ✅ Code committed to GitHub
@@ -253,7 +253,7 @@ cb433bf - Fix: Integrate admin functions with backend API for data persistence
 ## Admin Access
 
 ```
-URL:      https://betnexa.vercel.app/muleiadmin
+URL:      https://thunderbet.vercel.app/muleiadmin
 Phone:    0714945142
 Password: 4306
 ```
@@ -474,10 +474,10 @@ See: **ADMIN_API_FIX.md**
 
 ## Contact & Support
 
-- **Frontend:** https://betnexa.vercel.app
-- **Backend:** https://betnexa-globalback.vercel.app
-- **Admin Portal:** https://betnexa.vercel.app/muleiadmin
-- **Repository:** https://github.com/betnex01-netizen/betnexa2
+- **Frontend:** https://thunderbet.vercel.app
+- **Backend:** https://thunderbet-globalback.vercel.app
+- **Admin Portal:** https://thunderbet.vercel.app/muleiadmin
+- **Repository:** https://github.com/betnex01-netizen/thunderbet2
 
 ## Conclusion
 

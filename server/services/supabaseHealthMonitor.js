@@ -10,8 +10,8 @@ const supabase = require('./database');
 
 class SupabaseHealthMonitor {
   constructor() {
-    this.supabaseUrl = process.env.SUPABASE_URL || 'https://eaqogmybihiqzivuwyav.supabase.co';
-    this.supabaseAnonKey = process.env.SUPABASE_ANON_KEY || 'sb_publishable_Lc8dQIzND4_qyIbN2EuQrQ_0Ma0OINQ';
+    this.supabaseUrl = process.env.SUPABASE_URL || 'https://tbwizuylvjsckudxcfwd.supabase.co';
+    this.supabaseAnonKey = process.env.SUPABASE_ANON_KEY || 'sb_publishable_0fZX79f60ICu49RsHlNFUw_QMa1M_r4';
     
     this.services = {
       database: { healthy: false, lastCheck: null, failureCount: 0, responseTime: 0 },

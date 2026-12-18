@@ -179,7 +179,7 @@ const supabase = createClient(supabaseUrl, supabaseKey, {
     storage: localStorage,
   },
   global: {
-    headers: { 'X-Client-Info': 'betnexa-web/1.0' },
+    headers: { 'X-Client-Info': 'thunderbet-web/1.0' },
   },
   db: { schema: 'public' },
 });
@@ -226,10 +226,10 @@ app.use(cors({
 ```
 
 **Whitelisted origins:**
-- https://betnexa.vercel.app
-- https://betnexa-server.vercel.app
-- https://betnexa.co.ke
-- https://www.betnexa.co.ke
+- https://thunderbet.vercel.app
+- https://thunderbet-server.vercel.app
+- https://thunderbet.co.ke
+- https://www.thunderbet.co.ke
 - http://localhost:8080
 - http://localhost:3000
 - All *.vercel.app subdomains
@@ -365,7 +365,7 @@ Is `VITE_API_URL` set correctly? Is it pointing to a working deployment?
 **File:** `server/services/database.js`
 
 ```javascript
-const supabaseUrl = process.env.SUPABASE_URL || 'https://eaqogmybihiqzivuwyav.supabase.co';
+const supabaseUrl = process.env.SUPABASE_URL || 'https://tbwizuylvjsckudxcfwd.supabase.co';
 const supabaseKey = process.env.SUPABASE_SERVICE_KEY || process.env.SUPABASE_ANON_KEY;
 
 if (!supabaseUrl || !supabaseKey) {

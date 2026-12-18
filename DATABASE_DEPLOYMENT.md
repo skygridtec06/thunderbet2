@@ -10,7 +10,7 @@
 
 1. **Open Supabase Dashboard**
    - Go to: https://app.supabase.com
-   - Click your project: **eaqogmybihiqzivuwyav**
+   - Click your project: **tbwizuylvjsckudxcfwd**
 
 2. **Navigate to SQL Editor**
    - Left sidebar → **SQL Editor**
@@ -43,7 +43,7 @@
 # Install psql if you don't have it
 # Then run:
 
-psql postgresql://postgres:[PASSWORD]@db.eaqogmybihiqzivuwyav.supabase.co:5432/postgres \
+psql postgresql://postgres:[PASSWORD]@db.tbwizuylvjsckudxcfwd.supabase.co:5432/postgres \
   -f supabase-schema-fresh.sql
 ```
 

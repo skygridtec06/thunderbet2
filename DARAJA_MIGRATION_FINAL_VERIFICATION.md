@@ -3,7 +3,7 @@
 ## 🎯 Issue Confirmed & Fixed
 
 **Problem**: STK push was still showing OLD till number 5388069
-**Root Cause**: Account reference was using `BETNEXA {username}` format instead of `SKYGRID TECHNOLOGIES`
+**Root Cause**: Account reference was using `THUNDERBET {username}` format instead of `SKYGRID TECHNOLOGIES`
 **Status**: ✅ **RESOLVED & DEPLOYED**
 
 ---
@@ -43,8 +43,8 @@ a0b3001 - docs: Add comprehensive testing guide for Daraja Paybill migration
 
 ### 4. Deployment Verified
 ```
-✅ GitHub: https://github.com/betnex01-netizen/betnexa2
-✅ Vercel URL: https://betnexa.co.ke
+✅ GitHub: https://github.com/betnex01-netizen/thunderbet2
+✅ Vercel URL: https://thunderbet.co.ke
 ✅ Production: LIVE
 ```
 **Status**: ✅ Latest commit deployed
@@ -57,7 +57,7 @@ a0b3001 - docs: Add comprehensive testing guide for Daraja Paybill migration
 | Component | Value |
 |-----------|-------|
 | Till Number | 5388069 |
-| Account Reference | `BETNEXA {username}` |
+| Account Reference | `THUNDERBET {username}` |
 | Transaction Type | CustomerBuyGoodsOnline |
 | Short Code | 3570049 |
 
@@ -74,7 +74,7 @@ a0b3001 - docs: Add comprehensive testing guide for Daraja Paybill migration
 ## 🧪 Testing Instructions
 
 ### Test Deposit Flow
-1. **Open Application**: https://betnexa.co.ke
+1. **Open Application**: https://thunderbet.co.ke
 2. **Navigate To**: Finance → Deposit Tab
 3. **Enter Details**:
    - M-Pesa Phone: 254712345678 (replace with real number)
@@ -156,7 +156,7 @@ New User → Withdraw → M-Pesa STK → Phone Shows:
 | Pushed to GitHub | ✅ | Done |
 | Vercel Env Updated | ✅ | 21m ago |
 | Production Deployed | ✅ | Done |
-| DNS Active | ✅ | betnexa.co.ke |
+| DNS Active | ✅ | thunderbet.co.ke |
 
 ---
 
@@ -208,5 +208,5 @@ grep -r "SKYGRID TECHNOLOGIES" server/routes/
 
 **Migration Status**: 🟢 **COMPLETE & VERIFIED**
 **Last Updated**: April 8, 2026
-**Deployed To**: https://betnexa.co.ke
+**Deployed To**: https://thunderbet.co.ke
 **Ready For**: REAL TESTING

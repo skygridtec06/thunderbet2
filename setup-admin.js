@@ -11,7 +11,7 @@ import dotenv from 'dotenv';
 
 dotenv.config();
 
-const supabaseUrl = process.env.SUPABASE_URL || 'https://eaqogmybihiqzivuwyav.supabase.co';
+const supabaseUrl = process.env.SUPABASE_URL || 'https://tbwizuylvjsckudxcfwd.supabase.co';
 const supabaseKey = process.env.SUPABASE_SERVICE_KEY || process.env.SUPABASE_ANON_KEY;
 
 if (!supabaseUrl || !supabaseKey) {
@@ -77,7 +77,7 @@ async function insertAdminUser() {
             username: 'admin',
             phone_number: '0714945142',
             password: '4306',
-            email: 'admin@betnexa.com',
+            email: 'admin@thunderbet.com',
             account_balance: 0,
             total_bets: 0,
             total_winnings: 0,

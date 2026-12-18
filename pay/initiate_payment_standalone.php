@@ -50,7 +50,7 @@ try {
         "channel_id" => $channel_id,
         "provider" => "m-pesa",
         "external_reference" => $external_reference,
-        "callback_url" => "https://betnexa.co.ke/pay/callback.php"
+        "callback_url" => "https://thunderbet.co.ke/pay/callback.php"
     ];
     
     error_log("PayHero Request Payload: " . json_encode($payload));

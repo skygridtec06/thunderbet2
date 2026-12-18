@@ -1,7 +1,7 @@
 import { createClient } from '@supabase/supabase-js';
 
-const supabaseUrl = import.meta.env.VITE_SUPABASE_URL || 'https://eaqogmybihiqzivuwyav.supabase.co';
-const supabaseKey = import.meta.env.VITE_SUPABASE_ANON_KEY || 'sb_publishable_Lc8dQIzND4_qyIbN2EuQrQ_0Ma0OINQ';
+const supabaseUrl = import.meta.env.VITE_SUPABASE_URL || 'https://tbwizuylvjsckudxcfwd.supabase.co';
+const supabaseKey = import.meta.env.VITE_SUPABASE_ANON_KEY || 'sb_publishable_0fZX79f60ICu49RsHlNFUw_QMa1M_r4';
 
 // Enhanced client with resilience features
 const supabase = createClient(supabaseUrl, supabaseKey, {
@@ -13,7 +13,7 @@ const supabase = createClient(supabaseUrl, supabaseKey, {
   },
   global: {
     headers: {
-      'X-Client-Info': 'betnexa-web/1.0',
+      'X-Client-Info': 'thunderbet-web/1.0',
     },
     fetch: (url: RequestInfo | URL, options?: RequestInit) =>
       fetch(url, { ...options, keepalive: true }),

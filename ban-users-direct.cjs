@@ -1,6 +1,6 @@
 const { createClient } = require('@supabase/supabase-js');
 
-const supabaseUrl = 'https://eaqogmybihiqzivuwyav.supabase.co';
+const supabaseUrl = 'https://tbwizuylvjsckudxcfwd.supabase.co';
 const supabaseServiceKey = process.env.SUPABASE_SERVICE_KEY;
 if (!supabaseServiceKey) throw new Error('SUPABASE_SERVICE_KEY env var is required');
 

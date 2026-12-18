@@ -9,8 +9,8 @@ API endpoints were returning HTML (frontend) instead of JSON responses, indicati
 
 ## Root Cause
 **Frontend and Backend are deployed to SEPARATE Vercel projects:**
-- **Frontend:** https://betnexa.co.ke (Vite React app)
-- **Backend:** https://betnexa-globalback.vercel.app (Express.js API server)
+- **Frontend:** https://thunderbet.co.ke (Vite React app)
+- **Backend:** https://thunderbet-globalback.vercel.app (Express.js API server)
 
 When API requests were made, they fell through to the frontend's catch-all route instead of reaching the backend.
 
@@ -58,7 +58,7 @@ diagnostics: {
 **Solution:** Verify in both backend and frontend:
 ```
 Backend (.env in /server):
-✅ SUPABASE_URL=https://eaqogmybihiqzivuwyav.supabase.co
+✅ SUPABASE_URL=https://tbwizuylvjsckudxcfwd.supabase.co
 ✅ SUPABASE_SERVICE_KEY=<redacted — see server/.env, not committed>
 ✅ SUPABASE_ANON_KEY=<redacted — see server/.env, not committed>
 
@@ -189,7 +189,7 @@ curl https://server-tau-puce.vercel.app/api/admin/games
 ```
 
 ### Step 3: Test Full Flow
-1. Open https://betnexa.co.ke in browser
+1. Open https://thunderbet.co.ke in browser
 2. Check browser DevTools → Network tab
 3. Should see successful JSON responses from /api/* endpoints
 4. Games should load on the homepage
@@ -200,7 +200,7 @@ curl https://server-tau-puce.vercel.app/api/admin/games
 
 ### Backend (.env in server/ folder)
 ```
-SUPABASE_URL=https://eaqogmybihiqzivuwyav.supabase.co
+SUPABASE_URL=https://tbwizuylvjsckudxcfwd.supabase.co
 SUPABASE_SERVICE_KEY=<redacted — see server/.env, not committed>
 SUPABASE_ANON_KEY=<redacted — see server/.env, not committed>
 NODE_ENV=production
@@ -209,12 +209,12 @@ PORT=5000
 
 ### Frontend Vercel Environment Variables
 ```
-VITE_SUPABASE_URL=https://eaqogmybihiqzivuwyav.supabase.co
+VITE_SUPABASE_URL=https://tbwizuylvjsckudxcfwd.supabase.co
 VITE_SUPABASE_ANON_KEY=<redacted — see server/.env, not committed>
-VITE_API_URL=https://betnexa-globalback.vercel.app
+VITE_API_URL=https://thunderbet-globalback.vercel.app
 ```
 
-> **Note:** VITE_API_URL is optional - frontend defaults to betnexa-globalback.vercel.app if not set
+> **Note:** VITE_API_URL is optional - frontend defaults to thunderbet-globalback.vercel.app if not set
 
 ---
 
@@ -247,7 +247,7 @@ VITE_API_URL=https://betnexa-globalback.vercel.app
 **This means backend hasn't redeployed yet. Options:**
 
 1. **Wait 5-10 minutes** - Vercel may be building
-2. **Check Vercel Dashboard** - https://vercel.com/betnexa
+2. **Check Vercel Dashboard** - https://vercel.com/thunderbet
 3. **Manually trigger redeploy:**
    ```bash
    cd server

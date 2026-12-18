@@ -104,7 +104,7 @@ const gameData = {
 ## How to Verify the Fix
 
 ### Test via Admin Portal:
-1. Go to https://betnexa.vercel.app
+1. Go to https://thunderbet.vercel.app
 2. Login as Admin:
    - Phone: `0714945142`
    - Password: `4306`
@@ -122,7 +122,7 @@ const gameData = {
 
 ### Test via API:
 ```bash
-curl -X POST "https://betnexa-globalback.vercel.app/api/admin/games" \
+curl -X POST "https://thunderbet-globalback.vercel.app/api/admin/games" \
   -H "Content-Type: application/json" \
   -d '{
     "phone": "0714945142",
@@ -175,8 +175,8 @@ curl -X POST "https://betnexa-globalback.vercel.app/api/admin/games" \
 - Commit: `4b3d899` - Enhanced error logging
 
 ✅ **Deployed to Vercel:**
-- Frontend: https://betnexa.vercel.app
-- Backend: https://betnexa-globalback.vercel.app
+- Frontend: https://thunderbet.vercel.app
+- Backend: https://thunderbet-globalback.vercel.app
 
 **Note:** Vercel typically takes 1-2 minutes to fully deploy after git push. If you still see errors, wait 2 minutes and refresh the page.
 

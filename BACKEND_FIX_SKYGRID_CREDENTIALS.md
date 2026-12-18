@@ -13,10 +13,10 @@ You were **absolutely correct**! We were updating the FRONTEND but not the BACKE
 
 | Project | Type | URL | Vercel Project ID | Status |
 |---------|------|-----|-------------------|--------|
-| **betnexa** | Frontend | https://betnexa.co.ke | `prj_kzbO5AAiAwtRB7x65P6mGBLsJxmf` | ✅ Updated |
-| **server** | Backend API | https://betnexa-globalback.vercel.app | `prj_GI4IKJIkAdrNntmBD9khquhVZWzU` | ❌ WAS OLD! |
+| **thunderbet** | Frontend | https://thunderbet.co.ke | `prj_kzbO5AAiAwtRB7x65P6mGBLsJxmf` | ✅ Updated |
+| **server** | Backend API | https://thunderbet-globalback.vercel.app | `prj_GI4IKJIkAdrNntmBD9khquhVZWzU` | ❌ WAS OLD! |
 
-**The STK Push calls the BACKEND API** (`betnexa-globalback.vercel.app`), NOT the frontend!
+**The STK Push calls the BACKEND API** (`thunderbet-globalback.vercel.app`), NOT the frontend!
 
 ### Old Backend Credentials (21 days old):
 ```
@@ -26,7 +26,7 @@ You were **absolutely correct**! We were updating the FRONTEND but not the BACKE
 ❌ DARAJA_TEST_SHORT_CODE          = 3570049 (METRO-GAIN)                    (21d)
 ❌ DARAJA_TEST_PARTY_B             = 6821352 (OLD)                           (8d)
 ❌ DARAJA_TEST_TRANSACTION_TYPE    = CustomerBuyGoodsOnline (WRONG)          (21d)
-❌ DARAJA_TEST_CALLBACK_BASE_URL   = betnexa-globalback.vercel.app             (21d)
+❌ DARAJA_TEST_CALLBACK_BASE_URL   = thunderbet-globalback.vercel.app             (21d)
 ```
 
 **This is why STK was showing METRO-GAIN HO!** The backend was still using the old credentials!
@@ -49,14 +49,14 @@ Removed all 7 DARAJA variables from backend server project.
 | DARAJA_TEST_SHORT_CODE | `4046271` (SKYGRID Paybill) | 3m ago | ✅ |
 | DARAJA_TEST_PARTY_B | `4046271` | 3m ago | ✅ |
 | DARAJA_TEST_TRANSACTION_TYPE | `CustomerPayBillOnline` | 2m ago | ✅ |
-| DARAJA_TEST_CALLBACK_BASE_URL | `https://betnexa.co.ke` | 2m ago | ✅ |
+| DARAJA_TEST_CALLBACK_BASE_URL | `https://thunderbet.co.ke` | 2m ago | ✅ |
 
 ### Step 3: Redeployed BACKEND ✅
 
 ```
 Backend Project: server
 Status: ✅ Production redeployed [18 seconds ago]
-URL: https://betnexa-globalback.vercel.app
+URL: https://thunderbet-globalback.vercel.app
 Credentials: All 7 DARAJA vars FRESH (2-3m old)
 ```
 
@@ -64,7 +64,7 @@ Credentials: All 7 DARAJA vars FRESH (2-3m old)
 
 ## 📊 COMPLETE SYSTEM STATUS - NOW BOTH UPDATED
 
-### Frontend (betnexa project):
+### Frontend (thunderbet project):
 - ✅ SKYGRID credentials in code
 - ✅ SKYGRID credentials in Vercel
 - ✅ Redeployed ✅
@@ -80,7 +80,7 @@ Credentials: All 7 DARAJA vars FRESH (2-3m old)
 
 **When user initiates STK payment:**
 
-1. Frontend sends request to Backend API at `betnexa-globalback.vercel.app`
+1. Frontend sends request to Backend API at `thunderbet-globalback.vercel.app`
 2. Backend loads DARAJA credentials: **SKYGRID (Consumer Key: IZVSC3..., Short Code: 4046271)**
 3. Backend authenticates with Safaricom Daraja using **SKYGRID credentials**
 4. Daraja returns STK prompt configured for **SKYGRID TECHNOLOGIES**
@@ -108,9 +108,9 @@ Credentials: All 7 DARAJA vars FRESH (2-3m old)
 ```
 User Browser
     ↓
-Frontend (betnexa.co.ke) - ✅ Had SKYGRID creds
+Frontend (thunderbet.co.ke) - ✅ Had SKYGRID creds
     ↓
-Backend API (betnexa-globalback.vercel.app) - ❌ HAD OLD METRO-GAIN CREDS
+Backend API (thunderbet-globalback.vercel.app) - ❌ HAD OLD METRO-GAIN CREDS
     ↓
 Daraja API ← Uses BACKEND credentials
     ↓  
@@ -121,9 +121,9 @@ STK Shows: METRO-GAIN HO (because backend had old creds!)
 ```
 User Browser
     ↓
-Frontend (betnexa.co.ke) - ✅ SKYGRID
+Frontend (thunderbet.co.ke) - ✅ SKYGRID
     ↓
-Backend API (betnexa-globalback.vercel.app) - ✅ FRESH SKYGRID (3m old)
+Backend API (thunderbet-globalback.vercel.app) - ✅ FRESH SKYGRID (3m old)
     ↓
 Daraja API ← Uses BACKEND SKYGRID credentials ✅
     ↓  

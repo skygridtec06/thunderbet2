@@ -1,4 +1,4 @@
-import { Suspense } from "react";
+import { Suspense, useEffect } from "react";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -11,7 +11,6 @@ import { OddsProvider } from "./context/OddsContext";
 import { UserManagementProvider } from "./context/UserManagementContext";
 import { TransactionProvider } from "./context/TransactionContext";
 import { PresenceProvider } from "./context/PresenceContext";
-import { ThemeProvider } from "./context/ThemeContext";
 import { BalanceSyncProvider } from "./components/BalanceSyncProvider";
 import { PresenceTracker } from "./components/PresenceTracker";
 import { ProtectedRoute } from "./components/ProtectedRoute";
@@ -50,9 +49,13 @@ const LoadingPage = () => (
 );
 
 const App = () => {
+  useEffect(() => {
+    document.documentElement.classList.remove("light", "dark");
+    localStorage.removeItem("thunderbet-theme");
+  }, []);
+
   return (
     <QueryClientProvider client={queryClient}>
-      <ThemeProvider>
       <TooltipProvider>
         <UserManagementProvider>
           <TransactionProvider>
@@ -100,7 +103,6 @@ const App = () => {
           </TransactionProvider>
         </UserManagementProvider>
       </TooltipProvider>
-      </ThemeProvider>
     </QueryClientProvider>
   );
 };

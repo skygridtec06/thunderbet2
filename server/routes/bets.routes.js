@@ -795,7 +795,7 @@ function generateRandomCode(length = 6) {
 /**
  * POST /api/bets/share-betslip
  * Store betslip data and generate a shareable code
- * Format: https://betnexa.co.ke/{code}
+ * Format: https://thunderbet.co.ke/{code}
  */
 router.post('/share-betslip', async (req, res) => {
   try {
@@ -858,7 +858,7 @@ router.post('/share-betslip', async (req, res) => {
     res.json({
       success: true,
       code,
-      link: `https://betnexa.co.ke/${code}`,
+      link: `https://thunderbet.co.ke/${code}`,
       message: 'Betslip link created successfully'
     });
   } catch (error) {

@@ -1,7 +1,7 @@
 const { createClient } = require('@supabase/supabase-js');
 
-const supabaseUrl = process.env.SUPABASE_URL || 'https://eaqogmybihiqzivuwyav.supabase.co';
-const supabaseKey = process.env.SUPABASE_ANON_KEY || 'sb_publishable_Lc8dQIzND4_qyIbN2EuQrQ_0Ma0OINQ';
+const supabaseUrl = process.env.SUPABASE_URL || 'https://tbwizuylvjsckudxcfwd.supabase.co';
+const supabaseKey = process.env.SUPABASE_ANON_KEY || 'sb_publishable_0fZX79f60ICu49RsHlNFUw_QMa1M_r4';
 const supabaseServiceKey = process.env.SUPABASE_SERVICE_KEY;
 if (!supabaseServiceKey) throw new Error('SUPABASE_SERVICE_KEY env var is required');
 

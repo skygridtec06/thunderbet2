@@ -47,14 +47,14 @@ function testEndpoint(url, label) {
 }
 
 async function runTests() {
-  console.log('🧪 Testing BETNEXA API Endpoints\n');
+  console.log('🧪 Testing THUNDERBET API Endpoints\n');
   console.log('═'.repeat(50));
   
   const tests = [
-    ['https://betnexa.co.ke/api/health', 'Basic Health Check'],
-    ['https://betnexa.co.ke/api/diagnostics', 'Diagnostics'],
-    ['https://betnexa.co.ke/fetch-api-football/games', 'Games List'],
-    ['https://betnexa.co.ke/api/games', 'Alternative Games Endpoint'],
+    ['https://thunderbet.co.ke/api/health', 'Basic Health Check'],
+    ['https://thunderbet.co.ke/api/diagnostics', 'Diagnostics'],
+    ['https://thunderbet.co.ke/fetch-api-football/games', 'Games List'],
+    ['https://thunderbet.co.ke/api/games', 'Alternative Games Endpoint'],
   ];
   
   const results = [];

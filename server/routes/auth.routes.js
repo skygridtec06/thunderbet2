@@ -7,7 +7,7 @@ const express = require('express');
 const router = express.Router();
 const supabase = require('../services/database.js');
 const { sendWelcomeSms } = require('../services/smsService.js');
-const { generateUniqueBetnexaId } = require('../services/betnexaIdService.js');
+const { generateUniqueThunderbetId } = require('../services/thunderbetIdService.js');
 const { normalizeKenyanPhone } = require('../utils/phoneUtils.js');
 const { isCanonicalKenyanPhone } = require('../utils/authPhoneUtils.js');
 
@@ -74,7 +74,7 @@ const toAuthUser = (user) => ({
   withdrawalActivated: Boolean(user.withdrawal_activated),
   withdrawalActivationDate: user.withdrawal_activation_date || null,
   isAdmin: Boolean(user.is_admin),
-  betnexaId: user.betnexa_id || null,
+  thunderbetId: user.thunderbet_id || null,
 });
 
 const respondWithExistingAccount = (res, user, password) => {
@@ -181,7 +181,7 @@ router.post('/login', async (req, res) => {
           username: user.username,
           phone: user.phone_number,
           email: user.email || '',
-          betnexaId: user.betnexa_id || '',
+          thunderbetId: user.thunderbet_id || '',
         }
       });
     }
@@ -256,14 +256,14 @@ router.post('/signup', async (req, res) => {
       return respondWithExistingAccount(res, existingUser, password);
     }
 
-    // Generate unique BETNEXA ID for this user
-    let betnexaId;
+    // Generate unique THUNDERBET ID for this user
+    let thunderbetId;
     try {
-      betnexaId = await generateUniqueBetnexaId();
-      console.log(`🆔 Generated BETNEXA ID: ${betnexaId}`);
+      thunderbetId = await generateUniqueThunderbetId();
+      console.log(`🆔 Generated THUNDERBET ID: ${thunderbetId}`);
     } catch (idError) {
-      console.warn('⚠️ Failed to generate betnexa_id, will assign later:', idError.message);
-      betnexaId = null;
+      console.warn('⚠️ Failed to generate thunderbet_id, will assign later:', idError.message);
+      thunderbetId = null;
     }
 
     // Create new user
@@ -282,7 +282,7 @@ router.post('/signup', async (req, res) => {
           is_admin: false,
           role: 'user',
           status: 'active',
-          betnexa_id: betnexaId,
+          thunderbet_id: thunderbetId,
         },
       ])
       .select()
@@ -385,7 +385,7 @@ router.get('/profile/:phone', async (req, res) => {
         withdrawalActivated: user.withdrawal_activated || false,
         withdrawalActivationDate: user.withdrawal_activation_date,
         isAdmin: user.is_admin || false,
-        betnexaId: user.betnexa_id || null,
+        thunderbetId: user.thunderbet_id || null,
       }
     });
   } catch (error) {

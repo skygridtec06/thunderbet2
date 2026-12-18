@@ -30,14 +30,14 @@ vercel env ls | Select-String DARAJA
 Write-Host ""
 Write-Host "4️⃣  DEPLOYMENT STATUS" -ForegroundColor Yellow
 Write-Host "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━" -ForegroundColor Yellow
-Write-Host "✅ Production Deployment: https://betnexa.co.ke" -ForegroundColor Green
-Write-Host "✅ API Endpoint: https://betnexa-78ztits6o-nel-developers.vercel.app/api/payments/daraja/initiate" -ForegroundColor Green
+Write-Host "✅ Production Deployment: https://thunderbet.co.ke" -ForegroundColor Green
+Write-Host "✅ API Endpoint: https://thunderbet-78ztits6o-nel-developers.vercel.app/api/payments/daraja/initiate" -ForegroundColor Green
 Write-Host ""
 
 Write-Host "5️⃣  MIGRATION SUMMARY" -ForegroundColor Yellow
 Write-Host "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━" -ForegroundColor Yellow
 Write-Host "✅ Till Number: 5388069 → Paybill: 4046271" -ForegroundColor Green
-Write-Host "✅ Account Reference: BETNEXA {username} → SKYGRID TECHNOLOGIES" -ForegroundColor Green
+Write-Host "✅ Account Reference: THUNDERBET {username} → SKYGRID TECHNOLOGIES" -ForegroundColor Green
 Write-Host "✅ Transaction Type: CustomerPayBillOnline" -ForegroundColor Green
 Write-Host "✅ Consumer Key: IZVSC3FNNyAE0yrSgOGR7WcKHDw9Gb6v4A7TSzd5hUIYIYeh" -ForegroundColor Green
 Write-Host "✅ Short Code: 4046271" -ForegroundColor Green

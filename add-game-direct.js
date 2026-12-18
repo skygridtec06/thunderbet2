@@ -6,8 +6,8 @@
 
 import { createClient } from '@supabase/supabase-js';
 
-const supabaseUrl = 'https://scbnptlyfjadxiepjcfx.supabase.co';
-const supabaseKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNjYm5wdGx5ZmphZHhpZXBqY2Z4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3MDAwODQwNzEsImV4cCI6MjAxNjY2NDA3MX0.EsLw8YMWVvZi7V5HTSZ0gCJKgXoMwq_h85NLJjOZn1w';
+const supabaseUrl = 'https://tbwizuylvjsckudxcfwd.supabase.co';
+const supabaseKey = 'sb_publishable_0fZX79f60ICu49RsHlNFUw_QMa1M_r4';
 
 const supabase = createClient(supabaseUrl, supabaseKey);
 
@@ -60,7 +60,7 @@ async function addGameDirectly() {
 
     // Now test API retrieval
     console.log('🔄 Testing API retrieval...\n');
-    const response = await fetch('https://betnexa-globalback.vercel.app/api/admin/games');
+    const response = await fetch('https://thunderbet-globalback.vercel.app/api/admin/games');
     const body = await response.json();
 
     if (body.success && Array.isArray(body.games)) {
@@ -77,9 +77,9 @@ async function addGameDirectly() {
     }
 
     console.log('\n✨ Next steps:');
-    console.log('   1. Refresh the website: https://betnexa.vercel.app');
+    console.log('   1. Refresh the website: https://thunderbet.vercel.app');
     console.log('   2. The game should appear in "Upcoming Matches"');
-    console.log('   3. Check Admin Portal: https://betnexa.vercel.app/muleiadmin');
+    console.log('   3. Check Admin Portal: https://thunderbet.vercel.app/muleiadmin');
     return true;
   } catch (error) {
     console.error('❌ Error:', error.message);

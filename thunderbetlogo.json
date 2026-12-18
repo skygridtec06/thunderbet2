@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "name": "THUNDERBET_Logo_Reveal",
+    "version": "1.0.0",
+    "fps": 60,
+    "duration": 3.0,
+    "durationFrames": 180,
+    "width": 1920,
+    "height": 1080,
+    "background": "#000000",
+    "description": "Professional THUNDERBET logo reveal: swoosh traces in, text reveals, final lockup with subtle shine."
+  },
+  "brand": {
+    "wordmark": "THUNDERBET",
+    "split": { "first": "THUNDER", "second": "BET" },
+    "colors": {
+      "white": "#FFFFFF",
+      "greenStart": "#00E676",
+      "greenEnd": "#00B0FF",
+      "gradient": ["#00E676", "#00C853", "#00B0FF", "#2979FF"]
+    },
+    "fonts": {
+      "family": "Montserrat",
+      "weight": 800,
+      "letterSpacing": 4
+    }
+  },
+  "timeline": {
+    "fps": 60,
+    "totalFrames": 180,
+    "phases": [
+      {
+        "id": "swoosh_trace",
+        "start": 0,
+        "end": 60,
+        "easing": "cubic-bezier(0.65, 0.0, 0.35, 1.0)",
+        "description": "Blue-green swoosh draws from tail to head using stroke dash reveal."
+      },
+      {
+        "id": "text_reveal",
+        "start": 45,
+        "end": 120,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "description": "THUNDER and BET fade+scale up from 0.92 with soft motion blur."
+      },
+      {
+        "id": "glow_settle",
+        "start": 110,
+        "end": 150,
+        "easing": "ease-out",
+        "description": "Gradient glow blooms then settles to steady state."
+      },
+      {
+        "id": "shine_sweep",
+        "start": 140,
+        "end": 180,
+        "easing": "cubic-bezier(0.4, 0.0, 0.2, 1.0)",
+        "description": "Diagonal specular shine sweeps across wordmark for premium finish."
+      }
+    ]
+  },
+  "layers": [
+    {
+      "id": "background",
+      "type": "solid",
+      "color": "#000000",
+      "opacity": 1,
+      "zIndex": 0
+    },
+    {
+      "id": "ambient_glow",
+      "type": "radialGradient",
+      "center": [960, 540],
+      "radius": 700,
+      "colors": [
+        { "offset": 0.0, "color": "#00B0FF", "opacity": 0.18 },
+        { "offset": 0.6, "color": "#00E676", "opacity": 0.08 },
+        { "offset": 1.0, "color": "#000000", "opacity": 0.0 }
+      ],
+      "zIndex": 1,
+      "animations": [
+        { "property": "opacity", "keyframes": [ { "frame": 0, "value": 0 }, { "frame": 60, "value": 1 }, { "frame": 150, "value": 0.75 } ] }
+      ]
+    },
+    {
+      "id": "swoosh",
+      "type": "shape",
+      "path": "M 380 620 C 700 380, 1180 340, 1540 520",
+      "stroke": {
+        "width": 10,
+        "cap": "round",
+        "join": "round",
+        "gradient": ["#00E676", "#00B0FF", "#2979FF"]
+      },
+      "fill": "none",
+      "zIndex": 2,
+      "animations": [
+        {
+          "property": "trimPath",
+          "keyframes": [
+            { "frame": 0, "start": 0, "end": 0 },
+            { "frame": 55, "start": 0, "end": 1.0 }
+          ]
+        },
+        {
+          "property": "strokeWidth",
+          "keyframes": [
+            { "frame": 0, "value": 10 },
+            { "frame": 50, "value": 8 },
+            { "frame": 55, "value": 6 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wordmark_THUNDER",
+      "type": "text",
+      "text": "THUNDER",
+      "font": { "family": "Montserrat", "weight": 800, "size": 180 },
+      "color": "#FFFFFF",
+      "position": [830, 540],
+      "anchor": "center",
+      "zIndex": 3,
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [ { "frame": 45, "value": 0 }, { "frame": 90, "value": 1 } ]
+        },
+        {
+          "property": "positionY",
+          "keyframes": [ { "frame": 45, "value": 570 }, { "frame": 90, "value": 540 } ],
+          "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+        },
+        {
+          "property": "scale",
+          "keyframes": [ { "frame": 45, "value": 0.92 }, { "frame": 90, "value": 1.0 } ],
+          "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+        },
+        {
+          "property": "letterSpacing",
+          "keyframes": [ { "frame": 45, "value": 12 }, { "frame": 100, "value": 4 } ]
+        }
+      ]
+    },
+    {
+      "id": "wordmark_BET",
+      "type": "text",
+      "text": "BET",
+      "font": { "family": "Montserrat", "weight": 800, "size": 180 },
+      "gradient": ["#00E676", "#00B0FF"],
+      "position": [1090, 540],
+      "anchor": "center",
+      "zIndex": 3,
+      "animations": [
+        {
+          "property": "opacity",
+          "keyframes": [ { "frame": 60, "value": 0 }, { "frame": 110, "value": 1 } ]
+        },
+        {
+          "property": "positionY",
+          "keyframes": [ { "frame": 60, "value": 570 }, { "frame": 110, "value": 540 } ],
+          "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+        },
+        {
+          "property": "scale",
+          "keyframes": [ { "frame": 60, "value": 0.92 }, { "frame": 110, "value": 1.0 } ]
+        },
+        {
+          "property": "letterSpacing",
+          "keyframes": [ { "frame": 60, "value": 12 }, { "frame": 115, "value": 4 } ]
+        }
+      ]
+    },
+    {
+      "id": "shine_overlay",
+      "type": "maskedGradient",
+      "target": ["wordmark_THUNDER", "wordmark_BET"],
+      "gradient": [
+        { "offset": 0.0, "color": "#FFFFFF", "opacity": 0.0 },
+        { "offset": 0.5, "color": "#FFFFFF", "opacity": 0.55 },
+        { "offset": 1.0, "color": "#FFFFFF", "opacity": 0.0 }
+      ],
+      "angleDeg": 25,
+      "zIndex": 4,
+      "animations": [
+        {
+          "property": "positionX",
+          "keyframes": [ { "frame": 140, "value": -600 }, { "frame": 180, "value": 600 } ],
+          "easing": "cubic-bezier(0.4, 0.0, 0.2, 1.0)"
+        }
+      ]
+    }
+  ],
+  "camera": {
+    "type": "orthographic",
+    "shake": { "enabled": false }
+  },
+  "post": {
+    "motionBlur": { "enabled": true, "samples": 8, "shutterAngle": 180 },
+    "bloom": { "enabled": true, "threshold": 0.7, "intensity": 0.4, "radius": 24 },
+    "vignette": { "enabled": true, "amount": 0.25 }
+  },
+  "loop": false
+}

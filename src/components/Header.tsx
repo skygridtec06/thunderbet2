@@ -1,12 +1,11 @@
 import { useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { Menu, X, User, Wallet, Bell, Search, ChevronDown, LogOut, Download, PlusCircle, Sun, Moon, MessageCircle } from "lucide-react";
+import { Menu, X, User, Wallet, Bell, Search, ChevronDown, LogOut, PlusCircle, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import Logo from "@/assets/betnexa official logo .jpeg";
+import Logo from "@/assets/thunderbet-logo.svg";
 import { useBets } from "@/context/BetContext";
 import { useUser } from "@/context/UserContext";
-import { useTheme } from "@/context/ThemeContext";
 
 const sports = [
   { name: "Football", path: "/", emoji: "⚽" },
@@ -18,13 +17,10 @@ const sports = [
 
 export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [isDownloading, setIsDownloading] = useState(false);
-  const [downloadNotification, setDownloadNotification] = useState(false);
   const location = useLocation();
   const navigate = useNavigate();
   const { balance, stakeableBalance, withdrawableBalance } = useBets();
   const { isLoggedIn, logout, user } = useUser();
-  const { theme, toggleTheme } = useTheme();
 
   const handleLogout = () => {
     logout();
@@ -32,33 +28,7 @@ export function Header() {
   };
 
   const handleTelegramSupport = () => {
-    window.open("https://t.me/betnexasupport", "_blank");
-  };
-
-  const handleDownloadAPK = async () => {
-    try {
-      setIsDownloading(true);
-      setDownloadNotification(true);
-
-      // Create a temporary link to download the APK
-      const link = document.createElement("a");
-      link.href = "/betnexa.apk";
-      link.download = "betnexa.apk";
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-
-      // Hide notification after the download starts
-      setTimeout(() => {
-        setDownloadNotification(false);
-      }, 3000);
-
-      setIsDownloading(false);
-    } catch (error) {
-      console.error("Error downloading APK:", error);
-      setIsDownloading(false);
-      alert("Error downloading APK. Please try again.");
-    }
+    window.open("https://t.me/thunderbetsupport", "_blank");
   };
 
   return (
@@ -66,9 +36,9 @@ export function Header() {
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2">
-          <img src={Logo} alt="BETNEXA Logo" className="h-12 w-12 rounded-lg app-logo" />
+          <img src={Logo} alt="THUNDERBET Logo" className="h-12 w-12 rounded-lg app-logo" />
           <span className="font-display text-xl font-bold tracking-wider text-foreground hidden sm:inline">
-            BET<span className="text-primary">NEXA</span>
+            THUNDER<span className="text-primary">BET</span>
           </span>
         </Link>
 
@@ -148,9 +118,6 @@ export function Header() {
                 Logout
               </Button>
             )}
-            <Button variant="ghost" size="icon" onClick={toggleTheme} title={theme === "dark" ? "Switch to Light Mode" : "Switch to Dark Mode"}>
-              {theme === "dark" ? <Sun className="h-4 w-4 text-yellow-400" /> : <Moon className="h-4 w-4 text-purple-500" />}
-            </Button>
             <Button variant="ghost" size="icon" onClick={handleTelegramSupport} title="Contact Support via Telegram">
               <MessageCircle className="h-4 w-4 text-sky-500" />
             </Button>
@@ -226,26 +193,6 @@ export function Header() {
                     </Button>
                   </Link>
                 )}
-                {/* Download APK Button */}
-                <button
-                  className="flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-primary hover:bg-secondary w-full font-medium transition-colors"
-                  onClick={() => {
-                    handleDownloadAPK();
-                    setMenuOpen(false);
-                  }}
-                  disabled={isDownloading}
-                >
-                  <Download className="h-4 w-4" />
-                  {isDownloading ? "Downloading APK..." : "Download APK"}
-                </button>
-                {/* Theme Toggle */}
-                <button
-                  className="flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-foreground hover:bg-secondary w-full font-medium transition-colors"
-                  onClick={toggleTheme}
-                >
-                  {theme === "dark" ? <Sun className="h-4 w-4 text-yellow-400" /> : <Moon className="h-4 w-4 text-purple-500" />}
-                  {theme === "dark" ? "Light Mode" : "Dark Mode"}
-                </button>
                 {/* Telegram Support */}
                 <button
                   className="flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-sky-500 hover:bg-sky-500/10 w-full font-medium transition-colors"
@@ -269,7 +216,7 @@ export function Header() {
                 </button>
               </>
             ) : (
-              // Guest user menu - only Football, Download APK, Dark Mode, Signup, Login
+              // Guest user menu - only Football, Signup, and Login
               <>
                 {/* Football link only */}
                 <Link
@@ -284,26 +231,6 @@ export function Header() {
                   <span>⚽</span>
                   Football
                 </Link>
-                {/* Download APK Button */}
-                <button
-                  className="flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-primary hover:bg-secondary w-full font-medium transition-colors"
-                  onClick={() => {
-                    handleDownloadAPK();
-                    setMenuOpen(false);
-                  }}
-                  disabled={isDownloading}
-                >
-                  <Download className="h-4 w-4" />
-                  {isDownloading ? "Downloading APK..." : "Download APK"}
-                </button>
-                {/* Theme Toggle */}
-                <button
-                  className="flex items-center gap-2 rounded-lg px-3 py-2 text-sm text-foreground hover:bg-secondary w-full font-medium transition-colors"
-                  onClick={toggleTheme}
-                >
-                  {theme === "dark" ? <Sun className="h-4 w-4 text-yellow-400" /> : <Moon className="h-4 w-4 text-purple-500" />}
-                  {theme === "dark" ? "Light Mode" : "Dark Mode"}
-                </button>
                 {/* Signup and Login buttons */}
                 <Link to="/signup" onClick={() => setMenuOpen(false)}>
                   <Button size="sm" className="w-full bg-primary hover:bg-primary/90 font-semibold">
@@ -321,13 +248,6 @@ export function Header() {
         </div>
       )}
 
-      {/* Download Notification Toast */}
-      {downloadNotification && (
-        <div className="fixed bottom-24 left-4 right-4 animate-fade-up bg-primary text-primary-foreground rounded-lg px-4 py-3 shadow-lg flex items-center gap-2 z-50">
-          <Download className="h-4 w-4 animate-pulse" />
-          <span className="text-sm font-medium">Download in progress... Please wait</span>
-        </div>
-      )}
     </header>
   );
 }

@@ -164,8 +164,8 @@ Result: ✅ SUCCESS
 ✅ **Git Commit**: `5ff3952` - "Fix: Improve SMS service with comprehensive debugging..."
 ✅ **GitHub Push**: Successfully pushed to master
 ✅ **Vercel Deploy**: 
-   - Production: https://betnexa-h96oym4mz-nel-developers.vercel.app
-   - Alias: https://betnexa.co.ke ✨ **LIVE**
+   - Production: https://thunderbet-h96oym4mz-nel-developers.vercel.app
+   - Alias: https://thunderbet.co.ke ✨ **LIVE**
 
 ---
 

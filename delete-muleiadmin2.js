@@ -6,7 +6,7 @@
 
 import { createClient } from '@supabase/supabase-js';
 
-const supabaseUrl = 'https://eaqogmybihiqzivuwyav.supabase.co';
+const supabaseUrl = 'https://tbwizuylvjsckudxcfwd.supabase.co';
 const supabaseKey = process.env.SUPABASE_SERVICE_KEY;
 if (!supabaseKey) throw new Error('SUPABASE_SERVICE_KEY env var is required');
 

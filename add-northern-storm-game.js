@@ -5,7 +5,7 @@
  * This uses the proper API endpoint instead of raw SQL
  */
 
-const API_URL = 'https://betnexa-globalback.vercel.app';
+const API_URL = 'https://thunderbet-globalback.vercel.app';
 const ADMIN_PHONE = '0714945142';
 
 const gameData = {
@@ -55,9 +55,9 @@ async function addGame() {
       console.log('🔄 Game is now being fetched by the frontend...');
       console.log('⏳ It should appear on the website in 5-10 seconds\n');
       console.log('✨ Next steps:');
-      console.log('   1. Refresh the website: https://betnexa.vercel.app');
+      console.log('   1. Refresh the website: https://thunderbet.vercel.app');
       console.log('   2. The game should appear in "Upcoming Matches"');
-      console.log('   3. Check Admin Portal to verify: https://betnexa.vercel.app/muleiadmin');
+      console.log('   3. Check Admin Portal to verify: https://thunderbet.vercel.app/muleiadmin');
       return true;
     } else {
       console.log('❌ Failed to add game\n');

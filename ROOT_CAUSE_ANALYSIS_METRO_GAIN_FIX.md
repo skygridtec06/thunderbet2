@@ -42,8 +42,8 @@ DARAJA_TEST_TRANSACTION_TYPE=CustomerPayBillOnline
 ### Deployment Status ✅
 
 - ✅ **Git Commit**: d555976 (fix: Update server/.env with SKYGRID credentials)
-- ✅ **Pushed to**: https://github.com/betnex01-netizen/betnexa2.git
-- ✅ **Vercel Redeployed**: https://betnexa.co.ke [21 seconds]
+- ✅ **Pushed to**: https://github.com/betnex01-netizen/thunderbet2.git
+- ✅ **Vercel Redeployed**: https://thunderbet.co.ke [21 seconds]
 - ✅ **Production Status**: LIVE
 
 ### Expected Behavior NOW
@@ -95,5 +95,5 @@ All three layers now have SKYGRID credentials aligned.
 
 **Deployment Time**: April 9, 2026  
 **Fix Commit**: d555976  
-**Production URL**: https://betnexa.co.ke  
+**Production URL**: https://thunderbet.co.ke
 **Next Action**: Test STK immediately to confirm "SKYGRID TECHNOLOGIES" appears

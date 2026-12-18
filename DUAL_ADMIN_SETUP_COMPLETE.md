@@ -3,12 +3,12 @@
 ## Deployment Status
 
 ### Frontend
-- **URL:** https://betnexa.vercel.app
+- **URL:** https://thunderbet.vercel.app
 - **Status:** ✅ Deployed and Live
 - **Last Commit:** a0bef3d - Add dual admin support
 
 ### Backend API
-- **URL:** https://betnexa-globalback.vercel.app
+- **URL:** https://thunderbet-globalback.vercel.app
 - **Status:** ✅ Deployed and Live
 - **Key Endpoint:** `GET /api/admin/users` - Fetch all admin users
 
@@ -25,7 +25,7 @@
 ```
 Phone:    0714945142
 Password: 4306
-Email:    muleiadmin@betnexa.com
+Email:    muleiadmin@thunderbet.com
 Status:   ✅ Active in Supabase
 ```
 
@@ -33,7 +33,7 @@ Status:   ✅ Active in Supabase
 ```
 Phone:    0714945143
 Password: 4307
-Email:    muleiadmin2@betnexa.com
+Email:    muleiadmin2@thunderbet.com
 Status:   ✅ Active in Supabase
 ```
 
@@ -49,7 +49,7 @@ Status:   ✅ Active in Supabase
 
 ## How to Login as Admin
 
-1. **Go to:** https://betnexa.vercel.app
+1. **Go to:** https://thunderbet.vercel.app
 2. **Click:** Login (if not already on login page)
 3. **Enter Phone & Password:**
    - **Option 1:** 0714945142 / 4306 (muleiadmin)
@@ -150,8 +150,8 @@ Navigate to /muleiadmin ✅
 ```sql
 INSERT INTO users (phone_number, email, username, password, is_admin, role)
 VALUES 
-  ('0714945142', 'muleiadmin@betnexa.com', 'muleiadmin', '4306', true, 'admin'),
-  ('0714945143', 'muleiadmin2@betnexa.com', 'muleiadmin2', '4307', true, 'admin');
+  ('0714945142', 'muleiadmin@thunderbet.com', 'muleiadmin', '4306', true, 'admin'),
+  ('0714945143', 'muleiadmin2@thunderbet.com', 'muleiadmin2', '4307', true, 'admin');
 ```
 
 ### Database Privileges
@@ -196,8 +196,8 @@ VALUES
 
 ### Frontend Deployment
 ```
-Project: betnexa
-Repository: https://github.com/betnex01-netizen/betnexa2
+Project: thunderbet
+Repository: https://github.com/betnex01-netizen/thunderbet2
 Branch: master
 Build Command: npm run build
 Output: dist/
@@ -208,7 +208,7 @@ Auto-deploy on push: ✅ Enabled
 ### Backend Deployment
 ```
 Project: server
-Repository: https://github.com/betnex01-netizen/betnexa2 (server folder)
+Repository: https://github.com/betnex01-netizen/thunderbet2 (server folder)
 Branch: master
 Command: npm start
 Environment: Node 18
@@ -220,7 +220,7 @@ Auto-deploy on push: ✅ Enabled
 ## File Structure
 
 ```
-BETNEXA PROFESSIONAL/
+THUNDERBET PROFESSIONAL/
 ├── add-admin-users.js          ← Script to add admins to Supabase
 ├── add-admins.sql              ← SQL script for adding admins
 ├── src/

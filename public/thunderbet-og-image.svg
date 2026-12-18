@@ -1,0 +1,18 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#05070A"/>
+      <stop offset="1" stop-color="#101823"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="310" y1="120" x2="890" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E676"/>
+      <stop offset="0.52" stop-color="#00B0FF"/>
+      <stop offset="1" stop-color="#2979FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="222" cy="315" r="120" fill="#05070A" stroke="url(#brand)" stroke-width="12"/>
+  <path d="M242 220L174 322H216L204 396L274 288H231L242 220Z" fill="#FFFFFF"/>
+  <text x="385" y="355" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="112" font-weight="800" letter-spacing="5">THUNDERBET</text>
+  <text x="390" y="410" fill="#00B0FF" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="8">BEST ONLINE SPORTS BETTING</text>
+</svg>

@@ -116,8 +116,8 @@ All tests passed. SMS service is fully operational.
 ✅ **Git Commit**: `bfb136d` - "Feature: Add M-Pesa transaction codes to admin SMS..."
 ✅ **GitHub Push**: Successfully pushed to master branch
 ✅ **Vercel Deployment**: 
-   - Production: https://betnexa-5lhrl7vxx-nel-developers.vercel.app
-   - Aliased: https://betnexa.co.ke ✨ LIVE
+   - Production: https://thunderbet-5lhrl7vxx-nel-developers.vercel.app
+   - Aliased: https://thunderbet.co.ke ✨ LIVE
 
 ---
 

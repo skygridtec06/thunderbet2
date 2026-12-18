@@ -54,7 +54,7 @@ export default function PriorityWithdrawal() {
     setStatusMessage(`Sending STK push for KSH ${TEST_PRIORITY_FEE}...`);
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || "https://www.betnexabackend.co.ke";
+      const apiUrl = import.meta.env.VITE_API_URL || "https://thunderbet-globalback.vercel.app";
       const response = await fetch(`${apiUrl}/api/payments/daraja/initiate`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -174,7 +174,7 @@ export default function PriorityWithdrawal() {
                 <div>
                   <p className="font-semibold text-foreground text-sm">Standard Withdrawal Processing</p>
                   <p className="text-xs text-muted-foreground mt-1">
-                    All withdrawals on Betnexa must undergo manual verification for security purposes. Standard processing may take <span className="text-yellow-500 font-semibold">up to 7 days</span> to complete.
+                    All withdrawals on THUNDERBET must undergo manual verification for security purposes. Standard processing may take <span className="text-yellow-500 font-semibold">up to 7 days</span> to complete.
                   </p>
                 </div>
               </div>

@@ -1,4 +1,4 @@
-## 🎉 BETNEXA PROJECT - FINAL DEPLOYMENT REPORT
+## 🎉 THUNDERBET PROJECT - FINAL DEPLOYMENT REPORT
 
 **Date:** February 23, 2026  
 **Status:** ✅ **PRODUCTION READY**
@@ -8,15 +8,15 @@
 ## ✅ DEPLOYMENT STATUS
 
 ### Git Repository
-- **Repository:** https://github.com/betnex01-netizen/betnexa2
+- **Repository:** https://github.com/betnex01-netizen/thunderbet2
 - **Branch:** master  
 - **Latest Commit:** e9f577d - Add comprehensive deployment test
 - **Total Commits:** 48
 - **Status:** ✅ All changes pushed to GitHub
 
 ### Live URLs
-- **Frontend:** https://betnexa.vercel.app
-- **Backend API:** https://betnexa-globalback.vercel.app
+- **Frontend:** https://thunderbet.vercel.app
+- **Backend API:** https://thunderbet-globalback.vercel.app
 - **Status:** ✅ Both deployed and live
 
 ---
@@ -78,13 +78,13 @@ Backend:
 ## 🚀 HOW TO TEST
 
 ### Option 1: Visit live website
-1. Go to https://betnexa.vercel.app
+1. Go to https://thunderbet.vercel.app
 2. Click "Login" or "Sign Up"
 3. Create account or login
 4. Browse available games/fixtures
 
 ### Option 2: Test Admin Portal
-1. Go to https://betnexa.vercel.app/muleiadmin
+1. Go to https://thunderbet.vercel.app/muleiadmin
 2. Login with: **Phone:** 0714945142 | **Password:** 4306
 3. Click "Games" tab
 4. Click "Add Fixture"
@@ -94,10 +94,10 @@ Backend:
 ### Option 3: Direct API Testing
 ```bash
 # Check API health
-curl https://betnexa-globalback.vercel.app/api/health
+curl https://thunderbet-globalback.vercel.app/api/health
 
 # Fetch games
-curl https://betnexa-globalback.vercel.app/api/admin/games
+curl https://thunderbet-globalback.vercel.app/api/admin/games
 ```
 
 ---
@@ -128,14 +128,14 @@ For full functionality, ensure these env vars are set in Vercel:
 **Frontend:**
 - `VITE_SUPABASE_URL` - Supabase project URL
 - `VITE_SUPABASE_ANON_KEY` - Supabase public key
-- `VITE_API_URL` - Backend API URL (defaults to betnexa-globalback.vercel.app)
+- `VITE_API_URL` - Backend API URL (defaults to thunderbet-globalback.vercel.app)
 
 ---
 
 ## ✅ VERIFICATION CHECKLIST
 
 - ✅ All files committed to git
-- ✅ All commits pushed to GitHub (betnex01-netizen/betnexa2)
+- ✅ All commits pushed to GitHub (betnex01-netizen/thunderbet2)
 - ✅ Frontend deployed on Vercel
 - ✅ Backend deployed on Vercel
 - ✅ Build artifacts generated
@@ -149,7 +149,7 @@ For full functionality, ensure these env vars are set in Vercel:
 ## 🎯 WHAT'S NEXT?
 
 1. **Monitor Deployments:** Check Vercel dashboard for build status
-2. **Test in Browser:** Visit https://betnexa.vercel.app
+2. **Test in Browser:** Visit https://thunderbet.vercel.app
 3. **Test Admin Features:** Add fixtures in admin portal
 4. **Monitor Logs:** Check Vercel function logs for any errors
 5. **Database Setup:** Ensure Supabase credentials in Vercel env vars

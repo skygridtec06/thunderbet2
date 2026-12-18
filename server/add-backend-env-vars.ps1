@@ -20,7 +20,7 @@ foreach ($key in $vars.Keys) {
     Write-Host "Adding: $key" -ForegroundColor Cyan
     
     # Use a simple approach
-    $cmd = "cd `"c:\Users\user\Downloads\BETNEXA PROFESSIONAL\server`" ; npx vercel env add `"$key`" `"$value`""
+    $cmd = "cd `"c:\Users\user\Downloads\THUNDERBET PROFESSIONAL\server`" ; npx vercel env add `"$key`" `"$value`""
     # Note: This requires interactive confirmation on Vercel CLI
 }
 

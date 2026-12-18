@@ -1,8 +1,8 @@
 import { createClient } from '@supabase/supabase-js';
 
 const supabase = createClient(
-  'https://kfoifflwbvmhxwhqyyvq.supabase.co',
-  'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imtmb2lmZmx3YnZtaHh3aHF5eXZxIiwicm9sZSI6ImFub24iLCJpYXQiOjE2OTAxNDI0NjcsImV4cCI6MjAwNTcxODQ2N30.yVvxoFvhpCxM_nJVpx8rDMDsYqQvjYlLv5DTIBbNKkQ'
+  'https://tbwizuylvjsckudxcfwd.supabase.co',
+  'sb_publishable_0fZX79f60ICu49RsHlNFUw_QMa1M_r4'
 );
 
 (async () => {

@@ -20,7 +20,7 @@ export interface UserProfile {
   withdrawalActivated: boolean;
   withdrawalActivationDate: string | null;
   isAdmin?: boolean;
-  betnexaId?: string | null;
+  thunderbetId?: string | null;
 }
 
 interface UserContextType {
@@ -62,7 +62,7 @@ const DEFAULT_USER: UserProfile = {
   withdrawableBalance: 0,
   withdrawalActivated: false,
   withdrawalActivationDate: null,
-  betnexaId: null,
+  thunderbetId: null,
 };
 
 export function UserProvider({ children }: { children: ReactNode }) {
@@ -76,16 +76,16 @@ export function UserProvider({ children }: { children: ReactNode }) {
     const initializeAuth = async () => {
       try {
         // Try sessionStorage first (per-tab/window isolation in multi-login)
-        const sessionUser = sessionStorage.getItem('betnexa_user');
-        const sessionSession = sessionStorage.getItem('betnexa_session');
+        const sessionUser = sessionStorage.getItem('thunderbet_user');
+        const sessionSession = sessionStorage.getItem('thunderbet_session');
         
         console.log('🔐 Checking for session in sessionStorage (per-tab)...');
         console.log('   Session user:', !!sessionUser);
         console.log('   Session data:', !!sessionSession);
         
         // Fallback to localStorage if no sessionStorage
-        const savedUser = sessionUser || localStorage.getItem('betnexa_user');
-        const savedSession = sessionSession || localStorage.getItem('betnexa_session');
+        const savedUser = sessionUser || localStorage.getItem('thunderbet_user');
+        const savedSession = sessionSession || localStorage.getItem('thunderbet_session');
         
         console.log('   Fallback to localStorage:', !sessionUser && !!savedUser);
         
@@ -99,10 +99,10 @@ export function UserProvider({ children }: { children: ReactNode }) {
             // Validate required fields for refresh to work
             if (!userData.phone) {
               console.warn('⚠️ Saved user missing phone field, clearing session');
-              sessionStorage.removeItem('betnexa_user');
-              sessionStorage.removeItem('betnexa_session');
-              localStorage.removeItem('betnexa_user');
-              localStorage.removeItem('betnexa_session');
+              sessionStorage.removeItem('thunderbet_user');
+              sessionStorage.removeItem('thunderbet_session');
+              localStorage.removeItem('thunderbet_user');
+              localStorage.removeItem('thunderbet_session');
               setIsAuthReady(true);
               return;
             }
@@ -129,10 +129,10 @@ export function UserProvider({ children }: { children: ReactNode }) {
             }
           } catch (parseError) {
             console.error('❌ Error parsing saved session:', parseError);
-            sessionStorage.removeItem('betnexa_user');
-            sessionStorage.removeItem('betnexa_session');
-            localStorage.removeItem('betnexa_user');
-            localStorage.removeItem('betnexa_session');
+            sessionStorage.removeItem('thunderbet_user');
+            sessionStorage.removeItem('thunderbet_session');
+            localStorage.removeItem('thunderbet_user');
+            localStorage.removeItem('thunderbet_session');
             setIsAuthReady(true);
           }
         } else {
@@ -154,7 +154,7 @@ export function UserProvider({ children }: { children: ReactNode }) {
 
     const checkBanStatus = async () => {
       try {
-        const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+        const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
         const res = await fetch(`${apiUrl}/api/auth/ban-check?phone=${encodeURIComponent(user.phone)}`);
         const data = await res.json();
         if (data.banned) {
@@ -163,15 +163,15 @@ export function UserProvider({ children }: { children: ReactNode }) {
             username: user.username || user.name,
             phone: user.phone,
             email: user.email,
-            betnexaId: user.betnexaId,
+            thunderbetId: user.thunderbetId,
           }));
           setUser(null);
           setSessionId(null);
           setIsLoggedIn(false);
-          sessionStorage.removeItem('betnexa_user');
-          sessionStorage.removeItem('betnexa_session');
-          localStorage.removeItem('betnexa_user');
-          localStorage.removeItem('betnexa_session');
+          sessionStorage.removeItem('thunderbet_user');
+          sessionStorage.removeItem('thunderbet_session');
+          localStorage.removeItem('thunderbet_user');
+          localStorage.removeItem('thunderbet_session');
           window.location.href = `/login?banned=1&info=${bannedInfo}`;
         }
       } catch (e) {
@@ -203,10 +203,10 @@ export function UserProvider({ children }: { children: ReactNode }) {
         setIsLoggedIn(true);
         
         // Persist to both sessionStorage (per-tab isolation) and localStorage (for multi-device persistence)
-        sessionStorage.setItem('betnexa_user', JSON.stringify(userData));
-        sessionStorage.setItem('betnexa_session', JSON.stringify(session));
-        localStorage.setItem('betnexa_user', JSON.stringify(userData));
-        localStorage.setItem('betnexa_session', JSON.stringify(session));
+        sessionStorage.setItem('thunderbet_user', JSON.stringify(userData));
+        sessionStorage.setItem('thunderbet_session', JSON.stringify(session));
+        localStorage.setItem('thunderbet_user', JSON.stringify(userData));
+        localStorage.setItem('thunderbet_session', JSON.stringify(session));
         
         console.log(`✅ Login successful on device: ${session.deviceName}`);
         console.log(`✅ Balance stored in localStorage: KSH ${userData.accountBalance}`);
@@ -233,10 +233,10 @@ export function UserProvider({ children }: { children: ReactNode }) {
       setSessionId(null);
       setIsLoggedIn(false);
       // Clear from both sessionStorage (per-tab) and localStorage (persistent)
-      sessionStorage.removeItem('betnexa_user');
-      sessionStorage.removeItem('betnexa_session');
-      localStorage.removeItem('betnexa_user');
-      localStorage.removeItem('betnexa_session');
+      sessionStorage.removeItem('thunderbet_user');
+      sessionStorage.removeItem('thunderbet_session');
+      localStorage.removeItem('thunderbet_user');
+      localStorage.removeItem('thunderbet_session');
       console.log('✅ User logged out successfully');
     }
   };
@@ -246,8 +246,8 @@ export function UserProvider({ children }: { children: ReactNode }) {
       const updatedUser = { ...user, ...userData };
       setUser(updatedUser);
       // Persist to both sessionStorage and localStorage
-      sessionStorage.setItem('betnexa_user', JSON.stringify(updatedUser));
-      localStorage.setItem('betnexa_user', JSON.stringify(updatedUser));
+      sessionStorage.setItem('thunderbet_user', JSON.stringify(updatedUser));
+      localStorage.setItem('thunderbet_user', JSON.stringify(updatedUser));
     }
   };
 
@@ -255,7 +255,7 @@ export function UserProvider({ children }: { children: ReactNode }) {
   const loginWithSupabase = async (phone: string, password: string): Promise<UserProfile | null> => {
     try {
       console.log(`\n🔐 [loginWithSupabase] Attempting login for: ${phone}`);
-      const response = await fetch(`${import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke'}/api/auth/login`, {
+      const response = await fetch(`${import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app'}/api/auth/login`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -294,7 +294,7 @@ export function UserProvider({ children }: { children: ReactNode }) {
   const signupWithSupabase = async (userData: SignupInput): Promise<UserProfile> => {
     let response: Response;
     try {
-      response = await fetch(`${import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke'}/api/auth/signup`, {
+      response = await fetch(`${import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app'}/api/auth/signup`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -328,17 +328,17 @@ export function UserProvider({ children }: { children: ReactNode }) {
     }
     
     // Verify phone in current user state matches localStorage (detect cross-contamination)
-    const storedUser = sessionStorage.getItem('betnexa_user') || localStorage.getItem('betnexa_user');
+    const storedUser = sessionStorage.getItem('thunderbet_user') || localStorage.getItem('thunderbet_user');
     if (storedUser) {
       try {
         const storedData = JSON.parse(storedUser);
         if (storedData.phone !== user.phone) {
           console.error(`❌ CRITICAL: Phone mismatch detected! User phone (${user.phone}) != Stored phone (${storedData.phone})`);
           console.error('  This indicates multi-login cross-contamination. Clearing corrupted session.');
-          sessionStorage.removeItem('betnexa_user');
-          sessionStorage.removeItem('betnexa_session');
-          localStorage.removeItem('betnexa_user');
-          localStorage.removeItem('betnexa_session');
+          sessionStorage.removeItem('thunderbet_user');
+          sessionStorage.removeItem('thunderbet_session');
+          localStorage.removeItem('thunderbet_user');
+          localStorage.removeItem('thunderbet_session');
           setIsLoggedIn(false);
           return false;
         }
@@ -349,7 +349,7 @@ export function UserProvider({ children }: { children: ReactNode }) {
     
     try {
       console.log(`🔄 Starting refresh for phone: ${user.phone}`);
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const profileUrl = `${apiUrl}/api/auth/profile/${encodeURIComponent(user.phone)}`;
       console.log(`   URL: ${profileUrl}`);
 

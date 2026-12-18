@@ -6,11 +6,11 @@ const path = require('path');
 // Environment variables to add
 // NOTE: secret values must be supplied via environment variables at runtime, not hardcoded here.
 const envVars = {
-  SUPABASE_URL: "https://eaqogmybihiqzivuwyav.supabase.co",
+  SUPABASE_URL: "https://tbwizuylvjsckudxcfwd.supabase.co",
   SUPABASE_SERVICE_KEY: process.env.SUPABASE_SERVICE_KEY || "",
   SUPABASE_ANON_KEY: process.env.SUPABASE_ANON_KEY || "",
-  VITE_API_URL: "https://www.betnexabackend.co.ke",
-  SERVER_PUBLIC_URL: "https://www.betnexabackend.co.ke",
+  VITE_API_URL: "https://www.thunderbetbackend.co.ke",
+  SERVER_PUBLIC_URL: "https://www.thunderbetbackend.co.ke",
   TEXTSMS_API_KEY: process.env.TEXTSMS_API_KEY || "",
   TEXTSMS_PARTNER_ID: "15957",
   TEXTSMS_SHORTCODE: "TextSMS",
@@ -32,8 +32,8 @@ console.log('âœ… Created .env file');
 const backendEnvVars = {
   PORT: "5000",
   NODE_ENV: "production",
-  CALLBACK_URL: "https://www.betnexabackend.co.ke/api/callbacks",
-  SUPABASE_URL: "https://eaqogmybihiqzivuwyav.supabase.co",
+  CALLBACK_URL: "https://www.thunderbetbackend.co.ke/api/callbacks",
+  SUPABASE_URL: "https://tbwizuylvjsckudxcfwd.supabase.co",
   SUPABASE_ANON_KEY: process.env.SUPABASE_ANON_KEY || "",
   SUPABASE_SERVICE_KEY: process.env.SUPABASE_SERVICE_KEY || "",
   DARAJA_TEST_CONSUMER_KEY: process.env.DARAJA_TEST_CONSUMER_KEY || "",
@@ -42,7 +42,7 @@ const backendEnvVars = {
   DARAJA_TEST_PASSKEY: process.env.DARAJA_TEST_PASSKEY || "",
   DARAJA_TEST_SHORT_CODE: "4320291",
   DARAJA_TEST_TRANSACTION_TYPE: "CustomerPayBillOnline",
-  DARAJA_TEST_CALLBACK_BASE_URL: "https://www.betnexabackend.co.ke",
+  DARAJA_TEST_CALLBACK_BASE_URL: "https://www.thunderbetbackend.co.ke",
   TEXTSMS_API_KEY: process.env.TEXTSMS_API_KEY || "",
   TEXTSMS_PARTNER_ID: "15957",
   TEXTSMS_SHORTCODE: "TextSMS",

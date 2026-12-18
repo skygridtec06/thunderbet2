@@ -1,9 +1,9 @@
-# ✅ BETNEXA Final Setup & Testing Checklist
+# ✅ THUNDERBET Final Setup & Testing Checklist
 
 ## 🔗 Your Deployment URLs
-- **Frontend:** https://betnexa.vercel.app
-- **Backend:** https://betnexa-globalback.vercel.app
-- **Admin:** https://betnexa.vercel.app/muleiadmin
+- **Frontend:** https://thunderbet.vercel.app
+- **Backend:** https://thunderbet-globalback.vercel.app
+- **Admin:** https://thunderbet.vercel.app/muleiadmin
 
 ---
 
@@ -13,15 +13,15 @@
 
 **[ ] Frontend Environment Variables**
 
-Go to: https://vercel.com/dashboard/betnexa/settings/environment-variables
+Go to: https://vercel.com/dashboard/thunderbet/settings/environment-variables
 
 Click "Add" and enter these 3 variables:
 
 | Variable | Value |
 |----------|-------|
-| `VITE_SUPABASE_URL` | `https://eaqogmybihiqzivuwyav.supabase.co` |
+| `VITE_SUPABASE_URL` | `https://tbwizuylvjsckudxcfwd.supabase.co` |
 | `VITE_SUPABASE_ANON_KEY` | `<your-anon-key>` |
-| `VITE_API_URL` | `https://betnexa-globalback.vercel.app` |
+| `VITE_API_URL` | `https://thunderbet-globalback.vercel.app` |
 
 **[ ] Backend Environment Variables**
 
@@ -31,7 +31,7 @@ Click "Add" and enter these 7 variables:
 
 | Variable | Value |
 |----------|-------|
-| `SUPABASE_URL` | `https://eaqogmybihiqzivuwyav.supabase.co` |
+| `SUPABASE_URL` | `https://tbwizuylvjsckudxcfwd.supabase.co` |
 | `SUPABASE_SERVICE_KEY` | `<your-service-key>` |
 | `SUPABASE_ANON_KEY` | `<your-anon-key>` |
 | `PAYHERO_API_KEY` | `<your-payhero-api-key>` |
@@ -44,7 +44,7 @@ Click "Add" and enter these 7 variables:
 ### Phase 2: Redeploy Both Projects (5 minutes)
 
 **[ ] Redeploy Frontend**
-1. Go to: https://vercel.com/dashboard/betnexa/deployments
+1. Go to: https://vercel.com/dashboard/thunderbet/deployments
 2. Click on the latest deployment
 3. Click "Redeploy" button
 4. Wait for green checkmark ✓
@@ -69,13 +69,13 @@ Expected: {"status":"Server is running"...}
 ### Frontend Loading
 **[ ] Test Frontend Loads**
 ```
-URL: https://betnexa.vercel.app
+URL: https://thunderbet.vercel.app
 Expected: See login page with betting app interface
 ```
 
 ### User Registration
 **[ ] Create Test Account**
-1. Go to https://betnexa.vercel.app
+1. Go to https://thunderbet.vercel.app
 2. Click "Sign Up"
 3. Enter:
    - Phone: 254712345678
@@ -85,7 +85,7 @@ Expected: See login page with betting app interface
 
 ### User Login
 **[ ] Test Login Works**
-1. Go to https://betnexa.vercel.app/login
+1. Go to https://thunderbet.vercel.app/login
 2. Enter:
    - Phone: 254712345678
    - Password: test1234
@@ -105,7 +105,7 @@ Expected: See login page with betting app interface
 ### Make Test User Admin
 **[ ] Promote User to Admin**
 1. Go to: https://app.supabase.com
-2. Select project: eaqogmybihiqzivuwyav
+2. Select project: tbwizuylvjsckudxcfwd
 3. Click "Table Editor"
 4. Open "users" table
 5. Find your test user (254712345678)
@@ -117,7 +117,7 @@ Expected: See login page with betting app interface
 
 ### Access Admin Portal
 **[ ] Test Admin Portal**
-1. Go to https://betnexa.vercel.app/muleiadmin
+1. Go to https://thunderbet.vercel.app/muleiadmin
 2. Expected: See admin dashboard with tabs
 3. Should see:
    - Games tab
@@ -180,12 +180,12 @@ Expected: See login page with betting app interface
 ## 📊 Monitoring Setup
 
 **[ ] Enable Vercel Monitoring**
-- [ ] Check frontend analytics: https://vercel.com/dashboard/betnexa/analytics
+- [ ] Check frontend analytics: https://vercel.com/dashboard/thunderbet/analytics
 - [ ] Check backend logs: https://vercel.com/dashboard/server-chi-orcin/logs
 - [ ] Setup alerts (optional)
 
 **[ ] Enable Supabase Monitoring**
-- [ ] Check database logs: https://app.supabase.com/project/eaqogmybihiqzivuwyav/logs
+- [ ] Check database logs: https://app.supabase.com/project/tbwizuylvjsckudxcfwd/logs
 - [ ] Review database activity
 - [ ] Monitor API usage
 
@@ -217,7 +217,7 @@ Expected: See login page with betting app interface
 
 ## ✅ Your System is Ready When:
 
-1. ✓ Frontend app loads at betnexa.vercel.app
+1. ✓ Frontend app loads at thunderbet.vercel.app
 2. ✓ Backend responds at /api/health
 3. ✓ Users can register and login
 4. ✓ Multi-device login works
@@ -244,4 +244,4 @@ Expected: See login page with betting app interface
 
 **Status: 🟢 All Systems Ready for Deployment**
 
-Your BETNEXA platform is fully configured and ready to serve customers! 🎉
+Your THUNDERBET platform is fully configured and ready to serve customers! 🎉

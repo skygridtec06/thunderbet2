@@ -22,7 +22,7 @@ const TEST_MIN_DEPOSIT_AMOUNT = DEFAULT_MIN_DEPOSIT_AMOUNT;
 const DISPLAY_MIN_DEPOSIT_AMOUNT = 500;
 const TEST_ACTIVATION_FEE = 1000;
 
-function OfflineDepositSection({ betnexaId }: { betnexaId: string }) {
+function OfflineDepositSection({ thunderbetId }: { thunderbetId: string }) {
   const [expanded, setExpanded] = useState(false);
   const [copiedField, setCopiedField] = useState<string | null>(null);
 
@@ -55,9 +55,9 @@ function OfflineDepositSection({ betnexaId }: { betnexaId: string }) {
             </button>
           </p>
           <p className="flex items-center gap-2 flex-wrap">
-            3. Account Number: <span className="font-bold font-mono text-primary tracking-wider">{betnexaId}</span>
+            3. Account Number: <span className="font-bold font-mono text-primary tracking-wider">{thunderbetId}</span>
             <button
-              onClick={() => handleCopy(betnexaId, 'account')}
+              onClick={() => handleCopy(thunderbetId, 'account')}
               className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-primary transition-colors"
             >
               <Copy className="h-3 w-3" />
@@ -214,7 +214,7 @@ export default function Finance() {
     if (!user?.phone) return null;
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       const response = await fetch(`${apiUrl}/api/auth/profile/${encodeURIComponent(user.phone)}`);
       const data = await response.json();
 
@@ -267,7 +267,7 @@ export default function Finance() {
     setPaymentStatus("initiating");
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
       if (!user?.id) {
         throw new Error("Unable to identify the current user. Please refresh and try again.");
       }
@@ -449,7 +449,7 @@ export default function Finance() {
         }
 
         setStatusMessage("🔄 Sending STK push via M-Pesa...");
-        const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+        const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
         const response = await fetch(`${apiUrl}/api/payments/daraja/initiate`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -584,7 +584,7 @@ export default function Finance() {
 
       const withdrawalKey = `WTH-${Date.now()}-${user.id}`;
       try {
-        const apiUrl = import.meta.env.VITE_API_URL || 'https://www.betnexabackend.co.ke';
+        const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbet-globalback.vercel.app';
         const response = await fetch(`${apiUrl}/api/admin/transactions/withdrawal`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -685,10 +685,10 @@ export default function Finance() {
         {/* Deposit/Withdrawal Tabs */}
         <Tabs value={activeTab} onValueChange={setActiveTab} className="mb-8">
           <TabsList className="grid w-full grid-cols-2">
-            <TabsTrigger value="deposit">
+            <TabsTrigger value="deposit" className="data-[state=active]:bg-green-600 data-[state=active]:text-white">
               <ArrowDown className="mr-2 h-4 w-4" /> Deposit
             </TabsTrigger>
-            <TabsTrigger value="withdrawal">
+            <TabsTrigger value="withdrawal" className="data-[state=active]:bg-red-600 data-[state=active]:text-white">
               <ArrowUp className="mr-2 h-4 w-4" /> Withdrawal
             </TabsTrigger>
           </TabsList>
@@ -700,8 +700,8 @@ export default function Finance() {
               </h3>
 
               {/* Offline Deposit Instructions */}
-              {user?.betnexaId && (
-                <OfflineDepositSection betnexaId={user.betnexaId} />
+              {user?.thunderbetId && (
+                <OfflineDepositSection thunderbetId={user.thunderbetId} />
               )}
 
               <div className="space-y-4">
@@ -768,8 +768,8 @@ export default function Finance() {
                 </div>
 
                 <Button
-                  variant="hero"
-                  className="w-full"
+                  variant="default"
+                  className="w-full bg-green-600 hover:bg-green-700 text-white"
                   onClick={handleTransaction}
                   disabled={isProcessing || !amount}
                 >
@@ -884,7 +884,7 @@ export default function Finance() {
                 </div>
 
                 <Button
-                  variant="hero"
+                  variant="destructive"
                   className="w-full"
                   onClick={handleTransaction}
                   disabled={isProcessing || !amount}

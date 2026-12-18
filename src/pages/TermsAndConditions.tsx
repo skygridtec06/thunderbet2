@@ -12,8 +12,8 @@ const TermsAndConditions = () => {
   const handleDownloadPDF = () => {
     try {
       const link = document.createElement("a");
-      link.href = "/betnexa-terms.pdf";
-      link.download = "betnexa-terms.pdf";
+      link.href = "/thunderbet-terms.html";
+      link.download = "thunderbet-terms.html";
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
@@ -53,7 +53,7 @@ const TermsAndConditions = () => {
           <div className="bg-secondary border-b border-border p-4 flex items-center justify-between">
             <div className="flex items-center gap-2">
               <FileText className="h-5 w-5 text-primary" />
-              <span className="font-medium">betnexa-terms.pdf</span>
+              <span className="font-medium">thunderbet-terms.html</span>
             </div>
             <Button
               variant="outline"
@@ -62,13 +62,13 @@ const TermsAndConditions = () => {
               className="gap-2"
             >
               <Download className="h-4 w-4" />
-              Download PDF
+              Download Terms
             </Button>
           </div>
 
-          {/* PDF Embed */}
+          {/* Terms Embed */}
           <iframe
-            src="/betnexa-terms.pdf"
+            src="/thunderbet-terms.html"
             className="w-full h-[800px] bg-background"
             title="Terms and Conditions"
           />
@@ -77,7 +77,7 @@ const TermsAndConditions = () => {
         {/* Fallback Message */}
         <div className="rounded-lg border border-border bg-secondary/50 px-4 py-3 text-center">
           <p className="text-sm text-muted-foreground mb-2">
-            If the PDF viewer doesn't work, you can download and view the PDF directly.
+            If the terms viewer doesn't work, you can download and view the terms directly.
           </p>
           <Button
             onClick={handleDownloadPDF}

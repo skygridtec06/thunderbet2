@@ -7,7 +7,7 @@
 
 import { createClient } from '@supabase/supabase-js';
 
-const supabaseUrl = process.env.SUPABASE_URL || 'https://eaqogmybihiqzivuwyav.supabase.co';
+const supabaseUrl = process.env.SUPABASE_URL || 'https://tbwizuylvjsckudxcfwd.supabase.co';
 const supabaseKey = process.env.SUPABASE_SERVICE_KEY;
 if (!supabaseKey) throw new Error('SUPABASE_SERVICE_KEY env var is required');
 
@@ -24,7 +24,7 @@ async function addAdmins() {
       .upsert([
         {
           phone_number: '0714945142',
-          email: 'muleiadmin@betnexa.com',
+          email: 'muleiadmin@thunderbet.com',
           username: 'muleiadmin',
           password: '4306',
           is_admin: true,
@@ -53,7 +53,7 @@ async function addAdmins() {
       .upsert([
         {
           phone_number: '0714945143',
-          email: 'muleiadmin2@betnexa.com',
+          email: 'muleiadmin2@thunderbet.com',
           username: 'muleiadmin2',
           password: '4307',
           is_admin: true,

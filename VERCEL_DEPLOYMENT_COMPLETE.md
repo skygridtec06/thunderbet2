@@ -1,11 +1,11 @@
-# 🔗 BETNEXA - Vercel Deployment Complete
+# 🔗 THUNDERBET - Vercel Deployment Complete
 
 ## 📌 Your Deployed URLs
 
 ```
-Frontend:  https://betnexa.vercel.app
-Backend:   https://betnexa-globalback.vercel.app
-Health:    https://betnexa-globalback.vercel.app/api/health
+Frontend:  https://thunderbet.vercel.app
+Backend:   https://thunderbet-globalback.vercel.app
+Health:    https://thunderbet-globalback.vercel.app/api/health
 ```
 
 ---
@@ -13,13 +13,13 @@ Health:    https://betnexa-globalback.vercel.app/api/health
 ## 🔧 Configure Environment Variables
 
 ### Step 1: Frontend Environment Variables
-**URL:** https://vercel.com/dashboard/betnexa/settings/environment-variables
+**URL:** https://vercel.com/dashboard/thunderbet/settings/environment-variables
 
 Add these 3 variables:
 
 ```
 VITE_SUPABASE_URL
-https://eaqogmybihiqzivuwyav.supabase.co
+https://tbwizuylvjsckudxcfwd.supabase.co
 
 VITE_SUPABASE_ANON_KEY
 <your-anon-key>
@@ -35,13 +35,13 @@ Add these 7 variables:
 
 ```
 SUPABASE_URL
-https://eaqogmybihiqzivuwyav.supabase.co
+https://tbwizuylvjsckudxcfwd.supabase.co
 
 SUPABASE_SERVICE_KEY
 <your-service-key>
 
 SUPABASE_ANON_KEY
-sb_publishable_Lc8dQIzND4_qyIbN2EuQrQ_0Ma0OINQ
+sb_publishable_0fZX79f60ICu49RsHlNFUw_QMa1M_r4
 
 PAYHERO_API_KEY
 <your-payhero-api-key>
@@ -61,7 +61,7 @@ production
 ## ✅ After Adding Environment Variables
 
 1. **Frontend Redeployment:**
-   - Go to: https://vercel.com/dashboard/betnexa/deployments
+   - Go to: https://vercel.com/dashboard/thunderbet/deployments
    - Click on latest deployment
    - Click "Redeploy" button
    - Wait for deployment to complete ✓
@@ -79,7 +79,7 @@ production
 ### Frontend Loading Test
 Open in browser:
 ```
-https://betnexa.vercel.app
+https://thunderbet.vercel.app
 ```
 Should see the betting application interface
 
@@ -97,7 +97,7 @@ Should return:
 ```
 
 ### Test User Registration
-1. Go to https://betnexa.vercel.app
+1. Go to https://thunderbet.vercel.app
 2. Click "Sign Up"
 3. Create account with:
    - Phone: 254712345678
@@ -105,7 +105,7 @@ Should return:
 4. You should see: "Account created successfully"
 
 ### Test Login
-1. Go to https://betnexa.vercel.app/login
+1. Go to https://thunderbet.vercel.app/login
 2. Enter phone: 254712345678
 3. Enter password: test1234
 4. Should redirect to dashboard
@@ -113,14 +113,14 @@ Should return:
 ### Test Admin Portal
 1. Make your user admin in Supabase:
    - Go to: https://app.supabase.com
-   - Project: eaqogmybihiqzivuwyav
+   - Project: tbwizuylvjsckudxcfwd
    - Table Editor → users
    - Find your user and set:
      - is_admin = true ✓
      - role = 'admin' ✓
 
-2. Login to: https://betnexa.vercel.app
-3. Go to: https://betnexa.vercel.app/muleiadmin
+2. Login to: https://thunderbet.vercel.app
+3. Go to: https://thunderbet.vercel.app/muleiadmin
 4. Should see admin dashboard with tabs
 
 ---
@@ -140,13 +140,13 @@ Both Frontend and Backend will **auto-deploy** to Vercel without any manual acti
 ## 📊 Monitoring Your Deployment
 
 ### Frontend Analytics
-https://vercel.com/dashboard/betnexa/analytics
+https://vercel.com/dashboard/thunderbet/analytics
 
 ### Backend Logs
 https://vercel.com/dashboard/server-chi-orcin/logs
 
 ### Deployments History
-- Frontend: https://vercel.com/dashboard/betnexa/deployments
+- Frontend: https://vercel.com/dashboard/thunderbet/deployments
 - Backend: https://vercel.com/dashboard/server-chi-orcin/deployments
 
 ---
@@ -166,11 +166,11 @@ https://vercel.com/dashboard/server-chi-orcin/logs
 
 | Service | URL | Status |
 |---------|-----|--------|
-| Frontend | https://betnexa.vercel.app | ✓ Deployed |
+| Frontend | https://thunderbet.vercel.app | ✓ Deployed |
 | Backend | https://server-chi-orcin.vercel.app | ✓ Deployed |
-| Database | Supabase (eaqogmybihiqzivuwyav) | ✓ Connected |
+| Database | Supabase (tbwizuylvjsckudxcfwd) | ✓ Connected |
 | Payments | PayHero | ✓ Configured |
-| Repository | github.com/betnex01-netizen/betnexa2 | ✓ Connected |
+| Repository | github.com/betnex01-netizen/thunderbet2 | ✓ Connected |
 
 ---
 
@@ -198,7 +198,7 @@ https://vercel.com/dashboard/server-chi-orcin/logs
 6. ✅ Create test games and bets
 7. ✅ Monitor logs in Vercel dashboard
 
-Your BETNEXA platform is now live! 🎉
+Your THUNDERBET platform is now live! 🎉
 
 ---
 
@@ -206,7 +206,7 @@ Your BETNEXA platform is now live! 🎉
 
 **Issues?**
 - Check Vercel Logs: https://vercel.com/dashboard/server-chi-orcin/logs
-- Check GitHub Issues: https://github.com/betnex01-netizen/betnexa2/issues
-- Review Supabase Logs: https://app.supabase.com/project/eaqogmybihiqzivuwyav/logs
+- Check GitHub Issues: https://github.com/betnex01-netizen/thunderbet2/issues
+- Review Supabase Logs: https://app.supabase.com/project/tbwizuylvjsckudxcfwd/logs
 
 Happy betting! 🎯

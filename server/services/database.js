@@ -10,7 +10,7 @@ if (!process.env.SUPABASE_URL && !process.env.SUPABASE_SERVICE_KEY && !process.e
   require('dotenv').config({ path: path.resolve(__dirname, '..', '.env') });
 }
 
-const supabaseUrl = process.env.SUPABASE_URL || 'https://eaqogmybihiqzivuwyav.supabase.co';
+const supabaseUrl = process.env.SUPABASE_URL || 'https://tbwizuylvjsckudxcfwd.supabase.co';
 const rawServiceKey = process.env.SUPABASE_SERVICE_KEY;
 const supabaseAnonKey = process.env.SUPABASE_ANON_KEY;
 

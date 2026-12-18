@@ -42,7 +42,7 @@ function testRawHttpsConnection() {
     const testPayload = {
       apikey: apiKey,
       partnerID: String(partnerId),
-      message: '🧪 BETNEXA SMS Test - Connection Check',
+      message: '🧪 THUNDERBET SMS Test - Connection Check',
       shortcode: shortcode || 'TextSMS',
       mobile: '254740176944',
     };
@@ -119,7 +119,7 @@ async function testSmsService() {
 
     // Test 1: Send test message
     console.log(`\n🧪 Sub-test 3A: Direct sendSms call`);
-    const result1 = await sendSms('0740176944', '🧪 BETNEXA SMS Direct Test - Check if received');
+    const result1 = await sendSms('0740176944', '🧪 THUNDERBET SMS Direct Test - Check if received');
     console.log(`   Result: ${result1 ? '✅ SUCCESS' : '❌ FAILED'}`);
 
     // Wait 2 seconds

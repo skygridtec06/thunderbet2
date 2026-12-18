@@ -1,4 +1,4 @@
--- BETNEXA - Comprehensive Supabase Database Schema (Fresh Start)
+-- THUNDERBET - Comprehensive Supabase Database Schema (Fresh Start)
 -- This schema handles all user data, bets, games, transactions, and admin operations
 -- All changes via admin panel sync to database and reflect on user side in real-time
 

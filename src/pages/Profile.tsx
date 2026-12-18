@@ -17,7 +17,6 @@ import {
   Edit2,
   CheckCircle,
   Wallet,
-  Download,
   Copy,
   Hash,
   FileText,
@@ -32,38 +31,10 @@ export default function Profile() {
   const { balance } = useBets();
   const [isEditing, setIsEditing] = useState(false);
   const [editData, setEditData] = useState(user);
-  const [isDownloading, setIsDownloading] = useState(false);
-  const [downloadNotification, setDownloadNotification] = useState(false);
 
   const handleSave = () => {
     updateUser(editData);
     setIsEditing(false);
-  };
-
-  const handleDownloadAPK = async () => {
-    try {
-      setIsDownloading(true);
-      setDownloadNotification(true);
-
-      // Create a temporary link to download the APK
-      const link = document.createElement("a");
-      link.href = "/betnexa.apk";
-      link.download = "betnexa.apk";
-      document.body.appendChild(link);
-      link.click();
-      document.body.removeChild(link);
-
-      // Hide notification after the download starts
-      setTimeout(() => {
-        setDownloadNotification(false);
-      }, 3000);
-
-      setIsDownloading(false);
-    } catch (error) {
-      console.error("Error downloading APK:", error);
-      setIsDownloading(false);
-      alert("Error downloading APK. Please try again.");
-    }
   };
 
   const stats = [
@@ -125,17 +96,17 @@ export default function Profile() {
           </div>
         </Card>
 
-        {/* BETNEXA Account Number Card */}
-        {user?.betnexaId && (
+        {/* THUNDERBET Account Number Card */}
+        {user?.thunderbetId && (
           <Card className="mb-8 border-primary/30 bg-card p-6 neon-border">
             <div className="flex items-center justify-between">
               <div>
                 <div className="flex items-center gap-2 mb-2">
                   <Hash className="h-5 w-5 text-primary" />
-                  <p className="text-sm font-medium text-muted-foreground">Your BETNEXA Account Number</p>
+                  <p className="text-sm font-medium text-muted-foreground">Your THUNDERBET Account Number</p>
                 </div>
                 <p className="text-3xl font-bold font-mono tracking-widest text-primary">
-                  {user.betnexaId}
+                  {user.thunderbetId}
                 </p>
                 <p className="mt-2 text-xs text-muted-foreground">
                   Use this as your Account Number when depositing via M-Pesa Paybill <span className="font-bold text-foreground">4320291</span>
@@ -146,7 +117,7 @@ export default function Profile() {
                 size="sm"
                 className="border-primary/30 text-primary"
                 onClick={() => {
-                  navigator.clipboard.writeText(user.betnexaId || '');
+                  navigator.clipboard.writeText(user.thunderbetId || '');
                   alert('Account number copied!');
                 }}
               >
@@ -262,17 +233,8 @@ export default function Profile() {
           </TabsContent>
         </Tabs>
 
-        {/* Logout and Download Button */}
+        {/* Account Actions */}
         <div className="mt-8 space-y-3">
-          <Button
-            variant="outline"
-            className="w-full text-primary border-primary hover:bg-primary/10"
-            onClick={handleDownloadAPK}
-            disabled={isDownloading}
-          >
-            <Download className="mr-2 h-4 w-4" />
-            {isDownloading ? "Downloading APK..." : "Download Mobile App (APK)"}
-          </Button>
           <Button
             variant="outline"
             className="w-full text-primary border-primary hover:bg-primary/10"
@@ -289,13 +251,6 @@ export default function Profile() {
           </Button>
         </div>
 
-        {/* Download Notification Toast */}
-        {downloadNotification && (
-          <div className="fixed bottom-24 left-4 right-4 bg-primary text-primary-foreground rounded-lg px-4 py-3 shadow-lg flex items-center gap-2 z-50 animate-fade-up">
-            <Download className="h-4 w-4 animate-pulse" />
-            <span className="text-sm font-medium">Download in progress... Please wait</span>
-          </div>
-        )}
       </div>
 
       <Footer />

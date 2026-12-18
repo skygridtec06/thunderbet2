@@ -125,12 +125,12 @@ LOGIN REQUEST
 ## 🧪 Testing Multi-Device Login
 
 1. **Device 1 (Laptop):**
-   - Open https://betnexa.vercel.app
+   - Open https://thunderbet.vercel.app
    - Login with user phone + password
-   - Check localStorage for `betnexa_session` token
+   - Check localStorage for `thunderbet_session` token
 
 2. **Device 2 (Phone/Tablet):**
-   - Open https://betnexa.vercel.app
+   - Open https://thunderbet.vercel.app
    - Login with SAME user phone + password
    - Check database - should have 2 entries in sessions table
    - Both devices stay logged in
@@ -163,7 +163,7 @@ LOGIN REQUEST
 
 Ensure these variables are set in Vercel:
 
-### Frontend (betnexa)
+### Frontend (thunderbet)
 - ✅ VITE_SUPABASE_URL
 - ✅ VITE_SUPABASE_ANON_KEY  
 - ✅ VITE_API_URL

@@ -1,4 +1,4 @@
--- Insert Admin User into BETNEXA
+-- Insert Admin User into THUNDERBET
 -- Run this in Supabase SQL Editor
 
 INSERT INTO users (
@@ -19,7 +19,7 @@ INSERT INTO users (
   'admin',
   '0714945142',
   '4306',
-  'admin@betnexa.com',
+  'admin@thunderbet.com',
   0.00,
   0,
   0.00,

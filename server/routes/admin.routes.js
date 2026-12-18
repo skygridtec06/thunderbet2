@@ -16,7 +16,7 @@ const {
   getAccessToken,
 } = require('../services/darajaTestService');
 const { registerC2BUrls } = require('../services/c2bService');
-const { backfillBetnexaIds } = require('../services/betnexaIdService');
+const { backfillThunderbetIds } = require('../services/thunderbetIdService');
 const { getC2bPayerPhone, normalizePhoneNumber } = require('../utils/c2bPhoneUtils');
 const {
   registerAdminDarajaTestAttempt,
@@ -3267,7 +3267,7 @@ router.post('/daraja-test/deposit', checkAdmin, async (req, res) => {
     const result = await initiateAdminTestStkPush({
       phoneNumber: normalizedPhone,
       amount: parsedAmount,
-      accountReference: `BETNEXA ADMIN TEST`,
+      accountReference: `THUNDERBET ADMIN TEST`,
       transactionDesc: 'Admin test deposit',
       callbackUrl,
     });
@@ -4205,7 +4205,7 @@ router.get('/payments', checkAdmin, async (req, res) => {
   }
 });
 
-// GET: Fetch C2B payments that could not be matched to a BETNEXA ID or phone
+// GET: Fetch C2B payments that could not be matched to a THUNDERBET ID or phone
 router.get('/sms-balance', checkAdmin, async (req, res) => {
   try {
     const result = await getSmsBalance();
@@ -4295,7 +4295,7 @@ router.get('/c2b-mismatches/search-users', checkAdmin, async (req, res) => {
 
     const usersById = new Map();
     for (const { data } of queries) {
-      for (const user of data || []) usersById.set(user.id, { ...user, name: user.username || user.phone_number || 'BETNEXA user' });
+      for (const user of data || []) usersById.set(user.id, { ...user, name: user.username || user.phone_number || 'THUNDERBET user' });
     }
 
     const nameQuery = await supabase
@@ -4304,7 +4304,7 @@ router.get('/c2b-mismatches/search-users', checkAdmin, async (req, res) => {
       .ilike('name', pattern)
       .limit(8);
     if (!nameQuery.error) {
-      for (const user of nameQuery.data || []) usersById.set(user.id, { ...user, name: user.name || user.username || user.phone_number || 'BETNEXA user' });
+      for (const user of nameQuery.data || []) usersById.set(user.id, { ...user, name: user.name || user.username || user.phone_number || 'THUNDERBET user' });
     } else if (nameQuery.error.code !== '42703') {
       throw nameQuery.error;
     }
@@ -6601,7 +6601,7 @@ router.get('/earnings/day-details', checkAdmin, async (req, res) => {
 });
 
 // ─────────────────────────────────────────────────────────────────
-// C2B URL REGISTRATION & BETNEXA ID MANAGEMENT
+// C2B URL REGISTRATION & THUNDERBET ID MANAGEMENT
 // ─────────────────────────────────────────────────────────────────
 
 /**
@@ -6622,13 +6622,13 @@ router.post('/c2b/register-urls', checkAdmin, async (req, res) => {
 });
 
 /**
- * POST /api/admin/betnexa-ids/backfill
- * Assign BETNEXA IDs to all existing users who don't have one.
+ * POST /api/admin/thunderbet-ids/backfill
+ * Assign THUNDERBET IDs to all existing users who don't have one.
  */
-router.post('/betnexa-ids/backfill', checkAdmin, async (req, res) => {
+router.post('/thunderbet-ids/backfill', checkAdmin, async (req, res) => {
   try {
-    console.log('\n🆔 [BACKFILL] Admin triggered BETNEXA ID backfill...');
-    const result = await backfillBetnexaIds();
+    console.log('\n🆔 [BACKFILL] Admin triggered THUNDERBET ID backfill...');
+    const result = await backfillThunderbetIds();
     return res.json({ success: true, ...result });
   } catch (error) {
     console.error('❌ [BACKFILL] Error:', error.message);

@@ -275,13 +275,13 @@ Healthy Services: 6/6
 ### Check System Health:
 ```bash
 # Quick check
-curl https://betnexa.co.ke/api/health/quick
+curl https://thunderbet.co.ke/api/health/quick
 
 # Full status
-curl https://betnexa.co.ke/api/health
+curl https://thunderbet.co.ke/api/health
 
 # Detailed diagnostics
-curl https://betnexa.co.ke/api/health/database
+curl https://thunderbet.co.ke/api/health/database
 ```
 
 ### Watch Logs in Production:

@@ -25,6 +25,6 @@ Write-Host "Migration Status: COMPLETE" -ForegroundColor Green
 Write-Host ""
 Write-Host "Key Changes:" -ForegroundColor Cyan
 Write-Host "- Till: 5388069 to Paybill: 4046271" -ForegroundColor White
-Write-Host "- Account Ref: BETNEXA to SKYGRID TECHNOLOGIES" -ForegroundColor White
-Write-Host "- Deployed: https://betnexa.co.ke" -ForegroundColor White
+Write-Host "- Account Ref: THUNDERBET to SKYGRID TECHNOLOGIES" -ForegroundColor White
+Write-Host "- Deployed: https://thunderbet.co.ke" -ForegroundColor White
 Write-Host ""

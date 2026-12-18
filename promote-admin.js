@@ -10,7 +10,7 @@ import dotenv from 'dotenv';
 
 dotenv.config();
 
-const supabaseUrl = process.env.SUPABASE_URL || 'https://eaqogmybihiqzivuwyav.supabase.co';
+const supabaseUrl = process.env.SUPABASE_URL || 'https://tbwizuylvjsckudxcfwd.supabase.co';
 const supabaseKey = process.env.SUPABASE_SERVICE_KEY;
 
 if (!supabaseUrl) {
@@ -68,7 +68,7 @@ async function promoteAdminUser() {
     console.log('\n📌 Login Credentials:');
     console.log('   Phone: 0714945142');
     console.log('   Password: 4306');
-    console.log('\n🔗 Admin Portal: https://betnexa.vercel.app/muleiadmin\n');
+    console.log('\n🔗 Admin Portal: https://thunderbet.vercel.app/muleiadmin\n');
 
   } catch (error) {
     console.error('❌ Error:', error.message);

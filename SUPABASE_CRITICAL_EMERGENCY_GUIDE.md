@@ -110,7 +110,7 @@ STEP 8: Verify Recovery
 After restart, check:
 1. Go to: Database > Status
 2. Should see all services marked "Healthy" (not unhealthy)
-3. Try loading your app: https://betnexa.co.ke
+3. Try loading your app: https://thunderbet.co.ke
 4. Games should load from cache
 5. Users should be able to login
 
@@ -162,8 +162,8 @@ Add connection pooling configuration:
 
 import { createClient } from '@supabase/supabase-js';
 
-const supabaseUrl = import.meta.env.VITE_SUPABASE_URL || 'https://eaqogmybihiqzivuwyav.supabase.co';
-const supabaseKey = import.meta.env.VITE_SUPABASE_ANON_KEY || 'sb_publishable_Lc8dQIzND4_qyIbN2EuQrQ_0Ma0OINQ';
+const supabaseUrl = import.meta.env.VITE_SUPABASE_URL || 'https://tbwizuylvjsckudxcfwd.supabase.co';
+const supabaseKey = import.meta.env.VITE_SUPABASE_ANON_KEY || 'sb_publishable_0fZX79f60ICu49RsHlNFUw_QMa1M_r4';
 
 const supabase = createClient(supabaseUrl, supabaseKey, {
   auth: {
@@ -173,7 +173,7 @@ const supabase = createClient(supabaseUrl, supabaseKey, {
   },
   global: {
     headers: {
-      'X-Client-Info': 'betnexa-web'
+      'X-Client-Info': 'thunderbet-web'
     }
   }
 });
@@ -261,7 +261,7 @@ EMERGENCY CHECKLIST:
 
 ═════════════════════════════════════════════════════════════════════
 Generated: April 22, 2026
-Database: eaqogmybihiqzivuwyav.supabase.co
+Database: tbwizuylvjsckudxcfwd.supabase.co
 Region: eu-west-1 (Ireland)
 PRIORITY: CRITICAL - IMMEDIATE ACTION REQUIRED
 ═════════════════════════════════════════════════════════════════════
