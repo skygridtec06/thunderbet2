@@ -117,7 +117,7 @@ All tests passed. SMS service is fully operational.
 ✅ **GitHub Push**: Successfully pushed to master branch
 ✅ **Vercel Deployment**: 
    - Production: https://thunderbet-5lhrl7vxx-nel-developers.vercel.app
-   - Aliased: https://thunderbet.vercel.app ✨ LIVE
+   - Aliased: https://thunderbet2.vercel.app ✨ LIVE
 
 ---
 

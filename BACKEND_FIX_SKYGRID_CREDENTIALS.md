@@ -13,7 +13,7 @@ You were **absolutely correct**! We were updating the FRONTEND but not the BACKE
 
 | Project | Type | URL | Vercel Project ID | Status |
 |---------|------|-----|-------------------|--------|
-| **thunderbet** | Frontend | https://thunderbet.vercel.app | `prj_kzbO5AAiAwtRB7x65P6mGBLsJxmf` | ✅ Updated |
+| **thunderbet** | Frontend | https://thunderbet2.vercel.app | `prj_kzbO5AAiAwtRB7x65P6mGBLsJxmf` | ✅ Updated |
 | **server** | Backend API | https://thunderbet-backend.vercel.app | `prj_GI4IKJIkAdrNntmBD9khquhVZWzU` | ❌ WAS OLD! |
 
 **The STK Push calls the BACKEND API** (`https://thunderbet-backend.vercel.app`), NOT the frontend!
@@ -49,7 +49,7 @@ Removed all 7 DARAJA variables from backend server project.
 | DARAJA_TEST_SHORT_CODE | `4046271` (SKYGRID Paybill) | 3m ago | ✅ |
 | DARAJA_TEST_PARTY_B | `4046271` | 3m ago | ✅ |
 | DARAJA_TEST_TRANSACTION_TYPE | `CustomerPayBillOnline` | 2m ago | ✅ |
-| DARAJA_TEST_CALLBACK_BASE_URL | `https://thunderbet.vercel.app` | 2m ago | ✅ |
+| DARAJA_TEST_CALLBACK_BASE_URL | `https://thunderbet2.vercel.app` | 2m ago | ✅ |
 
 ### Step 3: Redeployed BACKEND ✅
 
@@ -108,7 +108,7 @@ Credentials: All 7 DARAJA vars FRESH (2-3m old)
 ```
 User Browser
     ↓
-Frontend (thunderbet.vercel.app) - ✅ Had SKYGRID creds
+Frontend (thunderbet2.vercel.app) - ✅ Had SKYGRID creds
     ↓
 Backend API (https://thunderbet-backend.vercel.app) - ❌ HAD OLD METRO-GAIN CREDS
     ↓
@@ -121,7 +121,7 @@ STK Shows: METRO-GAIN HO (because backend had old creds!)
 ```
 User Browser
     ↓
-Frontend (thunderbet.vercel.app) - ✅ SKYGRID
+Frontend (thunderbet2.vercel.app) - ✅ SKYGRID
     ↓
 Backend API (https://thunderbet-backend.vercel.app) - ✅ FRESH SKYGRID (3m old)
     ↓

@@ -79,7 +79,7 @@ async function setupAdmin() {
   console.log('\n📌 Login Credentials:');
   console.log('   Phone: 0714945142');
   console.log('   Password: 4306');
-  console.log('\n🔗 Admin Portal: https://thunderbet.vercel.app/muleiadmin\n');
+  console.log('\n🔗 Admin Portal: https://thunderbet2.vercel.app/muleiadmin\n');
 }
 
 setupAdmin();

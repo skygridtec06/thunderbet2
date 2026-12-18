@@ -26,7 +26,7 @@ The **Add Event** button was failing because `adminPhone` was not being retrieve
 ## Verification Steps
 
 ### Step 1: Refresh Frontend
-1. Go to https://thunderbet.vercel.app
+1. Go to https://thunderbet2.vercel.app
 2. Force refresh (Ctrl+Shift+R on Windows, Cmd+Shift+R on Mac)
 3. Wait 30 seconds for Vercel to deploy the new code
 

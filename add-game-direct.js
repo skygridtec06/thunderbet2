@@ -77,9 +77,9 @@ async function addGameDirectly() {
     }
 
     console.log('\n✨ Next steps:');
-    console.log('   1. Refresh the website: https://thunderbet.vercel.app');
+    console.log('   1. Refresh the website: https://thunderbet2.vercel.app');
     console.log('   2. The game should appear in "Upcoming Matches"');
-    console.log('   3. Check Admin Portal: https://thunderbet.vercel.app/muleiadmin');
+    console.log('   3. Check Admin Portal: https://thunderbet2.vercel.app/muleiadmin');
     return true;
   } catch (error) {
     console.error('❌ Error:', error.message);

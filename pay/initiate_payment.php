@@ -44,7 +44,7 @@ function initiatePayment($amount, $phone_number, $channel_id, $external_referenc
         "channel_id" => $channel_id,
         "provider" => "m-pesa",
         "external_reference" => $external_reference,
-        "callback_url" => "https://thunderbet.vercel.app/pay/callback.php"
+        "callback_url" => "https://thunderbet2.vercel.app/pay/callback.php"
     ];
     
     error_log("PayHero Request Payload: " . json_encode($payload));

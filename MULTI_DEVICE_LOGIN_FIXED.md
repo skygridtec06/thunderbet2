@@ -125,12 +125,12 @@ LOGIN REQUEST
 ## 🧪 Testing Multi-Device Login
 
 1. **Device 1 (Laptop):**
-   - Open https://thunderbet.vercel.app
+   - Open https://thunderbet2.vercel.app
    - Login with user phone + password
    - Check localStorage for `thunderbet_session` token
 
 2. **Device 2 (Phone/Tablet):**
-   - Open https://thunderbet.vercel.app
+   - Open https://thunderbet2.vercel.app
    - Login with SAME user phone + password
    - Check database - should have 2 entries in sessions table
    - Both devices stay logged in

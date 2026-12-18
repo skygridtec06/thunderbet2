@@ -4,7 +4,7 @@
 
 ### ✅ Completed Setup
 - **GitHub Repository**: Connected to `betnex01-netizen/thunderbet2`
-- **Frontend Deployment**: https://thunderbet.vercel.app/ ✅ (Status: 200 OK)
+- **Frontend Deployment**: https://thunderbet2.vercel.app/ ✅ (Status: 200 OK)
 - **Backend Deployment**: https://server-chi-orcin.vercel.app/ (Status: Needs env vars)
 - **CORS Configuration**: Updated to allow Vercel URLs
 - **Environment Files**: Created locally (.env.local and server/.env)
@@ -73,7 +73,7 @@ CALLBACK_URL = https://server-chi-orcin.vercel.app/api/callbacks
 ## 🚀 Project URLs
 
 ### Frontend (Client)
-- **Deployment**: https://thunderbet.vercel.app/
+- **Deployment**: https://thunderbet2.vercel.app/
 - **Dashboard**: https://vercel.com/dashboard/thunderbet
 - **Repository**: https://github.com/betnex01-netizen/thunderbet2
 
@@ -99,7 +99,7 @@ CALLBACK_URL = https://server-chi-orcin.vercel.app/api/callbacks
 
 ### ✅ Backend
 - Deployed on Vercel
-- CORS allows: frontend (thunderbet.vercel.app), backend (self), localhost ports
+- CORS allows: frontend (thunderbet2.vercel.app), backend (self), localhost ports
 - Routes configured for payments and callbacks
 - Ready for Supabase and PayHero integration
 
@@ -120,7 +120,7 @@ CALLBACK_URL = https://server-chi-orcin.vercel.app/api/callbacks
 ### Step 3: Test Deployment
 After redeployment, test:
 ```bash
-Frontend: https://thunderbet.vercel.app/
+Frontend: https://thunderbet2.vercel.app/
 Backend Health: https://server-chi-orcin.vercel.app/api/health
 ```
 

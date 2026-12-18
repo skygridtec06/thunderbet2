@@ -26,7 +26,7 @@
 vercel env ls
 
 # Confirm new values are deployed by running:
-# curl https://thunderbet.vercel.app/api/health
+# curl https://thunderbet2.vercel.app/api/health
 # or check the admin panel
 ```
 

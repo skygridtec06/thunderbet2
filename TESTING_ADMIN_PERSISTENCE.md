@@ -7,7 +7,7 @@ All admin functions in the admin portal now persist data directly to the Supabas
 
 ### 1. Login as Admin
 
-1. Go to: https://thunderbet.vercel.app
+1. Go to: https://thunderbet2.vercel.app
 2. Click on "Login"
 3. Enter these credentials:
    - **Phone:** `0714945142`

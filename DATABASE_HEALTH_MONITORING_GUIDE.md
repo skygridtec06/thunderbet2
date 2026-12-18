@@ -3,7 +3,7 @@
 
 🟢 GREEN (Healthy)
 ─────────────────
-Health: https://thunderbet.vercel.app/api/health
+Health: https://thunderbet2.vercel.app/api/health
 {
   "status": "Server is running",
   "supabase": {
@@ -81,7 +81,7 @@ IMMEDIATE ACTIONS (Do these now):
    WHERE state = 'idle'
    AND pid <> pg_backend_pid();
 
-4. Check if fixed: https://thunderbet.vercel.app/api/health
+4. Check if fixed: https://thunderbet2.vercel.app/api/health
 
 If STILL red after 2 minutes:
 1. Go to Database > Settings
@@ -103,12 +103,12 @@ If users report:
 "Games not loading" / "Can't login" / "Bets not working"
 
 Check immediately:
-1. Open https://thunderbet.vercel.app on phone
+1. Open https://thunderbet2.vercel.app on phone
 2. Does homepage load? → DB might be down
 3. Try login → Can't login? → Auth service down
 
 Verify database status:
-  curl https://thunderbet.vercel.app/api/health/database | jq .healthy
+  curl https://thunderbet2.vercel.app/api/health/database | jq .healthy
 
 If false → Database is unhealthy → Run RED remediation above
 
@@ -188,8 +188,8 @@ Include in support ticket:
 ──────────────────
 
 Each morning:
-□ Check https://thunderbet.vercel.app/api/health → should show "healthy"
-□ Monitor: https://thunderbet.vercel.app/api/health/database → no recent alerts
+□ Check https://thunderbet2.vercel.app/api/health → should show "healthy"
+□ Monitor: https://thunderbet2.vercel.app/api/health/database → no recent alerts
 □ Test: Can login and place test bet?
 □ Review: Server logs from previous 24 hours
   - Any 🔴 RED or 🚨 CRITICAL alerts?

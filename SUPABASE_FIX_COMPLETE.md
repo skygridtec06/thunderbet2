@@ -9,7 +9,7 @@ API endpoints were returning HTML (frontend) instead of JSON responses, indicati
 
 ## Root Cause
 **Frontend and Backend are deployed to SEPARATE Vercel projects:**
-- **Frontend:** https://thunderbet.vercel.app (Vite React app)
+- **Frontend:** https://thunderbet2.vercel.app (Vite React app)
 - **Backend:** https://thunderbet-backend.vercel.app (Express.js API server)
 
 When API requests were made, they fell through to the frontend's catch-all route instead of reaching the backend.
@@ -189,7 +189,7 @@ curl https://server-tau-puce.vercel.app/api/admin/games
 ```
 
 ### Step 3: Test Full Flow
-1. Open https://thunderbet.vercel.app in browser
+1. Open https://thunderbet2.vercel.app in browser
 2. Check browser DevTools → Network tab
 3. Should see successful JSON responses from /api/* endpoints
 4. Games should load on the homepage

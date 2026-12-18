@@ -44,7 +44,7 @@ a0b3001 - docs: Add comprehensive testing guide for Daraja Paybill migration
 ### 4. Deployment Verified
 ```
 ✅ GitHub: https://github.com/betnex01-netizen/thunderbet2
-✅ Vercel URL: https://thunderbet.vercel.app
+✅ Vercel URL: https://thunderbet2.vercel.app
 ✅ Production: LIVE
 ```
 **Status**: ✅ Latest commit deployed
@@ -74,7 +74,7 @@ a0b3001 - docs: Add comprehensive testing guide for Daraja Paybill migration
 ## 🧪 Testing Instructions
 
 ### Test Deposit Flow
-1. **Open Application**: https://thunderbet.vercel.app
+1. **Open Application**: https://thunderbet2.vercel.app
 2. **Navigate To**: Finance → Deposit Tab
 3. **Enter Details**:
    - M-Pesa Phone: 254712345678 (replace with real number)
@@ -156,7 +156,7 @@ New User → Withdraw → M-Pesa STK → Phone Shows:
 | Pushed to GitHub | ✅ | Done |
 | Vercel Env Updated | ✅ | 21m ago |
 | Production Deployed | ✅ | Done |
-| DNS Active | ✅ | thunderbet.vercel.app |
+| DNS Active | ✅ | thunderbet2.vercel.app |
 
 ---
 
@@ -208,5 +208,5 @@ grep -r "SKYGRID TECHNOLOGIES" server/routes/
 
 **Migration Status**: 🟢 **COMPLETE & VERIFIED**
 **Last Updated**: April 8, 2026
-**Deployed To**: https://thunderbet.vercel.app
+**Deployed To**: https://thunderbet2.vercel.app
 **Ready For**: REAL TESTING

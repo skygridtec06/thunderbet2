@@ -30,7 +30,7 @@ vercel env ls | Select-String DARAJA
 Write-Host ""
 Write-Host "4️⃣  DEPLOYMENT STATUS" -ForegroundColor Yellow
 Write-Host "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━" -ForegroundColor Yellow
-Write-Host "✅ Production Deployment: https://thunderbet.vercel.app" -ForegroundColor Green
+Write-Host "✅ Production Deployment: https://thunderbet2.vercel.app" -ForegroundColor Green
 Write-Host "✅ API Endpoint: https://thunderbet-78ztits6o-nel-developers.vercel.app/api/payments/daraja/initiate" -ForegroundColor Green
 Write-Host ""
 

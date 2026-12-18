@@ -36,7 +36,7 @@ export const decodeSelections = (encoded: string): BetSlipItem[] => {
 
 /**
  * Generates a shareable link with short code format
- * https://thunderbet.vercel.app/{code}
+ * https://thunderbet2.vercel.app/{code}
  * where code is 6 random alphanumeric characters
  */
 export const generateShareableLink = async (items: BetSlipItem[], baseUrl: string = window.location.origin): Promise<string> => {

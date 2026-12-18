@@ -6,7 +6,7 @@ echo "🔗 THUNDERBET Vercel Deployment Configuration"
 echo "==========================================="
 echo ""
 
-echo "✓ Frontend URL: https://thunderbet.vercel.app"
+echo "✓ Frontend URL: https://thunderbet2.vercel.app"
 echo "✓ Backend URL: https://thunderbet-backend.vercel.app"
 echo ""
 
@@ -61,5 +61,5 @@ echo "2. Go to Backend Deployments → Click latest → Redeploy"
 echo ""
 
 echo "✅ Once environment variables are set and redeployed:"
-echo "   - Frontend: https://thunderbet.vercel.app"
+echo "   - Frontend: https://thunderbet2.vercel.app"
 echo "   - Backend: https://thunderbet-backend.vercel.app/api/health"

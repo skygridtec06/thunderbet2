@@ -44,10 +44,10 @@ Status: PASSED (200 OK)
 Response: {
   "server_status": "running",
   "cors_origins": [
-    "https://thunderbet.vercel.app",
+    "https://thunderbet2.vercel.app",
     "https://thunderbet-server.vercel.app",
-    "https://thunderbet.vercel.app",
-    "https://thunderbet.vercel.app",
+    "https://thunderbet2.vercel.app",
+    "https://thunderbet2.vercel.app",
     "http://localhost:8080",
     "http://localhost:3000"
   ],
@@ -82,9 +82,9 @@ Logs: ✅ Test endpoint called - router is working!
 
 ### 6. ✅ CORS CONFIGURATION TEST
 ```
-Origin: https://thunderbet.vercel.app
+Origin: https://thunderbet2.vercel.app
 Status: PASSED
-Logs: [CORS] ✅ Origin allowed (in whitelist): https://thunderbet.vercel.app
+Logs: [CORS] ✅ Origin allowed (in whitelist): https://thunderbet2.vercel.app
 ```
 
 ### 7. ✅ ADMIN AUTHENTICATION MIDDLEWARE
@@ -116,10 +116,10 @@ Details:
 **Status: ✅ WORKING CORRECTLY**
 
 Allowed Origins:
-- ✅ https://thunderbet.vercel.app
+- ✅ https://thunderbet2.vercel.app
 - ✅ https://thunderbet-server.vercel.app
-- ✅ https://thunderbet.vercel.app
-- ✅ https://thunderbet.vercel.app
+- ✅ https://thunderbet2.vercel.app
+- ✅ https://thunderbet2.vercel.app
 - ✅ http://localhost:8080
 - ✅ http://localhost:3000
 - ✅ All *.vercel.app subdomains (preview deployments)

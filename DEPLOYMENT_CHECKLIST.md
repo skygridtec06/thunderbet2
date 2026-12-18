@@ -1,9 +1,9 @@
 # ✅ THUNDERBET Final Setup & Testing Checklist
 
 ## 🔗 Your Deployment URLs
-- **Frontend:** https://thunderbet.vercel.app
+- **Frontend:** https://thunderbet2.vercel.app
 - **Backend:** https://thunderbet-backend.vercel.app
-- **Admin:** https://thunderbet.vercel.app/muleiadmin
+- **Admin:** https://thunderbet2.vercel.app/muleiadmin
 
 ---
 
@@ -69,13 +69,13 @@ Expected: {"status":"Server is running"...}
 ### Frontend Loading
 **[ ] Test Frontend Loads**
 ```
-URL: https://thunderbet.vercel.app
+URL: https://thunderbet2.vercel.app
 Expected: See login page with betting app interface
 ```
 
 ### User Registration
 **[ ] Create Test Account**
-1. Go to https://thunderbet.vercel.app
+1. Go to https://thunderbet2.vercel.app
 2. Click "Sign Up"
 3. Enter:
    - Phone: 254712345678
@@ -85,7 +85,7 @@ Expected: See login page with betting app interface
 
 ### User Login
 **[ ] Test Login Works**
-1. Go to https://thunderbet.vercel.app/login
+1. Go to https://thunderbet2.vercel.app/login
 2. Enter:
    - Phone: 254712345678
    - Password: test1234
@@ -117,7 +117,7 @@ Expected: See login page with betting app interface
 
 ### Access Admin Portal
 **[ ] Test Admin Portal**
-1. Go to https://thunderbet.vercel.app/muleiadmin
+1. Go to https://thunderbet2.vercel.app/muleiadmin
 2. Expected: See admin dashboard with tabs
 3. Should see:
    - Games tab
@@ -217,7 +217,7 @@ Expected: See login page with betting app interface
 
 ## ✅ Your System is Ready When:
 
-1. ✓ Frontend app loads at thunderbet.vercel.app
+1. ✓ Frontend app loads at thunderbet2.vercel.app
 2. ✓ Backend responds at /api/health
 3. ✓ Users can register and login
 4. ✓ Multi-device login works

@@ -51,10 +51,10 @@ async function runTests() {
   console.log('═'.repeat(50));
   
   const tests = [
-    ['https://thunderbet.vercel.app/api/health', 'Basic Health Check'],
-    ['https://thunderbet.vercel.app/api/diagnostics', 'Diagnostics'],
-    ['https://thunderbet.vercel.app/fetch-api-football/games', 'Games List'],
-    ['https://thunderbet.vercel.app/api/games', 'Alternative Games Endpoint'],
+    ['https://thunderbet2.vercel.app/api/health', 'Basic Health Check'],
+    ['https://thunderbet2.vercel.app/api/diagnostics', 'Diagnostics'],
+    ['https://thunderbet2.vercel.app/fetch-api-football/games', 'Games List'],
+    ['https://thunderbet2.vercel.app/api/games', 'Alternative Games Endpoint'],
   ];
   
   const results = [];

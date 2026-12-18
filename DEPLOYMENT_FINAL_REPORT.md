@@ -15,7 +15,7 @@
 - **Status:** ✅ All changes pushed to GitHub
 
 ### Live URLs
-- **Frontend:** https://thunderbet.vercel.app
+- **Frontend:** https://thunderbet2.vercel.app
 - **Backend API:** https://thunderbet-backend.vercel.app
 - **Status:** ✅ Both deployed and live
 
@@ -78,13 +78,13 @@ Backend:
 ## 🚀 HOW TO TEST
 
 ### Option 1: Visit live website
-1. Go to https://thunderbet.vercel.app
+1. Go to https://thunderbet2.vercel.app
 2. Click "Login" or "Sign Up"
 3. Create account or login
 4. Browse available games/fixtures
 
 ### Option 2: Test Admin Portal
-1. Go to https://thunderbet.vercel.app/muleiadmin
+1. Go to https://thunderbet2.vercel.app/muleiadmin
 2. Login with: **Phone:** 0714945142 | **Password:** 4306
 3. Click "Games" tab
 4. Click "Add Fixture"
@@ -149,7 +149,7 @@ For full functionality, ensure these env vars are set in Vercel:
 ## 🎯 WHAT'S NEXT?
 
 1. **Monitor Deployments:** Check Vercel dashboard for build status
-2. **Test in Browser:** Visit https://thunderbet.vercel.app
+2. **Test in Browser:** Visit https://thunderbet2.vercel.app
 3. **Test Admin Features:** Add fixtures in admin portal
 4. **Monitor Logs:** Check Vercel function logs for any errors
 5. **Database Setup:** Ensure Supabase credentials in Vercel env vars

@@ -152,7 +152,7 @@ The following database tables are used/updated:
 3. Vercel automatically deploys both frontend and backend
 
 ### Vercel URLs
-- Frontend: https://thunderbet.vercel.app
+- Frontend: https://thunderbet2.vercel.app
 - Backend: https://thunderbet-backend.vercel.app
 
 ## Verification Checklist

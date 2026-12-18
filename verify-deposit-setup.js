@@ -126,7 +126,7 @@ async function verifySetup() {
   if (allPassed) {
     console.log(`${colors.bold}${colors.green}✅ ALL TESTS PASSED - DEPOSITS ARE WORKING!${colors.reset}\n`);
     console.log(`${colors.green}Next Steps:${colors.reset}`);
-    console.log(`  1. Visit: https://thunderbet.vercel.app`);
+    console.log(`  1. Visit: https://thunderbet2.vercel.app`);
     console.log(`  2. Go to Finance → Deposit`);
     console.log(`  3. Enter amount and M-Pesa number`);
     console.log(`  4. Click "Deposit"`);

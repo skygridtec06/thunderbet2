@@ -53,7 +53,7 @@ Action Needed: Device 2 needs to navigate away and back, or refresh to see new b
 
 **Device 1 (Laptop):**
 ```
-1. Open https://thunderbet.vercel.app
+1. Open https://thunderbet2.vercel.app
 2. Click "Login"
 3. Enter phone: 0714945142 (admin) or registered user phone
 4. Enter password: 4306 (admin) or user password
@@ -67,7 +67,7 @@ Action Needed: Device 2 needs to navigate away and back, or refresh to see new b
 
 **Device 2 (Phone/Tablet):**
 ```
-1. Open https://thunderbet.vercel.app (mobile browser)
+1. Open https://thunderbet2.vercel.app (mobile browser)
 2. Repeat the same login steps
 3. ✓ Both devices now show "Logged In"
 4. Check browser DevTools → Local Storage

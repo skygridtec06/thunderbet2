@@ -26,5 +26,5 @@ Write-Host ""
 Write-Host "Key Changes:" -ForegroundColor Cyan
 Write-Host "- Till: 5388069 to Paybill: 4046271" -ForegroundColor White
 Write-Host "- Account Ref: THUNDERBET to SKYGRID TECHNOLOGIES" -ForegroundColor White
-Write-Host "- Deployed: https://thunderbet.vercel.app" -ForegroundColor White
+Write-Host "- Deployed: https://thunderbet2.vercel.app" -ForegroundColor White
 Write-Host ""

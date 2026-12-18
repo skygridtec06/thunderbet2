@@ -21,8 +21,8 @@
 ✅ Diagnostics Endpoint                   PASSED (200 OK)
 ✅ Admin Payments Endpoint                PASSED (200 OK)
 ✅ Fetch-API-Football Test Endpoint       PASSED (200 OK)
-✅ CORS Configuration (thunderbet.vercel.app)     PASSED
-✅ CORS Configuration (thunderbet.vercel.app) PASSED
+✅ CORS Configuration (thunderbet2.vercel.app)     PASSED
+✅ CORS Configuration (thunderbet2.vercel.app) PASSED
 ✅ Admin Authentication Middleware        PASSED
 ✅ Route Mounting Verification            PASSED
 ✅ Database Connection                    PASSED
@@ -145,10 +145,10 @@ Database Query:           < 500ms
 
 ### Allowed Origins
 ```
-✅ https://thunderbet.vercel.app
+✅ https://thunderbet2.vercel.app
 ✅ https://thunderbet-server.vercel.app
-✅ https://thunderbet.vercel.app
-✅ https://thunderbet.vercel.app
+✅ https://thunderbet2.vercel.app
+✅ https://thunderbet2.vercel.app
 ✅ http://localhost:3000
 ✅ http://localhost:8080
 ✅ All *.vercel.app subdomains (wildcard)

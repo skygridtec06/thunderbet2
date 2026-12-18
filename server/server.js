@@ -29,7 +29,7 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 const defaultAllowedOrigins = [
-  'https://thunderbet.vercel.app',
+  'https://thunderbet2.vercel.app',
   'https://thunderbet-globalfront.vercel.app',
   'https://thunderbet-globalfront-phi.vercel.app',
   'https://thunderbet-globalfront-q7uslqqs9-thunderbet-august.vercel.app',

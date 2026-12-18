@@ -55,9 +55,9 @@ async function addGame() {
       console.log('🔄 Game is now being fetched by the frontend...');
       console.log('⏳ It should appear on the website in 5-10 seconds\n');
       console.log('✨ Next steps:');
-      console.log('   1. Refresh the website: https://thunderbet.vercel.app');
+      console.log('   1. Refresh the website: https://thunderbet2.vercel.app');
       console.log('   2. The game should appear in "Upcoming Matches"');
-      console.log('   3. Check Admin Portal to verify: https://thunderbet.vercel.app/muleiadmin');
+      console.log('   3. Check Admin Portal to verify: https://thunderbet2.vercel.app/muleiadmin');
       return true;
     } else {
       console.log('❌ Failed to add game\n');

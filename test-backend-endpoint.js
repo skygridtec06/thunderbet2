@@ -12,7 +12,7 @@ async function testEndpoint(endpoint, method = 'GET', body = null) {
       method: method,
       headers: {
         'Content-Type': 'application/json',
-        'Origin': 'https://thunderbet.vercel.app'
+        'Origin': 'https://thunderbet2.vercel.app'
       }
     };
     

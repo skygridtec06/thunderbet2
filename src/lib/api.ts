@@ -7,7 +7,7 @@ export function getApiBaseUrl(): string {
       origin.includes('localhost') ||
       origin.includes('127.0.0.1') ||
       origin.includes('vercel.app') ||
-      origin.includes('thunderbet.vercel.app')
+      origin.includes('thunderbet2.vercel.app')
     ) {
       return origin;
     }

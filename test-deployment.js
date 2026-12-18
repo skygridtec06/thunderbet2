@@ -60,7 +60,7 @@ if (fs.existsSync('./dist')) {
 // 5. Test Results Summary
 console.log('\n🧪 API ENDPOINTS TESTED');
 console.log('─────────────────────────────────────────────────────────────────');
-console.log('✅ Frontend: https://thunderbet.vercel.app');
+console.log('✅ Frontend: https://thunderbet2.vercel.app');
 console.log('   Status: 200 OK');
 console.log('✅ Backend Health: https://thunderbet-backend.vercel.app/api/health');
 console.log('   Status: 200 OK (Server running)');
@@ -72,7 +72,7 @@ console.log('\n📊 PROJECT STATUS SUMMARY');
 console.log('─────────────────────────────────────────────────────────────────');
 console.log('✅ All changes committed to git');
 console.log('✅ Repository: betnex01-netizen/thunderbet2');
-console.log('✅ Frontend deployed on: https://thunderbet.vercel.app');
+console.log('✅ Frontend deployed on: https://thunderbet2.vercel.app');
 console.log('✅ Backend deployed on: https://thunderbet-backend.vercel.app/');
 console.log('✅ Build completes successfully');
 console.log('✅ TypeScript code compiles');

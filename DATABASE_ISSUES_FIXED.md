@@ -95,7 +95,7 @@ SUPABASE_SERVICE_KEY=<your-service-key>
 
 ### Step 4: Test the Flow
 
-1. Go to https://thunderbet.vercel.app/signup
+1. Go to https://thunderbet2.vercel.app/signup
 2. Sign up with new user (e.g., phone: 254711111111)
 3. Check console - should see "Signup successful"
 4. Go to [Supabase Dashboard](https://app.supabase.com)

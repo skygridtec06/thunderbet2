@@ -3,7 +3,7 @@
 ## 📌 Your Deployed URLs
 
 ```
-Frontend:  https://thunderbet.vercel.app
+Frontend:  https://thunderbet2.vercel.app
 Backend:   https://thunderbet-backend.vercel.app
 Health:    https://thunderbet-backend.vercel.app/api/health
 ```
@@ -79,7 +79,7 @@ production
 ### Frontend Loading Test
 Open in browser:
 ```
-https://thunderbet.vercel.app
+https://thunderbet2.vercel.app
 ```
 Should see the betting application interface
 
@@ -97,7 +97,7 @@ Should return:
 ```
 
 ### Test User Registration
-1. Go to https://thunderbet.vercel.app
+1. Go to https://thunderbet2.vercel.app
 2. Click "Sign Up"
 3. Create account with:
    - Phone: 254712345678
@@ -105,7 +105,7 @@ Should return:
 4. You should see: "Account created successfully"
 
 ### Test Login
-1. Go to https://thunderbet.vercel.app/login
+1. Go to https://thunderbet2.vercel.app/login
 2. Enter phone: 254712345678
 3. Enter password: test1234
 4. Should redirect to dashboard
@@ -119,8 +119,8 @@ Should return:
      - is_admin = true ✓
      - role = 'admin' ✓
 
-2. Login to: https://thunderbet.vercel.app
-3. Go to: https://thunderbet.vercel.app/muleiadmin
+2. Login to: https://thunderbet2.vercel.app
+3. Go to: https://thunderbet2.vercel.app/muleiadmin
 4. Should see admin dashboard with tabs
 
 ---
@@ -166,7 +166,7 @@ https://vercel.com/dashboard/server-chi-orcin/logs
 
 | Service | URL | Status |
 |---------|-----|--------|
-| Frontend | https://thunderbet.vercel.app | ✓ Deployed |
+| Frontend | https://thunderbet2.vercel.app | ✓ Deployed |
 | Backend | https://server-chi-orcin.vercel.app | ✓ Deployed |
 | Database | Supabase (tbwizuylvjsckudxcfwd) | ✓ Connected |
 | Payments | PayHero | ✓ Configured |

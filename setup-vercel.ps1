@@ -5,7 +5,7 @@ Write-Host "🔗 THUNDERBET Vercel Deployment Configuration" -ForegroundColor Gr
 Write-Host "==========================================" -ForegroundColor Green
 Write-Host ""
 
-Write-Host "✓ Frontend URL: https://thunderbet.vercel.app" -ForegroundColor Cyan
+Write-Host "✓ Frontend URL: https://thunderbet2.vercel.app" -ForegroundColor Cyan
 Write-Host "✓ Backend URL: https://thunderbet-backend.vercel.app" -ForegroundColor Cyan
 Write-Host ""
 
@@ -89,5 +89,5 @@ Write-Host ""
 
 Write-Host "✅ Testing Your Deployment" -ForegroundColor Green
 Write-Host "------------------------" -ForegroundColor Green
-Write-Host "Frontend: https://thunderbet.vercel.app" -ForegroundColor Cyan
+Write-Host "Frontend: https://thunderbet2.vercel.app" -ForegroundColor Cyan
 Write-Host "Backend Health: https://thunderbet-backend.vercel.app/api/health" -ForegroundColor Cyan

@@ -79,7 +79,7 @@ Remove-Item .env.example -Force             ✅ DELETED
 ### Step 4: Force Redeployed to Vercel ✅
 
 ```
-Production: https://thunderbet.vercel.app [19 seconds]
+Production: https://thunderbet2.vercel.app [19 seconds]
 Deployment: SUCCESSFUL
 ```
 
@@ -95,7 +95,7 @@ Deployment: SUCCESSFUL
 ✅ DARAJA_TEST_PARTY_B=4046271 (SKYGRID Paybill)
 ✅ DARAJA_TEST_PASSKEY=111395f54f1d024f27aae4b9312f6badd3774738f3ef76d7d35df32fe04575a6
 ✅ DARAJA_TEST_TRANSACTION_TYPE=CustomerPayBillOnline (NOT CustomerBuyGoodsOnline)
-✅ DARAJA_TEST_CALLBACK_BASE_URL=https://thunderbet.vercel.app
+✅ DARAJA_TEST_CALLBACK_BASE_URL=https://thunderbet2.vercel.app
 ```
 
 ### Vercel Production Environment Variables ✅
@@ -163,7 +163,7 @@ transactionType: 'CustomerPayBillOnline'
 - ✅ Vercel production env vars confirmed encrypted and deployed
 - ✅ Git commit 8c0fed3 pushed successfully
 - ✅ Vercel redeployed with force flag
-- ✅ Production live at https://thunderbet.vercel.app
+- ✅ Production live at https://thunderbet2.vercel.app
 
 ---
 
@@ -254,6 +254,6 @@ If still showing METRO-GAIN HO after all above:
 ---
 
 **Deployment**: April 9, 2026 @ Now  
-**Production URL**: https://thunderbet.vercel.app
+**Production URL**: https://thunderbet2.vercel.app
 **Configuration**: SKYGRID app only - All old METRO-GAIN removed  
 **Status**: ✅ LIVE AND READY
