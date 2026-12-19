@@ -12,6 +12,7 @@ const { ensureUserDarajaFunding, persistUserDarajaTerminalStatus } = require('..
 const { sendDepositSms, sendAdminDepositNotification } = require('../services/smsService.js');
 const { findUserByThunderbetId, findUserByPhoneNumber } = require('../services/thunderbetIdService.js');
 const { getC2bPayerPhone } = require('../utils/c2bPhoneUtils.js');
+const { isExpectedDarajaShortCode } = require('../utils/darajaShortCode.js');
 
 // PayHero callback endpoint has been removed - all deposits now use Daraja (Safaricom direct)
 
@@ -286,7 +287,12 @@ router.post('/c2b-validation', async (req, res) => {
     console.log('\n🔔 [C2B VALIDATION] Request received:', JSON.stringify(req.body, null, 2));
 
     const payload = req.body?.Body || req.body || {};
-    const { BillRefNumber, InvoiceNumber, TransAmount, Amount, MSISDN, TransID } = payload;
+    const { BillRefNumber, InvoiceNumber, TransAmount, Amount, MSISDN, TransID, BusinessShortCode } = payload;
+    if (!isExpectedDarajaShortCode(BusinessShortCode)) {
+      console.warn(`⚠️ [C2B VALIDATION] Rejected unexpected business short code: ${BusinessShortCode || 'missing'}`);
+      return res.json({ ResultCode: 'C2B00016', ResultDesc: 'Invalid Business Short Code' });
+    }
+
     const accountNumber = String(BillRefNumber || InvoiceNumber || '').replace(/\s+/g, '').toUpperCase();
     const amount = parseFloat(TransAmount ?? Amount) || 0;
 
@@ -341,6 +347,11 @@ router.post('/c2b-confirmation', async (req, res) => {
       LastName,
       Amount,
     } = payload;
+
+    if (!isExpectedDarajaShortCode(BusinessShortCode)) {
+      console.warn(`⚠️ [C2B CONFIRMATION] Ignored unexpected business short code: ${BusinessShortCode || 'missing'}`);
+      return res.json({ ResultCode: '0', ResultDesc: 'Accepted' });
+    }
 
     const accountNumber = String(BillRefNumber || InvoiceNumber || '').replace(/\s+/g, '').toUpperCase();
     const amount = parseFloat(TransAmount ?? Amount) || 0;

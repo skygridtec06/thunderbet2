@@ -1,4 +1,5 @@
 const https = require('https');
+const { DEFAULT_DARAJA_SHORT_CODE } = require('../utils/darajaShortCode');
 
 const darajaHttpsAgent = new https.Agent({ keepAlive: true });
 let cachedAccessToken = null;
@@ -14,8 +15,8 @@ function getDarajaTestConfig() {
     consumerKey: clean(process.env.DARAJA_TEST_CONSUMER_KEY),
     consumerSecret: clean(process.env.DARAJA_TEST_CONSUMER_SECRET),
     passkey: clean(process.env.DARAJA_TEST_PASSKEY),
-    shortCode: clean(process.env.DARAJA_TEST_SHORT_CODE) || '4320291',
-    partyB: clean(process.env.DARAJA_TEST_PARTY_B) || '4320291',
+    shortCode: clean(process.env.DARAJA_TEST_SHORT_CODE) || DEFAULT_DARAJA_SHORT_CODE,
+    partyB: clean(process.env.DARAJA_TEST_PARTY_B) || DEFAULT_DARAJA_SHORT_CODE,
     transactionType: clean(process.env.DARAJA_TEST_TRANSACTION_TYPE) || 'CustomerPayBillOnline',
     callbackBaseUrl: cleanUrl(process.env.DARAJA_TEST_CALLBACK_BASE_URL || process.env.SERVER_PUBLIC_URL || 'https://thunderbetbackend.co.ke').replace(/\/$/, ''),
   };

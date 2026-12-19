@@ -4,6 +4,7 @@
 node_modules
 npm-debug.log
 .DS_Store
+.env*
 .env.local
 .env.example
 .vercel
@@ -16,3 +17,11 @@ supabase-schema-fresh.sql
 supabase-schema.sql
 lipa/
 pay/
+update-daraja-env.ps1
+server/.env*
+server/README.md
+server/services/paymentService.js
+server/**/*.test.js
+server/test-*.js
+server/scripts/
+server/*.ps1

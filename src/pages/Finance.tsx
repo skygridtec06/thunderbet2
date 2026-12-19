@@ -19,6 +19,7 @@ import { toast } from "sonner";
 import { DEFAULT_MIN_DEPOSIT_AMOUNT, validateDepositAmount } from "@/lib/depositRules";
 import { getApiBaseUrl } from "@/lib/api";
 
+const OFFLINE_PAYBILL_NUMBER = "4046271";
 const TEST_MIN_DEPOSIT_AMOUNT = Number(import.meta.env.VITE_MIN_DEPOSIT_AMOUNT || DEFAULT_MIN_DEPOSIT_AMOUNT);
 const DISPLAY_MIN_DEPOSIT_AMOUNT = TEST_MIN_DEPOSIT_AMOUNT;
 const TEST_ACTIVATION_FEE = Number(import.meta.env.VITE_ACTIVATION_FEE || 10);
@@ -46,9 +47,9 @@ function OfflineDepositSection({ thunderbetId }: { thunderbetId: string }) {
         <div className="mt-2 rounded-lg border border-primary/20 bg-primary/5 p-4 space-y-2 text-sm text-foreground animate-in fade-in slide-in-from-top-1 duration-200">
           <p>1. Go to M-Pesa → Lipa na M-Pesa → Pay Bill</p>
           <p className="flex items-center gap-2 flex-wrap">
-            2. Business Number: <span className="font-bold font-mono text-primary">4320291</span>
+            2. Business Number: <span className="font-bold font-mono text-primary">{OFFLINE_PAYBILL_NUMBER}</span>
             <button
-              onClick={() => handleCopy('4320291', 'paybill')}
+              onClick={() => handleCopy(OFFLINE_PAYBILL_NUMBER, 'paybill')}
               className="inline-flex items-center gap-1 text-xs text-muted-foreground hover:text-primary transition-colors"
             >
               <Copy className="h-3 w-3" />
