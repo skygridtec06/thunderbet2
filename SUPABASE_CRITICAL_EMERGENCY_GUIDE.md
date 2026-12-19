@@ -110,7 +110,7 @@ STEP 8: Verify Recovery
 After restart, check:
 1. Go to: Database > Status
 2. Should see all services marked "Healthy" (not unhealthy)
-3. Try loading your app: https://thunderbet2.vercel.app
+3. Try loading your app: https://thunderbet.co.ke
 4. Games should load from cache
 5. Users should be able to login
 

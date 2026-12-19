@@ -37,7 +37,7 @@ DARAJA_TEST_TRANSACTION_TYPE    = CustomerPayBillOnline
 
 ### 4. Vercel Deployment ✅
 - All changes deployed to production
-- URL: https://thunderbet2.vercel.app
+- URL: https://thunderbet.co.ke
 - Automatic redeploy after environment variable updates
 
 ## Payment Flow Changes

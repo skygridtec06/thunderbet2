@@ -275,13 +275,13 @@ Healthy Services: 6/6
 ### Check System Health:
 ```bash
 # Quick check
-curl https://thunderbet2.vercel.app/api/health/quick
+curl https://thunderbet.co.ke/api/health/quick
 
 # Full status
-curl https://thunderbet2.vercel.app/api/health
+curl https://thunderbet.co.ke/api/health
 
 # Detailed diagnostics
-curl https://thunderbet2.vercel.app/api/health/database
+curl https://thunderbet.co.ke/api/health/database
 ```
 
 ### Watch Logs in Production:

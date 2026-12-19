@@ -5,7 +5,7 @@
  * This uses the backend Supabase connection which has proper credentials
  */
 
-const BACKEND_URL = 'https://thunderbet-backend.vercel.app';
+const BACKEND_URL = 'https://thunderbetbackend.co.ke';
 
 async function setupAdmin() {
   try {
@@ -79,7 +79,7 @@ async function setupAdmin() {
   console.log('\n📌 Login Credentials:');
   console.log('   Phone: 0714945142');
   console.log('   Password: 4306');
-  console.log('\n🔗 Admin Portal: https://thunderbet2.vercel.app/muleiadmin\n');
+  console.log('\n🔗 Admin Portal: https://thunderbet.co.ke/muleiadmin\n');
 }
 
 setupAdmin();

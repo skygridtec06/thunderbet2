@@ -7,7 +7,7 @@ All admin functions in the admin portal now persist data directly to the Supabas
 
 ### 1. Login as Admin
 
-1. Go to: https://thunderbet2.vercel.app
+1. Go to: https://thunderbet.co.ke
 2. Click on "Login"
 3. Enter these credentials:
    - **Phone:** `0714945142`
@@ -170,10 +170,10 @@ Use browser console or API testing tool (curl, Postman):
 
 ```bash
 # Get all games
-curl https://thunderbet-backend.vercel.app/api/admin/games
+curl https://thunderbetbackend.co.ke/api/admin/games
 
 # Get admin stats
-curl https://thunderbet-backend.vercel.app/api/admin/stats
+curl https://thunderbetbackend.co.ke/api/admin/stats
 ```
 
 You should see the games and stats you just created/modified.

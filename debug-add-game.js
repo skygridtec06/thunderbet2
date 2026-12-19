@@ -4,7 +4,7 @@
  * Debug game addition with detailed error info
  */
 
-const API_URL = 'https://thunderbet-backend.vercel.app';
+const API_URL = 'https://thunderbetbackend.co.ke';
 const ADMIN_PHONE = '0714945142';
 
 const gameData = {

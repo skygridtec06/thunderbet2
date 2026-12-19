@@ -15,8 +15,8 @@
 - **Status:** ✅ All changes pushed to GitHub
 
 ### Live URLs
-- **Frontend:** https://thunderbet2.vercel.app
-- **Backend API:** https://thunderbet-backend.vercel.app
+- **Frontend:** https://thunderbet.co.ke
+- **Backend API:** https://thunderbetbackend.co.ke
 - **Status:** ✅ Both deployed and live
 
 ---
@@ -78,13 +78,13 @@ Backend:
 ## 🚀 HOW TO TEST
 
 ### Option 1: Visit live website
-1. Go to https://thunderbet2.vercel.app
+1. Go to https://thunderbet.co.ke
 2. Click "Login" or "Sign Up"
 3. Create account or login
 4. Browse available games/fixtures
 
 ### Option 2: Test Admin Portal
-1. Go to https://thunderbet2.vercel.app/muleiadmin
+1. Go to https://thunderbet.co.ke/muleiadmin
 2. Login with: **Phone:** 0714945142 | **Password:** 4306
 3. Click "Games" tab
 4. Click "Add Fixture"
@@ -94,10 +94,10 @@ Backend:
 ### Option 3: Direct API Testing
 ```bash
 # Check API health
-curl https://thunderbet-backend.vercel.app/api/health
+curl https://thunderbetbackend.co.ke/api/health
 
 # Fetch games
-curl https://thunderbet-backend.vercel.app/api/admin/games
+curl https://thunderbetbackend.co.ke/api/admin/games
 ```
 
 ---
@@ -128,7 +128,7 @@ For full functionality, ensure these env vars are set in Vercel:
 **Frontend:**
 - `VITE_SUPABASE_URL` - Supabase project URL
 - `VITE_SUPABASE_ANON_KEY` - Supabase public key
-- `VITE_API_URL` - Backend API URL (defaults to https://thunderbet-backend.vercel.app)
+- `VITE_API_URL` - Backend API URL (defaults to https://thunderbetbackend.co.ke)
 
 ---
 
@@ -149,7 +149,7 @@ For full functionality, ensure these env vars are set in Vercel:
 ## 🎯 WHAT'S NEXT?
 
 1. **Monitor Deployments:** Check Vercel dashboard for build status
-2. **Test in Browser:** Visit https://thunderbet2.vercel.app
+2. **Test in Browser:** Visit https://thunderbet.co.ke
 3. **Test Admin Features:** Add fixtures in admin portal
 4. **Monitor Logs:** Check Vercel function logs for any errors
 5. **Database Setup:** Ensure Supabase credentials in Vercel env vars

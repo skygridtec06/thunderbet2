@@ -217,10 +217,10 @@
 | Item | Details |
 |------|---------|
 | **Status** | ✅ Live in Production |
-| **Admin URL** | https://thunderbet2.vercel.app/muleiadmin |
+| **Admin URL** | https://thunderbet.co.ke/muleiadmin |
 | **Admin Credentials** | 0714945142 / 4306 |
-| **Backend** | https://thunderbet-backend.vercel.app |
-| **Frontend** | https://thunderbet2.vercel.app |
+| **Backend** | https://thunderbetbackend.co.ke |
+| **Frontend** | https://thunderbet.co.ke |
 | **Database** | Supabase PostgreSQL |
 | **API Endpoints** | 10 new endpoints |
 | **Code Lines** | ~500 new code |
@@ -233,7 +233,7 @@
 ## 🚀 Quick Start (2 minutes)
 
 ```
-1. Go to: https://thunderbet2.vercel.app/muleiadmin
+1. Go to: https://thunderbet.co.ke/muleiadmin
 2. Login: 0714945142 / 4306
 3. Click "Add Game"
 4. Fill in: Teams and odds
@@ -326,9 +326,9 @@ All documents use:
 ## 🔗 Important Links
 
 ### Deployment
-- **Frontend:** https://thunderbet2.vercel.app
-- **Backend:** https://thunderbet-backend.vercel.app
-- **Admin Portal:** https://thunderbet2.vercel.app/muleiadmin
+- **Frontend:** https://thunderbet.co.ke
+- **Backend:** https://thunderbetbackend.co.ke
+- **Admin Portal:** https://thunderbet.co.ke/muleiadmin
 - **GitHub:** https://github.com/betnex01-netizen/thunderbet2
 - **Supabase:** https://supabase.com
 

@@ -8,7 +8,7 @@ const https = require('https');
 
 function makeRequest(method, path, options = {}) {
   return new Promise((resolve, reject) => {
-    const url = new URL(path, 'https://thunderbet2.vercel.app');
+    const url = new URL(path, 'https://thunderbet.co.ke');
     
     const requestOptions = {
       method,

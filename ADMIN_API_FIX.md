@@ -103,7 +103,7 @@ Replaced synchronous context function calls with async API calls:
 
 ```bash
 # Add a game
-curl -X POST https://thunderbet-backend.vercel.app/api/admin/games \
+curl -X POST https://thunderbetbackend.co.ke/api/admin/games \
   -H "Content-Type: application/json" \
   -d '{
     "phone": "0714945142",
@@ -119,7 +119,7 @@ curl -X POST https://thunderbet-backend.vercel.app/api/admin/games \
   }'
 
 # Update game score
-curl -X PUT https://thunderbet-backend.vercel.app/api/admin/games/g1234567890/score \
+curl -X PUT https://thunderbetbackend.co.ke/api/admin/games/g1234567890/score \
   -H "Content-Type: application/json" \
   -d '{
     "phone": "0714945142",
@@ -130,10 +130,10 @@ curl -X PUT https://thunderbet-backend.vercel.app/api/admin/games/g1234567890/sc
   }'
 
 # Get all games
-curl https://thunderbet-backend.vercel.app/api/admin/games
+curl https://thunderbetbackend.co.ke/api/admin/games
 
 # Get admin stats
-curl https://thunderbet-backend.vercel.app/api/admin/stats
+curl https://thunderbetbackend.co.ke/api/admin/stats
 ```
 
 ## Database Changes
@@ -152,8 +152,8 @@ The following database tables are used/updated:
 3. Vercel automatically deploys both frontend and backend
 
 ### Vercel URLs
-- Frontend: https://thunderbet2.vercel.app
-- Backend: https://thunderbet-backend.vercel.app
+- Frontend: https://thunderbet.co.ke
+- Backend: https://thunderbetbackend.co.ke
 
 ## Verification Checklist
 

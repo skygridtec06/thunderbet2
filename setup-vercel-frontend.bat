@@ -15,7 +15,7 @@ echo Setting VITE_SUPABASE_ANON_KEY...
 npx vercel env add VITE_SUPABASE_ANON_KEY sb_publishable_0fZX79f60ICu49RsHlNFUw_QMa1M_r4 --environment production --yes
 
 echo Setting VITE_API_URL (Backend URL)...
-npx vercel env add VITE_API_URL https://thunderbet-backend.vercel.app --environment production --yes
+npx vercel env add VITE_API_URL https://thunderbetbackend.co.ke --environment production --yes
 
 echo.
 echo ✅ Frontend environment variables added!

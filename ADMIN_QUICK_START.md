@@ -2,7 +2,7 @@
 
 ## Login
 
-1. Go to: **https://thunderbet2.vercel.app**
+1. Go to: **https://thunderbet.co.ke**
 2. Click **Login**
 3. Enter credentials:
    - Phone: **0714945142**
@@ -190,9 +190,9 @@ The admin portal has 5 main tabs:
 5. Contact development team with error message
 
 **Emergency Contacts:**
-- Backend: https://thunderbet-backend.vercel.app
+- Backend: https://thunderbetbackend.co.ke
 - Database: Supabase dashboard
-- Frontend: thunderbet2.vercel.app
+- Frontend: thunderbet.co.ke
 
 ## Important Notes
 
@@ -279,7 +279,7 @@ Ready to go! 🚀
 
 ---
 
-**Portal:** https://thunderbet2.vercel.app/muleiadmin
+**Portal:** https://thunderbet.co.ke/muleiadmin
 **Admin Phone:** 0714945142
 **Admin Password:** 4306
 **Support:** Check console errors or Vercel logs

@@ -12,7 +12,7 @@ async function verify() {
   console.log('   • To: displayGame.status !== "live" (correct)');
   console.log();
   console.log('🎯 How to test:');
-  console.log('   1. Go to https://thunderbet2.vercel.app');
+  console.log('   1. Go to https://thunderbet.co.ke');
   console.log('   2. Scroll to "Upcoming Matches" section');
   console.log('   3. Find the Northern Storm vs Rampage Fc match');
   console.log('   4. Tap any odds (1, X, or 2)');

@@ -26,7 +26,7 @@ The **Add Event** button was failing because `adminPhone` was not being retrieve
 ## Verification Steps
 
 ### Step 1: Refresh Frontend
-1. Go to https://thunderbet2.vercel.app
+1. Go to https://thunderbet.co.ke
 2. Force refresh (Ctrl+Shift+R on Windows, Cmd+Shift+R on Mac)
 3. Wait 30 seconds for Vercel to deploy the new code
 
@@ -97,7 +97,7 @@ In DevTools:
 ### Issue: Getting Network Error in console
 **Solution:**
 1. Check if backend server is running
-2. Go to https://thunderbet-backend.vercel.app/api/health
+2. Go to https://thunderbetbackend.co.ke/api/health
 3. Should see: `{"status":"ok"}`
 4. If not, backend needs to be redeployed
 

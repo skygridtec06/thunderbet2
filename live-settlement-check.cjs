@@ -1,4 +1,4 @@
-const API = 'https://thunderbet-backend.vercel.app';
+const API = 'https://thunderbetbackend.co.ke';
 
 async function run() {
   const phone = `+2547${Math.floor(10000000 + Math.random() * 89999999)}`;

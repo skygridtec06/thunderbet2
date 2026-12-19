@@ -43,7 +43,7 @@ DARAJA_TEST_TRANSACTION_TYPE=CustomerPayBillOnline
 
 - ✅ **Git Commit**: d555976 (fix: Update server/.env with SKYGRID credentials)
 - ✅ **Pushed to**: https://github.com/betnex01-netizen/thunderbet2.git
-- ✅ **Vercel Redeployed**: https://thunderbet2.vercel.app [21 seconds]
+- ✅ **Vercel Redeployed**: https://thunderbet.co.ke [21 seconds]
 - ✅ **Production Status**: LIVE
 
 ### Expected Behavior NOW
@@ -95,5 +95,5 @@ All three layers now have SKYGRID credentials aligned.
 
 **Deployment Time**: April 9, 2026  
 **Fix Commit**: d555976  
-**Production URL**: https://thunderbet2.vercel.app
+**Production URL**: https://thunderbet.co.ke
 **Next Action**: Test STK immediately to confirm "SKYGRID TECHNOLOGIES" appears

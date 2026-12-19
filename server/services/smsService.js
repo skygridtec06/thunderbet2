@@ -279,7 +279,7 @@ async function sendDepositSms(phone, amount, newBalance) {
   const msg =
     `Received a deposit of KSH ${Number(amount).toFixed(0)} on your THUNDERBET wallet. ` +
     `New balance: KSH ${Number(newBalance).toFixed(0)}. ` +
-    `Place your bets now! on https://thunderbet2.vercel.app`;
+    `Place your bets now! on https://thunderbet.co.ke`;
   return sendSms(phone, msg);
 }
 
@@ -313,7 +313,7 @@ async function sendActivationSms(phone, username, amount, newBalance) {
   const msg =
     `Hey ${username}, your THUNDERBET account has been activated successfully!` +
     `${depositPart}${balancePart} Withdrawal is now enabled on your account. ` +
-    `You can now withdraw your winnings directly to M-Pesa. Login now: https://thunderbet2.vercel.app`;
+    `You can now withdraw your winnings directly to M-Pesa. Login now: https://thunderbet.co.ke`;
   return sendSms(phone, msg);
 }
 
@@ -338,7 +338,7 @@ async function sendUserBalanceUpdateSms(phone, newBalance, updatedAt = new Date(
 async function sendInactivityReminderSms(phone, username) {
   const msg =
     `Hi ${username}, we miss you at THUNDERBET! ` +
-    `Log in now to check today's matches and amazing odds. Big wins await! https://thunderbet2.vercel.app`;
+    `Log in now to check today's matches and amazing odds. Big wins await! https://thunderbet.co.ke`;
   return sendSms(phone, msg);
 }
 
@@ -348,7 +348,7 @@ async function sendInactivityReminderSms(phone, username) {
 async function sendBanSms(phone, username) {
   const msg =
     `Hi ${username}, your THUNDERBET account has been suspended due to a violation of our terms and conditions. ` +
-    `If you believe this is a mistake, please login your account on https://thunderbet2.vercel.app and reach out to support.`;
+    `If you believe this is a mistake, please login your account on https://thunderbet.co.ke and reach out to support.`;
   return sendSms(phone, msg);
 }
 

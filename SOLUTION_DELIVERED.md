@@ -40,8 +40,8 @@ The admin portal was adding games, updating scores, and modifying user data, but
 ### 3. Deployment ✅
 
 **Infrastructure:**
-- Frontend: https://thunderbet2.vercel.app
-- Backend: https://thunderbet-backend.vercel.app
+- Frontend: https://thunderbet.co.ke
+- Backend: https://thunderbetbackend.co.ke
 
 **Changes Deployed:**
 - All code committed to GitHub
@@ -218,7 +218,7 @@ Functions Updated: 15+
 ```
 Phone: 0714945142
 Password: 4306
-Portal: https://thunderbet2.vercel.app/muleiadmin
+Portal: https://thunderbet.co.ke/muleiadmin
 ```
 
 ## Performance
@@ -346,6 +346,6 @@ The system is ready for production use.
 
 **Implementation Date:** January 2024
 **Status:** ✅ Live on Production
-**Frontend:** https://thunderbet2.vercel.app
-**Backend:** https://thunderbet-backend.vercel.app
-**Admin Portal:** https://thunderbet2.vercel.app/muleiadmin (0714945142 / 4306)
+**Frontend:** https://thunderbet.co.ke
+**Backend:** https://thunderbetbackend.co.ke
+**Admin Portal:** https://thunderbet.co.ke/muleiadmin (0714945142 / 4306)

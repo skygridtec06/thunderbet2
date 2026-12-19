@@ -95,7 +95,7 @@ SUPABASE_SERVICE_KEY=<your-service-key>
 
 ### Step 4: Test the Flow
 
-1. Go to https://thunderbet2.vercel.app/signup
+1. Go to https://thunderbet.co.ke/signup
 2. Sign up with new user (e.g., phone: 254711111111)
 3. Check console - should see "Signup successful"
 4. Go to [Supabase Dashboard](https://app.supabase.com)
@@ -154,7 +154,7 @@ Admin changes sync through database
 ```
 VITE_SUPABASE_URL = https://tbwizuylvjsckudxcfwd.supabase.co
 VITE_SUPABASE_ANON_KEY = sb_publishable_0fZX79f60ICu49RsHlNFUw_QMa1M_r4
-VITE_API_URL = https://thunderbet-backend.vercel.app
+VITE_API_URL = https://thunderbetbackend.co.ke
 ```
 
 ### Vercel Backend (server)
@@ -165,7 +165,7 @@ PAYHERO_API_KEY = [your-payhero-key]
 PAYHERO_API_SECRET = [your-payhero-secret]
 PAYHERO_ACCOUNT_ID = 3398
 NODE_ENV = production
-CALLBACK_URL = https://thunderbet-backend.vercel.app/api/callbacks
+CALLBACK_URL = https://thunderbetbackend.co.ke/api/callbacks
 ```
 
 ---

@@ -31,7 +31,7 @@ $payload = [
     "channel_id" => $channel_id,
     "provider" => "m-pesa",
     "external_reference" => $external_ref,
-    "callback_url" => "https://thunderbet2.vercel.app/pay/callback.php"
+    "callback_url" => "https://thunderbet.co.ke/pay/callback.php"
 ];
 
 echo "Request Payload:\n";

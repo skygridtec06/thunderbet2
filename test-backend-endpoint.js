@@ -1,5 +1,5 @@
 // Test backend endpoint connectivity
-const backendUrl = 'https://thunderbet-backend.vercel.app/';
+const backendUrl = 'https://thunderbetbackend.co.ke/';
 
 console.log('🧪 Testing Backend Endpoints\n');
 console.log(`Backend URL: ${backendUrl}\n`);
@@ -12,7 +12,7 @@ async function testEndpoint(endpoint, method = 'GET', body = null) {
       method: method,
       headers: {
         'Content-Type': 'application/json',
-        'Origin': 'https://thunderbet2.vercel.app'
+        'Origin': 'https://thunderbet.co.ke'
       }
     };
     

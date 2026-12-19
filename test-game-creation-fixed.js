@@ -2,7 +2,7 @@
  * Test the fixed game creation endpoint
  */
 
-const apiUrl = 'https://thunderbet-backend.vercel.app/';
+const apiUrl = 'https://thunderbetbackend.co.ke/';
 const adminPhone = '0714945142';
 
 async function testGameCreation() {

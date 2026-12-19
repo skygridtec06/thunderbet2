@@ -1,4 +1,4 @@
-const API_URL = 'https://thunderbet-backend.vercel.app/api/admin/calculate-user-balances';
+const API_URL = 'https://thunderbetbackend.co.ke/api/admin/calculate-user-balances';
 const ADMIN_PHONE = '0799880000'; // This should be the admin phone number
 
 async function calculateUserBalances() {

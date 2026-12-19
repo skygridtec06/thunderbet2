@@ -57,8 +57,8 @@ async function verify() {
   const tests = [
     ['http://localhost:5000/api/health', 'Local: Health Check'],
     ['http://localhost:5000/api/diagnostics', 'Local: Diagnostics'],
-    ['https://thunderbet-backend.vercel.app/api/health', 'Production: Health Check'],
-    ['https://thunderbet-backend.vercel.app/api/admin/games', 'Production: Games Endpoint'],
+    ['https://thunderbetbackend.co.ke/api/health', 'Production: Health Check'],
+    ['https://thunderbetbackend.co.ke/api/admin/games', 'Production: Games Endpoint'],
   ];
   
   const results = [];

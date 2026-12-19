@@ -12,7 +12,7 @@
 import fetch from 'node-fetch';
 import { setTimeout as sleep } from 'timers/promises';
 
-const API_URL = process.env.API_URL || 'https://thunderbet-backend.vercel.app';
+const API_URL = process.env.API_URL || 'https://thunderbetbackend.co.ke';
 
 class MarketDiagnostic {
   constructor() {

@@ -44,10 +44,10 @@ Status: PASSED (200 OK)
 Response: {
   "server_status": "running",
   "cors_origins": [
-    "https://thunderbet2.vercel.app",
+    "https://thunderbet.co.ke",
     "https://thunderbet-server.vercel.app",
-    "https://thunderbet2.vercel.app",
-    "https://thunderbet2.vercel.app",
+    "https://thunderbet.co.ke",
+    "https://thunderbet.co.ke",
     "http://localhost:8080",
     "http://localhost:3000"
   ],
@@ -82,9 +82,9 @@ Logs: ✅ Test endpoint called - router is working!
 
 ### 6. ✅ CORS CONFIGURATION TEST
 ```
-Origin: https://thunderbet2.vercel.app
+Origin: https://thunderbet.co.ke
 Status: PASSED
-Logs: [CORS] ✅ Origin allowed (in whitelist): https://thunderbet2.vercel.app
+Logs: [CORS] ✅ Origin allowed (in whitelist): https://thunderbet.co.ke
 ```
 
 ### 7. ✅ ADMIN AUTHENTICATION MIDDLEWARE
@@ -116,10 +116,10 @@ Details:
 **Status: ✅ WORKING CORRECTLY**
 
 Allowed Origins:
-- ✅ https://thunderbet2.vercel.app
+- ✅ https://thunderbet.co.ke
 - ✅ https://thunderbet-server.vercel.app
-- ✅ https://thunderbet2.vercel.app
-- ✅ https://thunderbet2.vercel.app
+- ✅ https://thunderbet.co.ke
+- ✅ https://thunderbet.co.ke
 - ✅ http://localhost:8080
 - ✅ http://localhost:3000
 - ✅ All *.vercel.app subdomains (preview deployments)
@@ -182,7 +182,7 @@ ee993bb - FIX: Remove syntax error - duplicate closing brace in server.js
 ## 📝 NEXT STEPS
 
 1. ✅ Wait for Vercel deployment to complete (2-3 minutes)
-2. ✅ Test production endpoints at https://thunderbet-backend.vercel.app
+2. ✅ Test production endpoints at https://thunderbetbackend.co.ke
 3. ✅ Verify admin panel loads without CORS errors
 4. ✅ Monitor server logs for any production issues
 

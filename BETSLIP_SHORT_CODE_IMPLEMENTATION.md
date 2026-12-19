@@ -1,7 +1,7 @@
 # Betslip Short Code Sharing Implementation
 
 ## Overview
-This implementation changes the betslip sharing format from `https://thunderbet2.vercel.app/?picks=base64_encoded` to `https://thunderbet2.vercel.app/nnnnn` where `nnnnn` is a 6-character random alphanumeric code (mix of uppercase, lowercase, and numbers).
+This implementation changes the betslip sharing format from `https://thunderbet.co.ke/?picks=base64_encoded` to `https://thunderbet.co.ke/nnnnn` where `nnnnn` is a 6-character random alphanumeric code (mix of uppercase, lowercase, and numbers).
 
 ## Changes Made
 
@@ -10,7 +10,7 @@ This implementation changes the betslip sharing format from `https://thunderbet2
    - Accepts: `{ selections: BetSlipItem[] }`
    - Generates: Random 6-character alphanumeric code
    - Stores: Betslip data in `betslip_shares` table
-   - Returns: `{ success: true, code: "abc123", link: "https://thunderbet2.vercel.app/abc123" }`
+   - Returns: `{ success: true, code: "abc123", link: "https://thunderbet.co.ke/abc123" }`
    - Location: `server/routes/bets.routes.js` and `server/server/routes/bets.routes.js`
 
 2. **New Endpoint: GET `/api/bets/betslip/:code`**
@@ -100,7 +100,7 @@ After backend is deployed, deploy frontend to `thunderbetclonefinal` project:
 # Frontend will automatically pull updated code from GitHub
 ```
 
-Verify: Visit `https://thunderbet2.vercel.app` and test admin betslip sharing
+Verify: Visit `https://thunderbet.co.ke` and test admin betslip sharing
 
 ## Testing
 
@@ -108,11 +108,11 @@ Verify: Visit `https://thunderbet2.vercel.app` and test admin betslip sharing
 1. **Admin shares betslip:**
    - Select bets in betting slip
    - Click "Share" button
-   - Toast shows generated link (e.g., `https://thunderbet2.vercel.app/aB3xYz`)
+   - Toast shows generated link (e.g., `https://thunderbet.co.ke/aB3xYz`)
    - Link is copied to clipboard
 
 2. **User opens shared link:**
-   - Visit `https://thunderbet2.vercel.app/aB3xYz`
+   - Visit `https://thunderbet.co.ke/aB3xYz`
    - Betting slip auto-populates with shared selections
    - Can place bet or share again
 

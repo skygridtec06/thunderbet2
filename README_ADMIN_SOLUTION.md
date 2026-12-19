@@ -239,8 +239,8 @@ cb433bf - Fix: Integrate admin functions with backend API for data persistence
 ```
 
 ### Deployment Targets
-- **Frontend:** https://thunderbet2.vercel.app
-- **Backend:** https://thunderbet-backend.vercel.app
+- **Frontend:** https://thunderbet.co.ke
+- **Backend:** https://thunderbetbackend.co.ke
 - **Repository:** https://github.com/betnex01-netizen/thunderbet2
 
 ### Status
@@ -253,7 +253,7 @@ cb433bf - Fix: Integrate admin functions with backend API for data persistence
 ## Admin Access
 
 ```
-URL:      https://thunderbet2.vercel.app/muleiadmin
+URL:      https://thunderbet.co.ke/muleiadmin
 Phone:    0714945142
 Password: 4306
 ```
@@ -474,9 +474,9 @@ See: **ADMIN_API_FIX.md**
 
 ## Contact & Support
 
-- **Frontend:** https://thunderbet2.vercel.app
-- **Backend:** https://thunderbet-backend.vercel.app
-- **Admin Portal:** https://thunderbet2.vercel.app/muleiadmin
+- **Frontend:** https://thunderbet.co.ke
+- **Backend:** https://thunderbetbackend.co.ke
+- **Admin Portal:** https://thunderbet.co.ke/muleiadmin
 - **Repository:** https://github.com/betnex01-netizen/thunderbet2
 
 ## Conclusion

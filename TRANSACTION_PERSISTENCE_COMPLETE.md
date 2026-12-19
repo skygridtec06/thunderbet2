@@ -110,12 +110,12 @@ Fixed transaction storage, retrieval, and admin search functionality. Users can 
 ## 🌐 Deployment Status
 
 ### Frontend (Vercel)
-- **URL**: https://thunderbet2.vercel.app
+- **URL**: https://thunderbet.co.ke
 - **Status**: ✅ Live
 - **Changes**: AdminPortal with search tab deployed
 
 ### Backend Server (Vercel)
-- **URL**: https://thunderbet-backend.vercel.app
+- **URL**: https://thunderbetbackend.co.ke
 - **Status**: ✅ Live
 - **New Endpoints**:
   - GET `/api/admin/transactions/user/:userId`

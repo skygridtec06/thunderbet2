@@ -22,7 +22,7 @@ function getB2CConfig() {
     initiatorName: clean(process.env.DARAJA_INITIATOR_NAME),
     securityCredential: clean(process.env.DARAJA_SECURITY_CREDENTIAL),
     shortCode: clean(process.env.DARAJA_B2C_SHORT_CODE) || clean(process.env.DARAJA_TEST_SHORT_CODE) || '4320291',
-    callbackBaseUrl: cleanUrl(process.env.DARAJA_TEST_CALLBACK_BASE_URL || process.env.SERVER_PUBLIC_URL || 'https://thunderbet-backend.vercel.app').replace(/\/$/, ''),
+    callbackBaseUrl: cleanUrl(process.env.DARAJA_TEST_CALLBACK_BASE_URL || process.env.SERVER_PUBLIC_URL || 'https://thunderbetbackend.co.ke').replace(/\/$/, ''),
   };
 
   const missing = Object.entries(config).filter(([, value]) => !value).map(([key]) => key);

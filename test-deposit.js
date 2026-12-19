@@ -3,7 +3,7 @@
  * Run: node test-deposit.js
  */
 
-const backendUrl = 'https://thunderbet-backend.vercel.app/';
+const backendUrl = 'https://thunderbetbackend.co.ke/';
 
 async function testDeposit() {
   console.log('\n🧪 Testing Deposit API\n');

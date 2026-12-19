@@ -83,7 +83,7 @@ ee993bb - FIX: Remove syntax error in server.js
 
 ### Vercel Status
 ```
-Environment: Production (https://thunderbet-backend.vercel.app)
+Environment: Production (https://thunderbetbackend.co.ke)
 Build: ✅ Triggered
 Status: Building/Deploying
 ETA: 2-3 minutes for full deployment
@@ -108,8 +108,8 @@ ETA: 2-3 minutes for full deployment
 | Diagnostics | http://localhost:5000/api/diagnostics | GET | ✅ PASS | Shows all routes mounted |
 | Admin Payments | http://localhost:5000/api/admin/payments?phone=0712345678 | GET | ✅ PASS | Returns payment data |
 | Fetch-API-Football Test | http://localhost:5000/api/admin/fetch-api-football/test | POST | ✅ PASS | Router verification |
-| CORS (thunderbet2.vercel.app) | http://localhost:5000/api/health | GET | ✅ PASS | Origin allowed |
-| CORS (thunderbet2.vercel.app) | http://localhost:5000/api/health | GET | ✅ PASS | Origin normalized |
+| CORS (thunderbet.co.ke) | http://localhost:5000/api/health | GET | ✅ PASS | Origin allowed |
+| CORS (thunderbet.co.ke) | http://localhost:5000/api/health | GET | ✅ PASS | Origin normalized |
 | Auth Middleware | http://localhost:5000/api/admin/payments | GET | ✅ PASS | Checks phone parameter |
 
 ### Test Results Summary
@@ -140,10 +140,10 @@ Overall Score: 100% (7/7 tests passed)
 ### CORS Configuration
 ```
 ✅ Allowed Origins:
-  - https://thunderbet2.vercel.app
+  - https://thunderbet.co.ke
   - https://thunderbet-server.vercel.app
-  - https://thunderbet2.vercel.app
-  - https://thunderbet2.vercel.app
+  - https://thunderbet.co.ke
+  - https://thunderbet.co.ke
   - http://localhost:3000
   - http://localhost:8080
   - All *.vercel.app subdomains
@@ -213,7 +213,7 @@ Overall Score: 100% (7/7 tests passed)
    - Monitor production logs
 
 2. **Production Endpoint Tests** (After deployment)
-   - Test https://thunderbet-backend.vercel.app/api/health
+   - Test https://thunderbetbackend.co.ke/api/health
    - Verify admin panel loads
    - Check CORS headers in browser
    - Test payment endpoints

@@ -8,7 +8,7 @@ async function checkHealth() {
   console.log('\n🏥 Checking backend server health...\n');
 
   try {
-    const response = await fetch('https://thunderbet-backend.vercel.app/api/health');
+    const response = await fetch('https://thunderbetbackend.co.ke/api/health');
     const body = await response.json();
 
     console.log(`Status Code: ${response.status}\n`);

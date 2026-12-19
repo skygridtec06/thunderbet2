@@ -3,12 +3,12 @@
 ## Deployment Status
 
 ### Frontend
-- **URL:** https://thunderbet2.vercel.app
+- **URL:** https://thunderbet.co.ke
 - **Status:** ✅ Deployed and Live
 - **Last Commit:** a0bef3d - Add dual admin support
 
 ### Backend API
-- **URL:** https://thunderbet-backend.vercel.app
+- **URL:** https://thunderbetbackend.co.ke
 - **Status:** ✅ Deployed and Live
 - **Key Endpoint:** `GET /api/admin/users` - Fetch all admin users
 
@@ -49,7 +49,7 @@ Status:   ✅ Active in Supabase
 
 ## How to Login as Admin
 
-1. **Go to:** https://thunderbet2.vercel.app
+1. **Go to:** https://thunderbet.co.ke
 2. **Click:** Login (if not already on login page)
 3. **Enter Phone & Password:**
    - **Option 1:** 0714945142 / 4306 (muleiadmin)

@@ -142,15 +142,15 @@ See: [TESTING_ADMIN_PERSISTENCE.md](TESTING_ADMIN_PERSISTENCE.md)
 ✅ Pushed to GitHub: https://github.com/betnex01-netizen/thunderbet2
 
 ✅ Auto-deployed to Vercel:
-- Frontend: https://thunderbet2.vercel.app
-- Backend: https://thunderbet-backend.vercel.app
+- Frontend: https://thunderbet.co.ke
+- Backend: https://thunderbetbackend.co.ke
 
 ## Admin Credentials
 
 ```
 Phone: 0714945142
 Password: 4306
-Portal: https://thunderbet2.vercel.app/muleiadmin
+Portal: https://thunderbet.co.ke/muleiadmin
 ```
 
 ## API Documentation
@@ -272,5 +272,5 @@ The system is ready for production use.
 
 **Last Updated:** January 2024
 **Status:** ✅ Complete and Deployed
-**Backend:** https://thunderbet-backend.vercel.app
-**Frontend:** https://thunderbet2.vercel.app
+**Backend:** https://thunderbetbackend.co.ke
+**Frontend:** https://thunderbet.co.ke

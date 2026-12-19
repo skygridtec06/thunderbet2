@@ -5,7 +5,7 @@
 
 import fetch from 'node-fetch';
 
-const API_URL = process.env.API_URL || 'https://thunderbet-backend.vercel.app';
+const API_URL = process.env.API_URL || 'https://thunderbetbackend.co.ke';
 
 async function testMarketSave() {
   try {

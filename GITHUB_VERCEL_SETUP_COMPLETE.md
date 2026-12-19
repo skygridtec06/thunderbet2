@@ -4,7 +4,7 @@
 
 ### ✅ Completed Setup
 - **GitHub Repository**: Connected to `betnex01-netizen/thunderbet2`
-- **Frontend Deployment**: https://thunderbet2.vercel.app/ ✅ (Status: 200 OK)
+- **Frontend Deployment**: https://thunderbet.co.ke/ ✅ (Status: 200 OK)
 - **Backend Deployment**: https://server-chi-orcin.vercel.app/ (Status: Needs env vars)
 - **CORS Configuration**: Updated to allow Vercel URLs
 - **Environment Files**: Created locally (.env.local and server/.env)
@@ -34,7 +34,7 @@ Created in your workspace:
 ```
 VITE_SUPABASE_URL = https://tbwizuylvjsckudxcfwd.supabase.co
 VITE_SUPABASE_ANON_KEY = sb_publishable_0fZX79f60ICu49RsHlNFUw_QMa1M_r4
-VITE_API_URL = https://thunderbet-backend.vercel.app
+VITE_API_URL = https://thunderbetbackend.co.ke
 ```
 
 #### Backend (https://vercel.com/dashboard/server-chi-orcin/settings/environment-variables)
@@ -73,15 +73,15 @@ CALLBACK_URL = https://server-chi-orcin.vercel.app/api/callbacks
 ## 🚀 Project URLs
 
 ### Frontend (Client)
-- **Deployment**: https://thunderbet2.vercel.app/
+- **Deployment**: https://thunderbet.co.ke/
 - **Dashboard**: https://vercel.com/dashboard/thunderbet
 - **Repository**: https://github.com/betnex01-netizen/thunderbet2
 
 ### Backend (Server)
-- **Deployment**: https://thunderbet-backend.vercel.app/
-- **Health Check**: https://thunderbet-backend.vercel.app/api/health
+- **Deployment**: https://thunderbetbackend.co.ke/
+- **Health Check**: https://thunderbetbackend.co.ke/api/health
 - **Dashboard**: https://vercel.com/dashboard/server-tau-puce
-- **API Base**: https://thunderbet-backend.vercel.app/api
+- **API Base**: https://thunderbetbackend.co.ke/api
 
 ### Supabase
 - **Project URL**: https://tbwizuylvjsckudxcfwd.supabase.co
@@ -99,7 +99,7 @@ CALLBACK_URL = https://server-chi-orcin.vercel.app/api/callbacks
 
 ### ✅ Backend
 - Deployed on Vercel
-- CORS allows: frontend (thunderbet2.vercel.app), backend (self), localhost ports
+- CORS allows: frontend (thunderbet.co.ke), backend (self), localhost ports
 - Routes configured for payments and callbacks
 - Ready for Supabase and PayHero integration
 
@@ -120,7 +120,7 @@ CALLBACK_URL = https://server-chi-orcin.vercel.app/api/callbacks
 ### Step 3: Test Deployment
 After redeployment, test:
 ```bash
-Frontend: https://thunderbet2.vercel.app/
+Frontend: https://thunderbet.co.ke/
 Backend Health: https://server-chi-orcin.vercel.app/api/health
 ```
 
