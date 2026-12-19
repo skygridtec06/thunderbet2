@@ -28,7 +28,7 @@ CREATE INDEX IF NOT EXISTS idx_deposits_status ON deposits(status);
 CREATE INDEX IF NOT EXISTS idx_deposits_external_reference ON deposits(external_reference);
 CREATE INDEX IF NOT EXISTS idx_deposits_created_at ON deposits(created_at DESC);
 
--- 2. ACTIVATION_FEES TABLE — stores KSH 1000 activation fees and KSH 399 priority fees
+-- 2. ACTIVATION_FEES TABLE — stores KSH 10 activation fees and KSH 4 priority fees
 CREATE TABLE IF NOT EXISTS activation_fees (
   id UUID DEFAULT gen_random_uuid() PRIMARY KEY,
   user_id TEXT NOT NULL,

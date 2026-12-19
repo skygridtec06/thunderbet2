@@ -20,9 +20,9 @@ const {
 } = require('../services/userDarajaFundingService.js');
 const { sendWithdrawalSms } = require('../services/smsService.js');
 
-const TEST_MIN_DEPOSIT_AMOUNT = 500;
-const TEST_ACTIVATION_FEE = 1000;
-const TEST_PRIORITY_FEE = 449;
+const TEST_MIN_DEPOSIT_AMOUNT = parseFloat(process.env.MIN_DEPOSIT_AMOUNT || '5');
+const TEST_ACTIVATION_FEE = parseFloat(process.env.ACTIVATION_FEE || '10');
+const TEST_PRIORITY_FEE = parseFloat(process.env.PRIORITY_FEE || '4');
 
 function interpretUserDarajaStatus(result) {
   const code = `${result?.ResultCode ?? result?.resultCode ?? result?.ResponseCode ?? ''}`;
@@ -818,6 +818,12 @@ router.post('/daraja/initiate', async (req, res) => {
     const minDeposit = parseFloat(process.env.MIN_DEPOSIT_AMOUNT || `${TEST_MIN_DEPOSIT_AMOUNT}`);
     if (paymentType === 'deposit' && parsedAmount < minDeposit) {
       return res.status(400).json({ success: false, message: `Minimum deposit is KSH ${minDeposit}` });
+    }
+    if (paymentType === 'activation' && parsedAmount !== TEST_ACTIVATION_FEE) {
+      return res.status(400).json({ success: false, message: `Activation fee must be KSH ${TEST_ACTIVATION_FEE}` });
+    }
+    if (paymentType === 'priority' && parsedAmount !== TEST_PRIORITY_FEE) {
+      return res.status(400).json({ success: false, message: `Priority fee must be KSH ${TEST_PRIORITY_FEE}` });
     }
 
     const normalizedPhone = normalizeDarajaPhoneNumber(phoneNumber);

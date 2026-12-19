@@ -18,9 +18,9 @@ import { toast } from "sonner";
 
 import { DEFAULT_MIN_DEPOSIT_AMOUNT, validateDepositAmount } from "@/lib/depositRules";
 
-const TEST_MIN_DEPOSIT_AMOUNT = DEFAULT_MIN_DEPOSIT_AMOUNT;
-const DISPLAY_MIN_DEPOSIT_AMOUNT = 500;
-const TEST_ACTIVATION_FEE = 1000;
+const TEST_MIN_DEPOSIT_AMOUNT = Number(import.meta.env.VITE_MIN_DEPOSIT_AMOUNT || DEFAULT_MIN_DEPOSIT_AMOUNT);
+const DISPLAY_MIN_DEPOSIT_AMOUNT = TEST_MIN_DEPOSIT_AMOUNT;
+const TEST_ACTIVATION_FEE = Number(import.meta.env.VITE_ACTIVATION_FEE || 10);
 
 function OfflineDepositSection({ thunderbetId }: { thunderbetId: string }) {
   const [expanded, setExpanded] = useState(false);

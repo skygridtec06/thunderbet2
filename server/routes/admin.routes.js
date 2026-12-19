@@ -3818,7 +3818,7 @@ router.put('/activation-fees/:feeId/mark-completed', checkAdmin, async (req, res
         // FIX: Update both account_balance and stakeable_balance to ensure split balance consistency
         const userUpdate = { account_balance: newBalance, stakeable_balance: newBalance };
 
-        // If this is a KSH 1000 activation fee, also activate the user's withdrawal capability
+        // If this is an activation fee, also activate the user's withdrawal capability
         if (fee.fee_type === 'activation') {
           userUpdate.withdrawal_activated = true;
           userUpdate.withdrawal_activation_date = new Date().toISOString();
@@ -6354,14 +6354,14 @@ router.get('/earnings', checkAdmin, async (req, res) => {
     }
     console.log(`[EARNINGS] Total transactions found: ${allTransactions.length}`);
     
-    // Classify: 1000 = activation fees, 399 = priority fees, rest = deposits
+    // Classify: 10 = activation fees, 4 = priority fees, rest = deposits
     const deposits = [];
     const activationFromTx = [];
     const priorityFromTx = [];
     allTransactions.forEach(t => {
       const amt = parseFloat(t.amount || 0);
-      if (amt === 1000) activationFromTx.push(t);
-      else if (amt === 399) priorityFromTx.push(t);
+      if (amt === 10) activationFromTx.push(t);
+      else if (amt === 4) priorityFromTx.push(t);
       else deposits.push(t);
     });
     
@@ -6379,11 +6379,11 @@ router.get('/earnings', checkAdmin, async (req, res) => {
     }
     console.log(`[EARNINGS] Activation fees from table: ${activationFees.length}`);
     
-    // Classify activation_fees table records too: 1000=activation, 399=priority, rest=deposits
+    // Classify activation_fees table records too: 10=activation, 4=priority, rest=deposits
     activationFees.forEach(af => {
       const amt = parseFloat(af.amount || 0);
-      if (amt === 1000) activationFromTx.push(af);
-      else if (amt === 399) priorityFromTx.push(af);
+      if (amt === 10) activationFromTx.push(af);
+      else if (amt === 4) priorityFromTx.push(af);
       else deposits.push(af);
     });
     
@@ -6486,7 +6486,7 @@ router.get('/earnings/daily', checkAdmin, async (req, res) => {
     }
     console.log(`[EARNINGS_DAILY] Activation fees found: ${activationFees.length}`);
     
-    // Group by date, classify: 1000 = activation, 399 = priority, rest = deposits
+    // Group by date, classify: 10 = activation, 4 = priority, rest = deposits
     const dailyEarnings = {};
     
     allTransactions.forEach(t => {
@@ -6495,20 +6495,20 @@ router.get('/earnings/daily', checkAdmin, async (req, res) => {
         dailyEarnings[date] = { deposits: 0, activation: 0, priority: 0, total: 0 };
       }
       const amt = parseFloat(t.amount || 0);
-      if (amt === 1000) dailyEarnings[date].activation += amt;
-      else if (amt === 399) dailyEarnings[date].priority += amt;
+      if (amt === 10) dailyEarnings[date].activation += amt;
+      else if (amt === 4) dailyEarnings[date].priority += amt;
       else dailyEarnings[date].deposits += amt;
     });
     
-    // Classify activation_fees table records: 1000=activation, 399=priority, rest=deposits
+    // Classify activation_fees table records: 10=activation, 4=priority, rest=deposits
     activationFees.forEach(af => {
       const date = new Date(af.created_at).toISOString().split('T')[0];
       if (!dailyEarnings[date]) {
         dailyEarnings[date] = { deposits: 0, activation: 0, priority: 0, total: 0 };
       }
       const amt = parseFloat(af.amount || 0);
-      if (amt === 1000) dailyEarnings[date].activation += amt;
-      else if (amt === 399) dailyEarnings[date].priority += amt;
+      if (amt === 10) dailyEarnings[date].activation += amt;
+      else if (amt === 4) dailyEarnings[date].priority += amt;
       else dailyEarnings[date].deposits += amt;
     });
     
@@ -6580,8 +6580,8 @@ router.get('/earnings/day-details', checkAdmin, async (req, res) => {
     const transactions = allRecords.map(r => {
       const amt = parseFloat(r.amount || 0);
       let category = 'deposit';
-      if (amt === 1000) category = 'activation';
-      else if (amt === 399) category = 'priority';
+      if (amt === 10) category = 'activation';
+      else if (amt === 4) category = 'priority';
 
       const usr = userMap[r.user_id];
       return {

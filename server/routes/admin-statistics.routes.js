@@ -308,8 +308,8 @@ router.get('/overview', checkAdmin, async (req, res) => {
       const deposits = [], activationAmounts = [], priorityAmounts = [];
       for (const row of [...recentTransactions, ...recentActivationFees]) {
         const amt = parseFloat(row.amount || 0);
-        if (amt === 1000) activationAmounts.push(amt);
-        else if (amt === 399) priorityAmounts.push(amt);
+        if (amt === 10) activationAmounts.push(amt);
+        else if (amt === 4) priorityAmounts.push(amt);
         else deposits.push(amt);
       }
       const totalDeposits = deposits.reduce((sum, a) => sum + a, 0);
