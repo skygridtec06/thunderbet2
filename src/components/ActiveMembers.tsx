@@ -6,6 +6,7 @@ import { usePresence } from "@/context/PresenceContext";
 import { Badge } from "@/components/ui/badge";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { useUserManagement } from "@/context/UserManagementContext";
+import { getApiBaseUrl } from "@/lib/api";
 
 interface UserPresence {
   id: string;
@@ -32,7 +33,7 @@ export function ActiveMembers() {
   const [isOpen, setIsOpen] = useState(false);
   const [refreshing, setRefreshing] = useState(false);
 
-  const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+  const apiUrl = getApiBaseUrl();
 
   const handleRefresh = async () => {
     setRefreshing(true);

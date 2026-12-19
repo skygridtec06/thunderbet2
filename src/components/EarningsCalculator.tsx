@@ -5,6 +5,7 @@ import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
 import { DollarSign, Calendar, RefreshCw, Download, X, Loader2 } from 'lucide-react';
 import { useUser } from '@/context/UserContext';
+import { getApiBaseUrl } from '@/lib/api';
 
 interface EarningsData {
   startDate: string;
@@ -63,7 +64,7 @@ export function EarningsCalculator() {
   const fetchEarnings = async (start: string, end: string) => {
     setLoading(true);
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+      const apiUrl = getApiBaseUrl();
       const summaryResponse = await fetch(
         `${apiUrl}/api/admin/earnings?startDate=${start}&endDate=${end}&phone=${adminPhone}`,
         { headers: { 'Content-Type': 'application/json' }, method: 'GET' }
@@ -83,7 +84,7 @@ export function EarningsCalculator() {
 
     // Fetch daily breakdown (optional)
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+      const apiUrl = getApiBaseUrl();
       const dailyResponse = await fetch(
         `${apiUrl}/api/admin/earnings/daily?startDate=${start}&endDate=${end}&phone=${adminPhone}`,
         { headers: { 'Content-Type': 'application/json' }, method: 'GET' }
@@ -107,7 +108,7 @@ export function EarningsCalculator() {
     setDayLoading(true);
     setDayTransactions([]);
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+      const apiUrl = getApiBaseUrl();
       const res = await fetch(
         `${apiUrl}/api/admin/earnings/day-details?date=${date}&phone=${adminPhone}`,
         { headers: { 'Content-Type': 'application/json' }, method: 'GET' }

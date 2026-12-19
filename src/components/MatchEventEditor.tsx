@@ -6,6 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { Plus, Trash2, Edit2, Save, X, Clock, CheckCircle, AlertCircle, Zap } from "lucide-react";
 import { formatDateInEAT, formatTimeInEAT } from "@/lib/timezoneFormatter";
+import { getApiBaseUrl } from "@/lib/api";
 import {
   buildUtcIsoFromEatDateTime,
   estimateMatchEventClockAnchor,
@@ -102,7 +103,7 @@ export function MatchEventEditor({ gameId, gameName, kickoffTime, onClose, admin
   }, []);
 
   // Admin phone is passed as prop from AdminPortal
-  const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+  const apiUrl = getApiBaseUrl();
 
   const executePendingEvents = async () => {
     if (!adminPhone) return;

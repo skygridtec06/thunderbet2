@@ -87,7 +87,7 @@ class BalanceSyncService {
    */
   async fetchBalance(userId: string): Promise<number | null> {
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+      const apiUrl = getApiBaseUrl();
       const response = await fetch(
         `${apiUrl}/api/payments/user-balance/${userId}`
       );
@@ -208,3 +208,4 @@ const balanceSyncService = new BalanceSyncService();
 export default balanceSyncService;
 
 
+import { getApiBaseUrl } from "@/lib/api";

@@ -17,6 +17,7 @@ import { formatTransactionDateInEAT } from "@/lib/timezoneFormatter";
 import { toast } from "sonner";
 
 import { DEFAULT_MIN_DEPOSIT_AMOUNT, validateDepositAmount } from "@/lib/depositRules";
+import { getApiBaseUrl } from "@/lib/api";
 
 const TEST_MIN_DEPOSIT_AMOUNT = Number(import.meta.env.VITE_MIN_DEPOSIT_AMOUNT || DEFAULT_MIN_DEPOSIT_AMOUNT);
 const DISPLAY_MIN_DEPOSIT_AMOUNT = TEST_MIN_DEPOSIT_AMOUNT;
@@ -214,7 +215,7 @@ export default function Finance() {
     if (!user?.phone) return null;
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+      const apiUrl = getApiBaseUrl();
       const response = await fetch(`${apiUrl}/api/auth/profile/${encodeURIComponent(user.phone)}`);
       const data = await response.json();
 
@@ -267,7 +268,7 @@ export default function Finance() {
     setPaymentStatus("initiating");
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+      const apiUrl = getApiBaseUrl();
       if (!user?.id) {
         throw new Error("Unable to identify the current user. Please refresh and try again.");
       }
@@ -449,7 +450,7 @@ export default function Finance() {
         }
 
         setStatusMessage("🔄 Sending STK push via M-Pesa...");
-        const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+        const apiUrl = getApiBaseUrl();
         const response = await fetch(`${apiUrl}/api/payments/daraja/initiate`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },
@@ -584,7 +585,7 @@ export default function Finance() {
 
       const withdrawalKey = `WTH-${Date.now()}-${user.id}`;
       try {
-        const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+        const apiUrl = getApiBaseUrl();
         const response = await fetch(`${apiUrl}/api/admin/transactions/withdrawal`, {
           method: "POST",
           headers: { "Content-Type": "application/json" },

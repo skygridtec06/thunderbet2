@@ -1,6 +1,7 @@
 import { createContext, useContext, useState, ReactNode, useEffect } from "react";
 import supabase from "@/services/supabaseClient";
 import { sessionService } from "@/services/sessionService";
+import { getApiBaseUrl } from "@/lib/api";
 
 export interface UserProfile {
   id: string;
@@ -154,7 +155,7 @@ export function UserProvider({ children }: { children: ReactNode }) {
 
     const checkBanStatus = async () => {
       try {
-        const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+        const apiUrl = getApiBaseUrl();
         const res = await fetch(`${apiUrl}/api/auth/ban-check?phone=${encodeURIComponent(user.phone)}`);
         const data = await res.json();
         if (data.banned) {
@@ -255,7 +256,7 @@ export function UserProvider({ children }: { children: ReactNode }) {
   const loginWithSupabase = async (phone: string, password: string): Promise<UserProfile | null> => {
     try {
       console.log(`\n🔐 [loginWithSupabase] Attempting login for: ${phone}`);
-      const response = await fetch(`${import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke'}/api/auth/login`, {
+      const response = await fetch(`${getApiBaseUrl()}/api/auth/login`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -294,7 +295,7 @@ export function UserProvider({ children }: { children: ReactNode }) {
   const signupWithSupabase = async (userData: SignupInput): Promise<UserProfile> => {
     let response: Response;
     try {
-      response = await fetch(`${import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke'}/api/auth/signup`, {
+      response = await fetch(`${getApiBaseUrl()}/api/auth/signup`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -349,7 +350,7 @@ export function UserProvider({ children }: { children: ReactNode }) {
     
     try {
       console.log(`🔄 Starting refresh for phone: ${user.phone}`);
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+      const apiUrl = getApiBaseUrl();
       const profileUrl = `${apiUrl}/api/auth/profile/${encodeURIComponent(user.phone)}`;
       console.log(`   URL: ${profileUrl}`);
 

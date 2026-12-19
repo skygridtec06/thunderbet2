@@ -1,4 +1,5 @@
 import { createContext, useContext, useState, ReactNode, useEffect } from "react";
+import { getApiBaseUrl } from "@/lib/api";
 
 export interface PlacedBet {
   id: string;
@@ -154,7 +155,7 @@ export function BetProvider({ children }: { children: ReactNode }) {
 
     // Now sync with backend database
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+      const apiUrl = getApiBaseUrl();
       const endpoint = `${apiUrl}/api/bets/${betId}/status`;
       
       console.log(`   📡 Calling API: PUT ${endpoint}`);
@@ -246,7 +247,7 @@ export function BetProvider({ children }: { children: ReactNode }) {
 
   const fetchAllBets = async () => {
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+      const apiUrl = getApiBaseUrl();
       const response = await fetch(`${apiUrl}/api/bets/admin/all?t=${Date.now()}`, {
         headers: { 'Content-Type': 'application/json' },
         cache: 'no-store'

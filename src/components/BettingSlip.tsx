@@ -7,6 +7,7 @@ import { useBets } from "@/context/BetContext";
 import { useUser } from "@/context/UserContext";
 import { generateShareableLink } from "@/lib/shareableLinks";
 import type { PlacedBet } from "@/context/BetContext";
+import { getApiBaseUrl } from "@/lib/api";
 
 export interface BetSlipItem {
   matchId: string;
@@ -161,7 +162,7 @@ export function BettingSlip({ items, onRemove, onClear }: BettingSlipProps) {
     setIsPlacing(true);
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+      const apiUrl = getApiBaseUrl();
       
       // Call backend to place bet and deduct balance
       const response = await fetch(`${apiUrl}/api/bets/place`, {

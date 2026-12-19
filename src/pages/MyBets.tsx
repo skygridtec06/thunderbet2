@@ -13,6 +13,7 @@ import { calculateMatchMinute } from "@/lib/gameTimeCalculator";
 import { validateBetOutcome } from "@/lib/betOutcomeValidator";
 import { formatKickoffTimeEAT } from "@/lib/timeFormatter";
 import { formatDateTimeForDisplayEAT } from "@/lib/timezoneFormatter";
+import { getApiBaseUrl } from "@/lib/api";
 import {
   Share2,
   RotateCcw,
@@ -110,7 +111,7 @@ export default function MyBets() {
 
     const loadBetsFromServer = async () => {
       try {
-        const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+        const apiUrl = getApiBaseUrl();
         const response = await fetch(`${apiUrl}/api/bets/user?phoneNumber=${encodeURIComponent(user.phone)}`, {
           method: 'GET',
           headers: { 'Content-Type': 'application/json' },
@@ -230,7 +231,7 @@ export default function MyBets() {
 
     setIsUpdatingOutcome(true);
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+      const apiUrl = getApiBaseUrl();
       const response = await fetch(`${apiUrl}/api/admin/bets/${betId}/selections/${selectionId}/outcome`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },

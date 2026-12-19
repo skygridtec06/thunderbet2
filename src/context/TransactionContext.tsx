@@ -1,4 +1,5 @@
 import { createContext, useContext, useState, ReactNode, useEffect } from "react";
+import { getApiBaseUrl } from "@/lib/api";
 
 export interface Transaction {
   id: string;
@@ -50,7 +51,7 @@ export function TransactionProvider({ children }: { children: ReactNode }) {
   const fetchTransactions = async (userId: string) => {
     try {
       setIsLoading(true);
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+      const apiUrl = getApiBaseUrl();
       const response = await fetch(`${apiUrl}/api/admin/transactions/user/${userId}`, {
         method: 'GET',
         headers: { 'Content-Type': 'application/json' }
@@ -110,7 +111,7 @@ export function TransactionProvider({ children }: { children: ReactNode }) {
     phone?: string
   ) => {
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+      const apiUrl = getApiBaseUrl();
       const endpoint = status === 'failed'
         ? `${apiUrl}/api/admin/transactions/${transactionId}/mark-rejected`
         : status === 'pending'

@@ -1,4 +1,5 @@
 import { BetSlipItem } from "@/components/BettingSlip";
+import { getApiBaseUrl } from "@/lib/api";
 
 /**
  * Encodes bet selections into a URL-safe string
@@ -43,7 +44,7 @@ export const generateShareableLink = async (items: BetSlipItem[], baseUrl: strin
   if (!items || items.length === 0) return "";
   
   try {
-    const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+    const apiUrl = getApiBaseUrl();
     
     const response = await fetch(`${apiUrl}/api/bets/share-betslip`, {
       method: 'POST',
@@ -95,7 +96,7 @@ export const getPicksFromUrl = async (): Promise<BetSlipItem[]> => {
     if (!code) return [];
 
     // Fetch betslip from backend
-    const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+    const apiUrl = getApiBaseUrl();
     const response = await fetch(`${apiUrl}/api/bets/betslip/${code}`);
     const data = await response.json();
 

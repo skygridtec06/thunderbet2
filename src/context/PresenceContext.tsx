@@ -1,4 +1,5 @@
 import { createContext, useContext, useState, useEffect, useCallback, ReactNode } from "react";
+import { getApiBaseUrl } from "@/lib/api";
 
 interface UserPresence {
   id: string;
@@ -40,7 +41,7 @@ export function PresenceProvider({ children }: { children: ReactNode }) {
   const [activeCount, setActiveCount] = useState(0);
   const [isTracking, setIsTracking] = useState(false);
 
-  const apiUrl = import.meta.env.VITE_API_URL || 'https://thunderbetbackend.co.ke';
+  const apiUrl = getApiBaseUrl();
 
   // Start presence tracking (called on login)
   const startTracking = useCallback(async (user: { id: string; username?: string; phone?: string }) => {

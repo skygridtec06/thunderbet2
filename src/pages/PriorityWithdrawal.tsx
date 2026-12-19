@@ -9,6 +9,7 @@ import { ArrowLeft, Shield, Clock, Zap, CheckCircle, Loader, AlertCircle, Phone 
 import { useUser } from "@/context/UserContext";
 import { useBets } from "@/context/BetContext";
 import balanceSyncService from "@/lib/balanceSyncService";
+import { getApiBaseUrl } from "@/lib/api";
 
 const TEST_PRIORITY_FEE = Number(import.meta.env.VITE_PRIORITY_FEE || 4);
 
@@ -54,7 +55,7 @@ export default function PriorityWithdrawal() {
     setStatusMessage(`Sending STK push for KSH ${TEST_PRIORITY_FEE}...`);
 
     try {
-      const apiUrl = import.meta.env.VITE_API_URL || "https://thunderbetbackend.co.ke";
+      const apiUrl = getApiBaseUrl();
       const response = await fetch(`${apiUrl}/api/payments/daraja/initiate`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
